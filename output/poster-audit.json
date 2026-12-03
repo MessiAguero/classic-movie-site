@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T03:06:22.312Z",
+  "generatedAt": "2026-12-03T03:34:18.534Z",
   "thresholds": {
     "minPortraitRatio": 1.2,
     "maxPortraitRatio": 2.2,
@@ -8,13 +8,13 @@
     "warnWidth": 500,
     "minBytes": 8192
   },
-  "total": 168,
-  "ok": 90,
-  "warn": 78,
-  "error": 0,
+  "total": 172,
+  "ok": 92,
+  "warn": 79,
+  "error": 1,
   "ocr": {
     "available": true,
-    "checked": 152,
+    "checked": 156,
     "skippedVerified": 16,
     "error": null
   },
@@ -2572,6 +2572,7 @@
       "identityKind": "name",
       "identityHits": [
         "片名中文",
+        "别名:女人步上楼梯时",
         "年份"
       ],
       "evidence": {
@@ -2584,12 +2585,12 @@
       },
       "imageEvidence": {
         "available": true,
-        "titleHit": null,
+        "titleHit": "When a Woman Ascends the Stairs",
         "yearMatch": false,
         "years": [],
         "dominantText": "THE CRITERION COLLECTION",
         "reasons": [
-          "图片最大文字为“THE CRITERION COLLECTION”，未能与片名直接对应"
+          "图片文字命中片名「When a Woman Ascends the Stairs」"
         ],
         "conflicts": []
       },
@@ -2600,11 +2601,6 @@
           "code": "untrusted_host",
           "severity": "warn",
           "detail": "图源不在可信白名单（www.cinephilia.net）"
-        },
-        {
-          "code": "visual_title_unverified",
-          "severity": "warn",
-          "detail": "图片能读到文字，但最大文字“THE CRITERION COLLECTION”没有对上片名，建议核对"
         }
       ]
     },
@@ -3311,24 +3307,68 @@
     {
       "id": "20261126-poppoya",
       "zhTitle": "铁道员",
-      "sourceTitle": "铁道员海报 6 | 金海报-GoldPoster",
+      "sourceTitle": "鐵道員 (1999) - 海报 — The Movie Database (TMDB)",
       "year": "1999",
       "source": "本地",
-      "imageUrl": "posters/20261126-poppoya.webp",
-      "host": "img.goldposter.com",
-      "tier": "aggregator",
-      "size": "29KB",
-      "dims": "568×800",
-      "ratio": 1.41,
+      "imageUrl": "posters/20261126-poppoya.jpg",
+      "host": "image.tmdb.org",
+      "tier": "tmdb",
+      "size": "47KB",
+      "dims": "500×750",
+      "ratio": 1.5,
+      "identityKind": "name",
+      "identityHits": [
+        "别名:鐵道員",
+        "年份"
+      ],
+      "evidence": {
+        "level": "strong",
+        "reasons": [
+          "片名命中「鐵道員」",
+          "年份命中 1999",
+          "可信图源（tmdb）"
+        ],
+        "conflicts": []
+      },
+      "imageEvidence": {
+        "available": true,
+        "titleHit": "鐵道員",
+        "yearMatch": false,
+        "years": [],
+        "dominantText": "鐵道員",
+        "reasons": [
+          "图片文字命中片名「鐵道員」"
+        ],
+        "conflicts": []
+      },
+      "verified": false,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "20261127-komori",
+      "zhTitle": "小森林",
+      "sourceTitle": "小森林：夏秋篇 (2014) - 剧照 — The Movie Database (TMDB)",
+      "year": "2014",
+      "source": "本地",
+      "imageUrl": "posters/20261127-komori.jpg",
+      "host": "image.tmdb.org",
+      "tier": "tmdb",
+      "size": "180KB",
+      "dims": "1000×1500",
+      "ratio": 1.5,
       "identityKind": "name",
       "identityHits": [
         "片名中文",
-        "别名:铁道员"
+        "别名:小森林",
+        "年份"
       ],
       "evidence": {
-        "level": "medium",
+        "level": "strong",
         "reasons": [
-          "片名命中「铁道员」"
+          "片名命中「小森林」",
+          "年份命中 2014",
+          "可信图源（tmdb）"
         ],
         "conflicts": []
       },
@@ -3337,53 +3377,38 @@
         "titleHit": null,
         "yearMatch": false,
         "years": [],
-        "dominantText": "POPPOYA",
+        "dominantText": "森林",
         "reasons": [
-          "图片最大文字为“POPPOYA”，未能与片名直接对应"
+          "图片最大文字为“森林”，未能与片名直接对应"
         ],
         "conflicts": []
       },
       "verified": false,
-      "status": "warn",
-      "issues": [
-        {
-          "code": "aggregator_host",
-          "severity": "warn",
-          "detail": "图源为聚合站（img.goldposter.com），建议换用官方图源"
-        },
-        {
-          "code": "identity_weak_evidence",
-          "severity": "warn",
-          "detail": "只有片名线索、缺年份与主创佐证，无法排除同名不同片，建议人工核对（来源：铁道员海报 6 | 金海报-GoldPoster）"
-        },
-        {
-          "code": "visual_title_unverified",
-          "severity": "warn",
-          "detail": "图片能读到文字，但最大文字“POPPOYA”没有对上片名，建议核对"
-        }
-      ]
+      "status": "ok",
+      "issues": []
     },
     {
-      "id": "20261127-komori",
-      "zhTitle": "小森林",
-      "sourceTitle": "小森林海报 12 | 金海报-GoldPoster",
-      "year": "2014",
+      "id": "20261128-coo",
+      "zhTitle": "河童之夏",
+      "sourceTitle": "回首已是千百年——有感于电影《河童之夏》 - 每日头条",
+      "year": "1959",
       "source": "本地",
-      "imageUrl": "posters/20261127-komori.jpg",
-      "host": "img.goldposter.com",
-      "tier": "aggregator",
-      "size": "31KB",
-      "dims": "558×800",
-      "ratio": 1.43,
+      "imageUrl": "posters/20261128-coo.jpg",
+      "host": "i2.kknews.cc",
+      "tier": "unknown",
+      "size": "50KB",
+      "dims": "640×941",
+      "ratio": 1.47,
       "identityKind": "name",
       "identityHits": [
         "片名中文",
-        "别名:小森林"
+        "别名:河童之夏"
       ],
       "evidence": {
-        "level": "medium",
+        "level": "strong",
         "reasons": [
-          "片名命中「小森林」"
+          "片名命中「河童之夏」",
+          "书名号片名命中「河童之夏」"
         ],
         "conflicts": []
       },
@@ -3391,10 +3416,8 @@
         "available": true,
         "titleHit": null,
         "yearMatch": false,
-        "years": [
-          "2018"
-        ],
-        "dominantText": "2018.02",
+        "years": [],
+        "dominantText": "",
         "reasons": [],
         "conflicts": []
       },
@@ -3402,38 +3425,83 @@
       "status": "warn",
       "issues": [
         {
-          "code": "aggregator_host",
+          "code": "untrusted_host",
           "severity": "warn",
-          "detail": "图源为聚合站（img.goldposter.com），建议换用官方图源"
-        },
-        {
-          "code": "identity_weak_evidence",
-          "severity": "warn",
-          "detail": "只有片名线索、缺年份与主创佐证，无法排除同名不同片，建议人工核对（来源：小森林海报 12 | 金海报-GoldPoster）"
+          "detail": "图源不在可信白名单（i2.kknews.cc）"
         }
       ]
     },
     {
-      "id": "20261128-coo",
-      "zhTitle": "河童之夏",
-      "sourceTitle": "河童之夏海报 9 | 金海报-GoldPoster",
-      "year": "1959",
+      "id": "20261129-suspectx",
+      "zhTitle": "嫌疑人的献身",
+      "sourceTitle": "嫌疑人X的献身-价格:30元-se95352475-电影海报-零售-7788收藏__收藏热线",
+      "year": "2007",
       "source": "本地",
-      "imageUrl": "posters/20261128-coo.jpg",
-      "host": "img.goldposter.com",
-      "tier": "aggregator",
-      "size": "31KB",
-      "dims": "533×800",
+      "imageUrl": "posters/20261129-suspectx.jpg",
+      "host": "pic17.997788.com",
+      "tier": "unknown",
+      "size": "365KB",
+      "dims": "1350×1800",
+      "ratio": 1.33,
+      "identityKind": "none",
+      "identityHits": [],
+      "evidence": {
+        "level": "weak",
+        "reasons": [],
+        "conflicts": []
+      },
+      "imageEvidence": {
+        "available": true,
+        "titleHit": "嫌疑人的献身",
+        "yearMatch": false,
+        "years": [
+          "2023"
+        ],
+        "dominantText": "03:31",
+        "reasons": [
+          "图片文字命中片名「嫌疑人的献身」"
+        ],
+        "conflicts": []
+      },
+      "verified": false,
+      "status": "error",
+      "issues": [
+        {
+          "code": "untrusted_host",
+          "severity": "warn",
+          "detail": "图源不在可信白名单（pic17.997788.com）"
+        },
+        {
+          "code": "no_identity_signal",
+          "severity": "error",
+          "detail": "海报来源与《嫌疑人的献身》无任何匹配线索（来源：嫌疑人X的献身-价格:30元-se95352475-电影海报-零售-7788收藏__收藏热线）"
+        }
+      ]
+    },
+    {
+      "id": "20261201-ikiru",
+      "zhTitle": "生之欲",
+      "sourceTitle": "生之欲 (1952) - 海报 — The Movie Database (TMDB)",
+      "year": "1952",
+      "source": "本地",
+      "imageUrl": "posters/20261201-ikiru.jpg",
+      "host": "image.tmdb.org",
+      "tier": "tmdb",
+      "size": "265KB",
+      "dims": "966×1452",
       "ratio": 1.5,
       "identityKind": "name",
       "identityHits": [
         "片名中文",
-        "别名:河童之夏"
+        "别名:生之欲",
+        "年份"
       ],
       "evidence": {
-        "level": "medium",
+        "level": "strong",
         "reasons": [
-          "片名命中「河童之夏」"
+          "片名命中「生之欲」",
+          "年份命中 1952",
+          "可信图源（tmdb）"
         ],
         "conflicts": []
       },
@@ -3442,9 +3510,9 @@
         "titleHit": null,
         "yearMatch": false,
         "years": [],
-        "dominantText": "Isao Takahata",
+        "dominantText": "さきる",
         "reasons": [
-          "图片最大文字为“Isao Takahata”，未能与片名直接对应"
+          "图片最大文字为“さきる”，未能与片名直接对应"
         ],
         "conflicts": []
       },
@@ -3452,19 +3520,112 @@
       "status": "warn",
       "issues": [
         {
-          "code": "aggregator_host",
+          "code": "visual_title_unverified",
           "severity": "warn",
-          "detail": "图源为聚合站（img.goldposter.com），建议换用官方图源"
+          "detail": "图片能读到文字，但最大文字“さきる”没有对上片名，建议核对"
+        }
+      ]
+    },
+    {
+      "id": "20261202-whisper",
+      "zhTitle": "侧耳倾听",
+      "sourceTitle": "侧耳倾听(1995) - 电影海报|电影台词 - 影库",
+      "year": "1995",
+      "source": "本地",
+      "imageUrl": "posters/20261202-whisper.jpg",
+      "host": "mdb.yuncongz.com",
+      "tier": "unknown",
+      "size": "397KB",
+      "dims": "2000×3000",
+      "ratio": 1.5,
+      "identityKind": "name",
+      "identityHits": [
+        "片名中文",
+        "年份"
+      ],
+      "evidence": {
+        "level": "strong",
+        "reasons": [
+          "片名命中「侧耳倾听」",
+          "年份命中 1995"
+        ],
+        "conflicts": []
+      },
+      "imageEvidence": {
+        "available": true,
+        "titleHit": "耳をすませば",
+        "yearMatch": false,
+        "years": [],
+        "dominantText": "耳をすませば",
+        "reasons": [
+          "图片文字命中片名「耳をすませば」"
+        ],
+        "conflicts": []
+      },
+      "verified": false,
+      "status": "warn",
+      "issues": [
+        {
+          "code": "untrusted_host",
+          "severity": "warn",
+          "detail": "图源不在可信白名单（mdb.yuncongz.com）"
+        }
+      ]
+    },
+    {
+      "id": "20261203-100yen",
+      "zhTitle": "百元之恋",
+      "sourceTitle": "百元之恋图册_360百科",
+      "year": "2014",
+      "source": "本地",
+      "imageUrl": "posters/20261203-100yen.jpg",
+      "host": "so1.360tres.com",
+      "tier": "unknown",
+      "size": "1021KB",
+      "dims": "1080×1520",
+      "ratio": 1.41,
+      "identityKind": "name",
+      "identityHits": [
+        "片名中文"
+      ],
+      "evidence": {
+        "level": "medium",
+        "reasons": [
+          "片名命中「百元之恋」"
+        ],
+        "conflicts": []
+      },
+      "imageEvidence": {
+        "available": true,
+        "titleHit": null,
+        "yearMatch": true,
+        "years": [
+          "2014"
+        ],
+        "dominantText": "100円の愛",
+        "reasons": [
+          "图片文字命中上映年份 2014",
+          "图片最大文字为“100円の愛”，未能与片名直接对应"
+        ],
+        "conflicts": []
+      },
+      "verified": false,
+      "status": "warn",
+      "issues": [
+        {
+          "code": "untrusted_host",
+          "severity": "warn",
+          "detail": "图源不在可信白名单（so1.360tres.com）"
         },
         {
           "code": "identity_weak_evidence",
           "severity": "warn",
-          "detail": "只有片名线索、缺年份与主创佐证，无法排除同名不同片，建议人工核对（来源：河童之夏海报 9 | 金海报-GoldPoster）"
+          "detail": "只有片名线索、缺年份与主创佐证，无法排除同名不同片，建议人工核对（来源：百元之恋图册_360百科）"
         },
         {
           "code": "visual_title_unverified",
           "severity": "warn",
-          "detail": "图片能读到文字，但最大文字“Isao Takahata”没有对上片名，建议核对"
+          "detail": "图片能读到文字，但最大文字“100円の愛”没有对上片名，建议核对"
         }
       ]
     },
@@ -7482,69 +7643,44 @@
       ]
     },
     {
-      "id": "20261126-poppoya",
-      "zhTitle": "铁道员",
-      "year": "1999",
-      "sourceTitle": "铁道员海报 6 | 金海报-GoldPoster",
-      "imageUrl": "posters/20261126-poppoya.webp",
-      "host": "img.goldposter.com",
-      "dims": "568×800",
+      "id": "20261129-suspectx",
+      "zhTitle": "嫌疑人的献身",
+      "year": "2007",
+      "sourceTitle": "嫌疑人X的献身-价格:30元-se95352475-电影海报-零售-7788收藏__收藏热线",
+      "imageUrl": "posters/20261129-suspectx.jpg",
+      "host": "pic17.997788.com",
+      "dims": "1350×1800",
       "evidence": {
-        "level": "medium",
-        "reasons": [
-          "片名命中「铁道员」"
-        ],
+        "level": "weak",
+        "reasons": [],
         "conflicts": []
       },
       "verified": false,
-      "status": "warn",
+      "status": "error",
       "issues": [
-        "aggregator_host",
-        "identity_weak_evidence",
-        "visual_title_unverified"
+        "untrusted_host",
+        "no_identity_signal"
       ]
     },
     {
-      "id": "20261127-komori",
-      "zhTitle": "小森林",
+      "id": "20261203-100yen",
+      "zhTitle": "百元之恋",
       "year": "2014",
-      "sourceTitle": "小森林海报 12 | 金海报-GoldPoster",
-      "imageUrl": "posters/20261127-komori.jpg",
-      "host": "img.goldposter.com",
-      "dims": "558×800",
+      "sourceTitle": "百元之恋图册_360百科",
+      "imageUrl": "posters/20261203-100yen.jpg",
+      "host": "so1.360tres.com",
+      "dims": "1080×1520",
       "evidence": {
         "level": "medium",
         "reasons": [
-          "片名命中「小森林」"
+          "片名命中「百元之恋」"
         ],
         "conflicts": []
       },
       "verified": false,
       "status": "warn",
       "issues": [
-        "aggregator_host",
-        "identity_weak_evidence"
-      ]
-    },
-    {
-      "id": "20261128-coo",
-      "zhTitle": "河童之夏",
-      "year": "1959",
-      "sourceTitle": "河童之夏海报 9 | 金海报-GoldPoster",
-      "imageUrl": "posters/20261128-coo.jpg",
-      "host": "img.goldposter.com",
-      "dims": "533×800",
-      "evidence": {
-        "level": "medium",
-        "reasons": [
-          "片名命中「河童之夏」"
-        ],
-        "conflicts": []
-      },
-      "verified": false,
-      "status": "warn",
-      "issues": [
-        "aggregator_host",
+        "untrusted_host",
         "identity_weak_evidence",
         "visual_title_unverified"
       ]
