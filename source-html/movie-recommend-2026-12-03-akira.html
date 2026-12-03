@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>阿基拉 · 日本电影专题 第 36 期</title>
+<meta name="description" content="大友克洋《AKIRA 阿基拉》（1988）：剧情梗概、人物冲突、六处细节与观看理由。全程不剧透。">
+<style>
+:root{
+  --bg:#06070a; --bg2:#0b0d12; --panel:#101319;
+  --ink:#e9e6dc; --dim:#9a9c99; --dim2:#686c6e;
+  --line:rgba(233,230,220,.13); --line2:rgba(233,230,220,.055);
+  --ac:#e0452a; --ac2:#f2856c;
+  --steel:#8199a3; --steel2:#c2d2d6;
+  --paper:#e6e1d4; --amber:#d99b52;
+  --seal:#bd3a24; --seal2:#e0452a;
+  --serif:"Songti SC","Source Han Serif SC","Noto Serif SC",serif;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --latin:"Didot","Optima","Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+  font-size:16px;line-height:1.95;letter-spacing:.012em;-webkit-font-smoothing:antialiased}
+::selection{background:rgba(224,69,42,.32);color:#fff}
+a{color:inherit}
+body::before{content:"";position:fixed;inset:0;z-index:2;pointer-events:none;opacity:.035;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E")}
+.wrap{width:min(1160px,calc(100% - 96px));margin:0 auto}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:max(100vh,880px);overflow:hidden;background:#05060a;
+  border-bottom:1px solid rgba(129,153,163,.16)}
+.hero-svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero-scrim{position:absolute;inset:0;
+  background:
+    linear-gradient(to right,rgba(5,6,10,.96) 0%,rgba(5,6,10,.93) 20%,rgba(5,6,10,.84) 36%,rgba(5,6,10,.5) 50%,rgba(5,6,10,.16) 63%,rgba(5,6,10,0) 74%),
+    linear-gradient(to bottom,rgba(5,6,10,.9) 0%,rgba(5,6,10,.58) 12%,rgba(5,6,10,.12) 26%,rgba(5,6,10,0) 48%,rgba(5,6,10,.04) 72%,rgba(5,6,10,.22) 88%,rgba(5,6,10,.42) 100%)}
+#heroCanvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.notice{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;font-size:11px;
+  letter-spacing:.14em;color:rgba(233,230,220,.74);border:1px solid rgba(233,230,220,.2);
+  border-radius:999px;padding:7px 16px;margin-bottom:34px;background:rgba(5,6,10,.45);backdrop-filter:blur(4px)}
+.notice .dot{width:5px;height:5px;border-radius:50%;background:var(--ac);box-shadow:0 0 9px rgba(224,69,42,.8)}
+.hero-in{position:relative;z-index:3;width:min(1160px,calc(100% - 96px));margin:0 auto;
+  min-height:max(100vh,880px);display:flex;flex-direction:column;justify-content:flex-start;
+  padding-top:10.5vh;padding-bottom:64px}
+.eyebrow{display:flex;align-items:center;gap:14px;font-family:var(--latin);font-size:11px;
+  letter-spacing:.34em;color:var(--steel2);text-transform:uppercase;opacity:.9;white-space:nowrap}
+.eyebrow i{display:block;width:52px;height:1px;background:var(--steel2);opacity:.5}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(34px,5.6vw,82px);line-height:1.12;
+  letter-spacing:.24em;margin:26px 0 0;color:#f4f1e8;white-space:nowrap}
+.latin{margin:22px 0 0;font-family:var(--latin);font-size:13px;letter-spacing:.3em;
+  color:rgba(233,230,220,.62)}
+.latin + .latin{margin-top:7px;font-size:10.5px;letter-spacing:.22em;color:rgba(233,230,220,.6)}
+.hero-sub{margin:28px 0 0;max-width:25em;font-size:16px;line-height:2.05;color:rgba(233,230,220,.9);text-wrap:pretty}
+.hero-sub .nb{white-space:nowrap}
+.hero-sub em{font-style:normal;color:#f7f4ea;border-bottom:1px solid rgba(224,69,42,.7);padding-bottom:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:36px;max-width:880px}
+.chip{font-size:11.5px;letter-spacing:.06em;color:rgba(240,237,228,.92);border:1px solid rgba(240,237,228,.18);
+  border-radius:999px;padding:6px 14px;background:rgba(5,6,10,.64);backdrop-filter:blur(7px)}
+.chip b{color:#fff;font-weight:500}
+.scroll-hint{position:absolute;left:auto;right:28px;bottom:44px;z-index:4;
+  font-family:var(--latin);font-size:9.5px;letter-spacing:.42em;color:rgba(233,230,220,.42);
+  display:flex;flex-direction:column;align-items:center;gap:9px}
+.scroll-hint span{display:block;width:1px;height:32px;background:linear-gradient(to bottom,rgba(233,230,220,.5),transparent)}
+
+/* ---------- sections ---------- */
+.sec{padding:112px 0;border-top:1px solid var(--line2)}
+.sec-head{display:flex;align-items:baseline;gap:20px;flex-wrap:wrap;margin-bottom:52px}
+.sec-head .no{font-family:var(--latin);font-size:11px;letter-spacing:.3em;color:var(--steel2);opacity:.9}
+.sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3.1vw,36px);
+  letter-spacing:.05em;margin:0;color:#f4f1e8;flex:1 1 auto}
+.sec-head .kicker{font-family:var(--latin);font-size:10.5px;letter-spacing:.3em;
+  color:var(--dim2);text-transform:uppercase;margin:0}
+.note{font-size:13px;color:var(--dim);line-height:1.9}
+.ednote{max-width:66ch;margin:0 0 56px;padding:26px 28px;border-left:1px solid rgba(224,69,42,.5);
+  background:linear-gradient(100deg,rgba(224,69,42,.09),rgba(6,7,10,0) 72%)}
+.ednote .k{font-family:var(--latin);font-size:9.5px;letter-spacing:.3em;color:var(--ac2);opacity:.9;
+  margin-bottom:10px}
+.ednote p{margin:0;font-size:13.6px;line-height:1.95;color:var(--dim)}
+.ednote p + p{margin-top:12px}
+.ednote p b{color:#eae7dd;font-weight:500}
+
+.intro{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:64px;align-items:start}
+.lede{font-family:var(--serif);font-size:17.5px;line-height:2.22;color:#cfcdc4}
+.lede p{margin:0 0 22px;text-wrap:pretty}
+.lede p:first-child::first-letter{float:left;font-size:5.1em;line-height:.82;padding:.06em .14em 0 0;
+  color:#f4f1e8;font-weight:400}
+.lede strong{font-weight:500;color:#f4f1e8}
+.glance{border:1px solid var(--line);background:linear-gradient(160deg,rgba(16,19,25,.95),rgba(6,7,10,.95));
+  padding:30px 28px}
+.glance h3{font-family:var(--latin);font-size:10px;letter-spacing:.34em;color:var(--steel2);
+  margin:0 0 22px;font-weight:400;text-transform:uppercase;opacity:.9}
+.glance dl{margin:0;display:grid;gap:13px}
+.glance div{display:grid;grid-template-columns:62px 1fr;gap:12px;padding-bottom:13px;border-bottom:1px solid var(--line2)}
+.glance div:last-child{border-bottom:0;padding-bottom:0}
+.glance dt{font-size:11.5px;color:var(--dim2);letter-spacing:.1em}
+.glance dd{margin:0;font-size:13.5px;color:#c6c4bb;line-height:1.7}
+.glance dd b{color:#f4f1e8;font-weight:500}
+.glance dd small{display:block;font-size:11px;color:var(--dim2);margin-top:3px}
+.acts{margin-top:74px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;
+  background:var(--line2);border:1px solid var(--line2)}
+.act{background:var(--bg);padding:34px 30px}
+.act .t{font-family:var(--latin);font-size:10px;letter-spacing:.28em;color:var(--steel2);
+  opacity:.9;margin-bottom:14px}
+.act h4{margin:0 0 12px;font-family:var(--serif);font-weight:400;font-size:18px;color:#f4f1e8;letter-spacing:.04em}
+.act p{margin:0;font-size:13.5px;line-height:1.95;color:var(--dim)}
+
+.poster-grid{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1fr);gap:70px;align-items:start}
+.poster-frame{border:1px solid var(--line);padding:14px;background:#05060a;
+  box-shadow:0 40px 90px -50px #000, inset 0 0 0 1px rgba(0,0,0,.6)}
+.poster-svg{display:block;width:100%;height:auto}
+.pcap{margin:16px 2px 0;font-family:var(--latin);font-size:9.5px;letter-spacing:.24em;color:var(--dim2)}
+.pnotes{display:grid;gap:28px}
+.pnote{border-left:1px solid var(--line);padding:2px 0 2px 24px}
+.pnote .n{font-family:var(--latin);font-size:10px;letter-spacing:.26em;color:var(--ac2);opacity:.86}
+.pnote h4{margin:8px 0 10px;font-family:var(--serif);font-weight:400;font-size:17px;color:#f4f1e8}
+.pnote p{margin:0;font-size:13.5px;line-height:1.95;color:var(--dim)}
+.pnote p b{color:#eae7dd;font-weight:500}
+.pnote p em{font-style:normal;color:var(--ac2)}
+
+.spec{margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;
+  background:var(--line2);border:1px solid var(--line2)}
+.spec div{background:var(--bg);padding:22px 20px;min-height:92px}
+.spec dt{font-size:10.5px;letter-spacing:.14em;color:var(--dim2);margin-bottom:8px}
+.spec dd{margin:0;font-size:13.5px;color:#c7c5bc;line-height:1.65}
+.spec dd small{display:block;font-size:11px;color:var(--dim2);margin-top:4px;letter-spacing:.02em}
+.spec .wide{grid-column:1/-1;min-height:0;background:linear-gradient(120deg,rgba(224,69,42,.14),rgba(6,7,10,0) 62%)}
+.spec .wide dd{font-family:var(--serif);font-size:17px;color:#f4f1e8;letter-spacing:.05em}
+
+.scores{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.sc{background:var(--bg);padding:32px 30px}
+.sc .src{font-family:var(--latin);font-size:10px;letter-spacing:.28em;color:var(--dim2);text-transform:uppercase}
+.sc .val{font-family:var(--latin);font-size:52px;line-height:1;margin:16px 0 8px;color:#f4f1e8}
+.sc .val small{font-size:15px;color:var(--dim);letter-spacing:.04em;margin-left:6px}
+.sc .meta{font-size:12.5px;color:var(--dim);line-height:1.8}
+.sc .meta b{color:#e2dfd5;font-weight:500}
+.sc.hi .val{color:var(--ac2)}
+.sc.pair .val{font-size:38px;letter-spacing:.02em}
+.sc.dim .val{color:var(--dim2);font-size:31px;letter-spacing:.05em}
+.caliber{margin:52px 0 0;padding:0;list-style:none;display:grid;gap:0;border-top:1px solid var(--line);max-width:1000px}
+.caliber li{display:grid;grid-template-columns:40px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line2);
+  font-size:13.5px;line-height:1.9;color:var(--dim)}
+.caliber li b{color:#eae7dd;font-weight:500}
+.caliber li i{font-family:var(--latin);font-style:normal;font-size:10.5px;letter-spacing:.2em;color:var(--steel2);opacity:.8;padding-top:4px}
+
+.people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.person{background:var(--bg);padding:30px 28px}
+.person .role{font-family:var(--latin);font-size:9.5px;letter-spacing:.26em;color:var(--ac2);opacity:.82}
+.person h4{margin:12px 0 4px;font-family:var(--serif);font-weight:400;font-size:20px;color:#f4f1e8;letter-spacing:.04em}
+.person h4 small{font-size:11.5px;color:var(--dim2);letter-spacing:.08em;margin-left:4px}
+.person .actor{font-size:11.5px;color:var(--dim2);letter-spacing:.08em;margin-bottom:18px}
+.person p{margin:0;font-size:13px;line-height:1.95;color:var(--dim)}
+.person p span{display:block;margin-top:9px;color:#c7c5bc}
+.person p span b{color:var(--ac2);font-weight:400;font-size:12.5px}
+
+.cf-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:64px;margin-top:8px}
+.cf{padding:30px 0 32px;border-bottom:1px solid var(--line2)}
+.cf h4{margin:0 0 12px;font-family:var(--serif);font-weight:400;font-size:17px;color:#f4f1e8;letter-spacing:.04em;line-height:1.6}
+.cf h4 i{display:block;font-family:var(--latin);font-style:normal;font-size:9.5px;letter-spacing:.26em;
+  color:var(--ac2);opacity:.82;margin-bottom:8px}
+.cf p{margin:0;font-size:13.8px;line-height:2;color:var(--dim)}
+.cf p em{font-style:normal;color:#eae7dd}
+
+.awards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.award{background:var(--bg);padding:28px 26px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start}
+.award .yr{font-family:var(--latin);font-size:11px;letter-spacing:.14em;color:var(--dim2);padding-top:3px}
+.award h4{margin:0 0 6px;font-size:14.5px;font-weight:500;color:#f3f0e7;letter-spacing:.02em;line-height:1.6}
+.award p{margin:0;font-size:12.5px;color:var(--dim);line-height:1.78}
+.award.gold{background:linear-gradient(120deg,rgba(224,69,42,.18),rgba(6,7,10,0) 68%);border-left:2px solid rgba(224,69,42,.55)}
+.award.gold h4{color:#f0d3ca}
+.award.cold{background:linear-gradient(120deg,rgba(129,153,163,.09),rgba(6,7,10,0) 68%);border-left:2px solid rgba(129,153,163,.34)}
+.award.cold h4{color:#cfe0e2}
+.award.wide{grid-column:1/-1}
+
+.lineage{position:relative;display:grid;gap:0;border-top:1px solid var(--line)}
+.ln{display:grid;grid-template-columns:132px minmax(0,1fr);column-gap:36px;
+  padding:26px 0;border-bottom:1px solid var(--line2)}
+.ln .yr{grid-column:1;grid-row:1;font-family:var(--latin);font-size:11px;letter-spacing:.2em;
+  color:var(--dim2);padding-top:5px}
+.ln h4{grid-column:2;grid-row:1;margin:0 0 9px;font-family:var(--serif);font-weight:400;font-size:17.5px;
+  color:#f4f1e8;letter-spacing:.03em}
+.ln p{grid-column:2;grid-row:2;margin:0;font-size:13.2px;color:var(--dim);line-height:1.9;max-width:64ch}
+.ln p b{color:#e6e3d9;font-weight:500}
+.ln.now .yr{color:var(--ac2)}
+.ln.now h4{color:#f6f3ea}
+.ln.now h4::after{content:"";display:inline-block;width:6px;height:6px;margin-left:12px;
+  border-radius:50%;background:rgba(224,69,42,.92);vertical-align:middle}
+
+.grid6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.g6{background:var(--bg);padding:32px 28px;min-height:210px}
+.g6 .n{font-family:var(--latin);font-size:9.5px;letter-spacing:.24em;color:var(--ac2);opacity:.86}
+.g6 h4{margin:14px 0 10px;font-family:var(--serif);font-weight:400;font-size:18px;color:#f4f1e8;letter-spacing:.03em;line-height:1.6}
+.g6 p{margin:0;font-size:13px;line-height:1.95;color:var(--dim)}
+.g6 p b{color:#eae7dd;font-weight:500}
+
+.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:60px;row-gap:0}
+.why article{padding:0 0 34px}
+.why article:first-child{grid-column:1/-1;border-bottom:1px solid var(--line2);margin-bottom:34px;padding-bottom:32px}
+.why h3{margin:0 0 14px;font-family:var(--serif);font-weight:400;font-size:21px;color:#f6f3ea;letter-spacing:.04em}
+.why p{margin:0;font-size:14.5px;line-height:2.05;color:#bfbdb4}
+.why p + p{margin-top:14px}
+.why article:first-child p{max-width:72ch}
+.why strong,.why b{color:#f4f1e8;font-weight:500}
+.why em{font-style:normal;color:var(--ac2)}
+
+.tips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.tip{background:var(--bg);padding:30px 24px}
+.tip .k{font-family:var(--latin);font-size:9.5px;letter-spacing:.26em;color:var(--ac2);opacity:.86}
+.tip h4{margin:12px 0 10px;font-size:15.5px;font-weight:500;color:#f3f0e7}
+.tip p{margin:0;font-size:12.8px;line-height:1.95;color:var(--dim)}
+
+.verdict{padding:150px 0 120px;border-top:1px solid var(--line2);position:relative;overflow:hidden}
+.verdict .tag{font-family:var(--latin);font-size:9.5px;letter-spacing:.32em;color:var(--dim2);margin-bottom:34px}
+.verdict .q{font-family:var(--serif);font-size:clamp(22px,3vw,35px);line-height:1.8;letter-spacing:.06em;
+  color:#f6f3ea;margin:0;max-width:24em}
+.verdict .q span{display:block}
+.verdict .src{margin-top:36px;font-size:12px;color:var(--dim2);letter-spacing:.04em;line-height:1.9}
+.stamp{position:absolute;right:200px;bottom:92px;width:152px;height:152px;border:1px solid rgba(189,58,36,.85);
+  border-radius:50%;display:grid;place-items:center;color:rgba(224,69,42,1);text-align:center;
+  transform:rotate(-7deg);box-shadow:inset 0 0 0 4px rgba(189,58,36,.14)}
+.stamp div{display:grid;gap:7px;justify-items:center}
+.stamp span{font-family:var(--latin);font-size:7.4px;letter-spacing:.07em;opacity:.95;line-height:1.2}
+.stamp b{font-family:var(--serif);font-size:12.5px;letter-spacing:.01em;font-weight:400;line-height:1.2;
+  padding:6px 4px;border-top:1px solid rgba(189,58,36,.55);border-bottom:1px solid rgba(189,58,36,.55)}
+
+footer{padding:70px 0 180px;border-top:1px solid var(--line2)}
+footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-height:2}
+
+#hud{position:fixed;right:14px;top:50%;transform:translateY(-50%);z-index:20;display:grid;gap:16px;
+  opacity:0;transition:opacity .7s ease;pointer-events:none}
+#hud.on{opacity:1}
+#hud b{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:400;font-size:13px;
+  color:var(--dim2);letter-spacing:.1em;transition:color .5s}
+#hud b i{display:block;width:16px;height:1px;background:var(--dim2);transition:all .5s}
+#hud b.on{color:#f6f3ea}
+#hud b.on i{width:30px;background:var(--ac2)}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.22,.61,.36,1),transform .9s cubic-bezier(.22,.61,.36,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1380px){
+  #hud{display:none}
+}
+@media (min-width:1041px) and (max-width:1380px){
+  .hero-svg{transform:translateY(3vh)}
+}
+@media (max-width:1000px){
+  .intro{grid-template-columns:1fr;gap:48px}
+  .poster-grid{grid-template-columns:1fr;gap:46px}
+  .poster-frame{max-width:500px}
+  .scores,.awards{grid-template-columns:1fr}
+  .spec{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .people{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid6{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tips{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .acts{grid-template-columns:1fr}
+  #hud{display:none}
+}
+@media (min-width:761px) and (max-width:1040px){
+  .scroll-hint{display:none}
+  .hero-svg{transform:translateY(5vh)}
+  .chips{gap:8px}
+  .chip{font-size:11px;padding:6px 12px;letter-spacing:.04em}
+  .hero-scrim{background:
+    linear-gradient(to right,rgba(5,6,10,.97) 0%,rgba(5,6,10,.93) 30%,rgba(5,6,10,.76) 46%,rgba(5,6,10,.42) 60%,rgba(5,6,10,.12) 75%,rgba(5,6,10,0) 88%),
+    linear-gradient(to bottom,rgba(5,6,10,.93) 0%,rgba(5,6,10,.76) 14%,rgba(5,6,10,.44) 30%,rgba(5,6,10,.18) 44%,rgba(5,6,10,.1) 56%,rgba(5,6,10,.1) 68%,rgba(5,6,10,.14) 78%,rgba(5,6,10,.3) 88%,rgba(5,6,10,.5) 96%,rgba(5,6,10,.62) 100%)}
+}
+@media (min-width:761px) and (max-width:1000px){
+  .hero-sub{max-width:20.5em}
+}
+@media (max-width:760px){
+  .hero-svg{transform:translateY(5vh)}
+  .hero-scrim{background:
+    linear-gradient(to right,rgba(5,6,10,.92) 0%,rgba(5,6,10,.76) 38%,rgba(5,6,10,.4) 60%,rgba(5,6,10,.12) 80%,rgba(5,6,10,0) 94%),
+    linear-gradient(to bottom,rgba(5,6,10,.95) 0%,rgba(5,6,10,.93) 22%,rgba(5,6,10,.88) 34%,rgba(5,6,10,.8) 43%,rgba(5,6,10,.66) 51%,rgba(5,6,10,.42) 59%,rgba(5,6,10,.2) 67%,rgba(5,6,10,.1) 76%,rgba(5,6,10,.16) 86%,rgba(5,6,10,.38) 94%,rgba(5,6,10,.55) 100%)}
+  body{font-size:15px;line-height:1.9}
+  .wrap,.hero-in{width:calc(100% - 40px)}
+  .hero{min-height:max(100vh,740px)}
+  .hero-in{min-height:max(100vh,740px);padding-top:8vh;padding-bottom:96px}
+  h1{font-size:clamp(30px,8.4vw,50px);letter-spacing:.16em}
+  .hero-sub{font-size:14.5px;line-height:1.95;max-width:27em}
+  .eyebrow{font-size:9.6px;letter-spacing:.18em;gap:9px}
+  .eyebrow i{width:26px}
+  .notice{font-size:10.4px;letter-spacing:.06em;padding:6px 13px}
+  .sec{padding:76px 0}
+  .sec-head{margin-bottom:36px;gap:12px}
+  .ednote{margin-bottom:40px;padding:22px 20px}
+  .spec{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .spec dd{font-size:12.4px}
+  .spec dd small{font-size:10.4px}
+  .people,.grid6,.tips{grid-template-columns:1fr}
+  .cf-list{grid-template-columns:1fr}
+  .ln{grid-template-columns:1fr;row-gap:6px;padding:22px 0}
+  .ln .yr{grid-column:1;grid-row:1;padding-top:0}
+  .ln h4{grid-column:1;grid-row:2;margin-bottom:8px}
+  .ln p{grid-column:1;grid-row:3}
+  .why{grid-template-columns:1fr}
+  .lede{font-size:16px;line-height:2.05}
+  .sc .val{font-size:44px}
+  .sc.pair .val{font-size:32px}
+  .verdict{padding:96px 0 88px}
+  .stamp{position:static;margin-top:48px;transform:rotate(-4deg)}
+  .chips{max-width:100%;padding-top:0;margin-top:26px}
+  footer{padding-bottom:120px}
+  .scroll-hint{display:none}
+  .chip{font-size:11px;padding:5px 11px;letter-spacing:.03em}
+}
+@media (min-width:1001px) and (max-height:860px){
+  .hero,.hero-in{min-height:max(100vh,760px)}
+  .scroll-hint{left:auto;right:22px;transform:none}
+}
+@media (max-width:420px){
+  .notice{margin-bottom:22px;font-size:10.5px;padding:6px 13px}
+  h1{font-size:clamp(28px,7.6vw,42px);margin-top:20px;letter-spacing:.14em}
+  .latin{margin-top:14px;font-size:11px;letter-spacing:.2em}
+  .latin + .latin{font-size:9.5px;letter-spacing:.14em}
+  .hero-sub{margin-top:22px;font-size:13.8px}
+}
+@media (max-width:380px){
+  .wrap,.hero-in{width:calc(100% - 32px)}
+  .chip{font-size:10.5px;padding:5px 11px}
+  .glance{padding:24px 20px}
+  h1{font-size:clamp(26px,7vw,34px)}
+}
+@media (max-width:760px) and (max-height:700px){
+  .hero{min-height:100vh}
+  .hero-in{min-height:100vh;padding-top:6vh}
+  .hero-svg{transform:translateY(4vh)}
+  .notice{margin-bottom:16px;font-size:10px;padding:5px 12px}
+  h1{margin-top:14px;font-size:clamp(26px,6.6vw,34px)}
+  .latin{margin-top:12px;font-size:10.5px}
+  .latin + .latin{font-size:9px;margin-top:5px}
+  .hero-sub{margin-top:16px;font-size:13.2px;line-height:1.82}
+  .chips{margin-top:20px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+<svg class="hero-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="sky36" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#04050a"/>
+      <stop offset=".52" stop-color="#070910"/>
+      <stop offset=".86" stop-color="#0b0e16"/>
+      <stop offset="1" stop-color="#0f121a"/>
+    </linearGradient>
+    <radialGradient id="glow36" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#e07a34" stop-opacity=".26"/>
+      <stop offset=".42" stop-color="#b0562b" stop-opacity=".12"/>
+      <stop offset=".76" stop-color="#8a4526" stop-opacity=".03"/>
+      <stop offset="1" stop-color="#8a4526" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRed36" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#e0452a" stop-opacity=".5"/>
+      <stop offset=".44" stop-color="#c03a24" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#c03a24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pool36" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#d99b52" stop-opacity=".2"/>
+      <stop offset=".38" stop-color="#b8762f" stop-opacity=".09"/>
+      <stop offset=".74" stop-color="#8a5a28" stop-opacity=".02"/>
+      <stop offset="1" stop-color="#8a5a28" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="road36" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#191d24"/>
+      <stop offset=".26" stop-color="#14181e"/>
+      <stop offset=".6" stop-color="#0d1015"/>
+      <stop offset=".86" stop-color="#080a0e"/>
+      <stop offset="1" stop-color="#05060a"/>
+    </linearGradient>
+    <linearGradient id="fog36" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1017" stop-opacity="0"/>
+      <stop offset=".46" stop-color="#131720" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#05060a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="refRed36" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0452a" stop-opacity=".3"/>
+      <stop offset=".4" stop-color="#c03a24" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#c03a24" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bot36" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#05060a" stop-opacity="0"/>
+      <stop offset=".55" stop-color="#05060a" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#05060a" stop-opacity=".74"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1440" height="900" fill="#05060a"/>
+  <rect x="0" y="0" width="1440" height="530" fill="url(#sky36)"/>
+  <ellipse cx="806" cy="506" rx="600" ry="250" fill="url(#glow36)"/>
+
+  <g id="h36far" fill="#0a0d14">
+    <rect x="286" y="404" width="46" height="96"/>
+    <rect x="338" y="432" width="28" height="68"/>
+    <rect x="372" y="366" width="52" height="134"/>
+    <rect x="430" y="412" width="34" height="88"/>
+    <rect x="470" y="344" width="44" height="156"/>
+    <rect x="520" y="392" width="26" height="108"/>
+    <rect x="552" y="424" width="40" height="76"/>
+    <rect x="1012" y="386" width="34" height="114"/>
+    <rect x="1052" y="348" width="48" height="152"/>
+    <rect x="1106" y="410" width="30" height="90"/>
+    <rect x="1142" y="372" width="36" height="128"/>
+  </g>
+  <g id="h36farwin" fill="#d99b52" opacity=".22">
+    <rect x="380" y="392" width="3" height="5"/><rect x="392" y="392" width="3" height="5"/>
+    <rect x="380" y="412" width="3" height="5"/><rect x="406" y="430" width="3" height="5"/>
+    <rect x="478" y="368" width="3" height="5"/><rect x="490" y="386" width="3" height="5"/>
+    <rect x="478" y="404" width="3" height="5"/><rect x="1060" y="374" width="3" height="5"/>
+    <rect x="1074" y="392" width="3" height="5"/><rect x="1060" y="420" width="3" height="5"/>
+    <rect x="1148" y="396" width="3" height="5"/><rect x="1162" y="420" width="3" height="5"/>
+  </g>
+
+  <g id="h36mid" fill="#07090e">
+    <rect x="596" y="300" width="54" height="200"/>
+    <rect x="656" y="206" width="64" height="294"/>
+    <rect x="726" y="292" width="46" height="208"/>
+    <rect x="784" y="238" width="60" height="262"/>
+    <rect x="850" y="332" width="42" height="168"/>
+    <rect x="898" y="266" width="68" height="234"/>
+    <rect x="972" y="358" width="36" height="142"/>
+  </g>
+  <g id="h36midwin" fill="#d99b52" opacity=".34">
+    <rect x="606" y="330" width="3.4" height="6"/><rect x="620" y="330" width="3.4" height="6"/>
+    <rect x="634" y="346" width="3.4" height="6"/><rect x="606" y="366" width="3.4" height="6"/>
+    <rect x="620" y="386" width="3.4" height="6"/><rect x="634" y="406" width="3.4" height="6"/>
+    <rect x="668" y="232" width="3.4" height="6"/><rect x="682" y="232" width="3.4" height="6"/>
+    <rect x="696" y="252" width="3.4" height="6"/><rect x="668" y="272" width="3.4" height="6"/>
+    <rect x="696" y="292" width="3.4" height="6"/><rect x="682" y="312" width="3.4" height="6"/>
+    <rect x="738" y="318" width="3.4" height="6"/><rect x="752" y="338" width="3.4" height="6"/>
+    <rect x="738" y="358" width="3.4" height="6"/><rect x="752" y="378" width="3.4" height="6"/>
+    <rect x="796" y="262" width="3.4" height="6"/><rect x="810" y="262" width="3.4" height="6"/>
+    <rect x="824" y="282" width="3.4" height="6"/><rect x="796" y="302" width="3.4" height="6"/>
+    <rect x="824" y="322" width="3.4" height="6"/><rect x="810" y="342" width="3.4" height="6"/>
+    <rect x="862" y="352" width="3.4" height="6"/><rect x="862" y="374" width="3.4" height="6"/>
+    <rect x="910" y="290" width="3.4" height="6"/><rect x="924" y="290" width="3.4" height="6"/>
+    <rect x="938" y="310" width="3.4" height="6"/><rect x="910" y="330" width="3.4" height="6"/>
+    <rect x="938" y="350" width="3.4" height="6"/><rect x="924" y="370" width="3.4" height="6"/>
+  </g>
+  <g id="h36midwin2" fill="#9fb9c2" opacity=".18">
+    <rect x="668" y="212" width="20" height="2"/>
+    <rect x="796" y="244" width="34" height="2"/>
+    <rect x="910" y="272" width="44" height="2"/>
+    <rect x="606" y="316" width="30" height="2"/>
+  </g>
+
+  <g id="h36neon">
+    <ellipse cx="700" cy="300" rx="46" ry="104" fill="url(#glowRed36)"/>
+    <rect x="695" y="252" width="7" height="96" fill="#e0452a" opacity=".82"/>
+    <rect x="697" y="252" width="2.4" height="96" fill="#ffb59c" opacity=".5"/>
+    <rect x="930" y="326" width="44" height="4.6" fill="#e0452a" opacity=".7"/>
+    <rect x="812" y="298" width="28" height="3.4" fill="#e8b46a" opacity=".62"/>
+    <rect x="606" y="418" width="34" height="3" fill="#e8b46a" opacity=".4"/>
+  </g>
+
+  <g id="h36right">
+    <rect x="1176" y="0" width="264" height="900" fill="#07080d"/>
+    <rect x="1176" y="0" width="2.6" height="900" fill="#171c25"/>
+    <g fill="#0c1018">
+      <rect x="1206" y="96" width="16" height="300"/>
+      <rect x="1250" y="96" width="16" height="300"/>
+      <rect x="1294" y="96" width="16" height="300"/>
+    </g>
+    <g fill="#8fa8b2" opacity=".14">
+      <rect x="1206" y="150" width="16" height="2"/>
+      <rect x="1250" y="222" width="16" height="2"/>
+      <rect x="1294" y="176" width="16" height="2"/>
+    </g>
+    <ellipse cx="1368" cy="250" rx="90" ry="150" fill="url(#glowRed36)" opacity=".5"/>
+    <rect x="1362" y="196" width="8" height="112" fill="#e0452a" opacity=".5"/>
+    <rect x="1176" y="442" width="264" height="6" fill="#0b0e14"/>
+  </g>
+
+  <rect x="0" y="452" width="1440" height="120" fill="url(#fog36)"/>
+
+  <path d="M700 500 L872 500 L1206 900 L96 900 Z" fill="url(#road36)"/>
+  <g id="h36dash">
+    <rect x="782.6" y="512" width="3.4" height="9" fill="#d9d2bd" opacity=".13"/>
+    <rect x="778.8" y="566" width="4.4" height="15" fill="#d9d2bd" opacity=".15"/>
+    <rect x="774" y="636" width="6" height="22" fill="#d9d2bd" opacity=".17"/>
+    <rect x="768" y="716" width="8" height="30" fill="#d9d2bd" opacity=".19"/>
+    <rect x="761" y="806" width="10" height="40" fill="#d9d2bd" opacity=".21"/>
+    <rect x="829.4" y="508" width="3" height="7" fill="#d9d2bd" opacity=".11"/>
+    <rect x="858.6" y="556" width="3.8" height="12" fill="#d9d2bd" opacity=".13"/>
+    <rect x="898" y="620" width="5" height="19" fill="#d9d2bd" opacity=".15"/>
+    <rect x="948" y="700" width="6.6" height="26" fill="#d9d2bd" opacity=".16"/>
+    <rect x="1008" y="790" width="8.6" height="36" fill="#d9d2bd" opacity=".18"/>
+  </g>
+  <path d="M872 500 L1206 900" fill="none" stroke="#b9ae97" stroke-opacity=".2" stroke-width="2.4"/>
+  <path d="M872 500 L1206 900" fill="none" stroke="#e8dfc8" stroke-opacity=".1" stroke-width="1"/>
+
+  <g id="h36wet">
+    <ellipse cx="820" cy="742" rx="440" ry="150" fill="url(#pool36)"/>
+    <path d="M690 508 L714 508 L636 900 L578 900 Z" fill="url(#refRed36)" opacity=".55"/>
+    <path d="M930 508 L940 508 L1006 900 L972 900 Z" fill="url(#refRed36)" opacity=".32"/>
+  </g>
+
+  <rect x="0" y="700" width="1440" height="200" fill="url(#bot36)"/>
+</svg>
+
+<div class="hero-scrim"></div>
+<canvas id="heroCanvas"></canvas>
+
+<div class="hero-in">
+  <span class="notice"><i class="dot"></i>不剧透 · 梗概止于第一幕的最后一场</span>
+  <div class="eyebrow">Japanese Cinema<i></i>No.36</div>
+  <h1>阿基拉</h1>
+  <p class="latin">AKIRA</p>
+  <p class="latin">KATSUHIRO OTOMO · 1988</p>
+  <p class="hero-sub">一九八八年七月十六日，东京在片头就被抹平了。三十一年后，一座为奥运会建起来的新城市，在一个<em>被落下的少年</em>身上，重新点着了那场火。</p>
+  <div class="chips">
+    <span class="chip">豆瓣 <b>8.5</b></span>
+    <span class="chip">IMDb <b>8.0</b></span>
+    <span class="chip">烂番茄 <b>88%</b></span>
+    <span class="chip"><b>124</b> 分钟</span>
+    <span class="chip"><b>16 万</b> 张赛璐珞</span>
+  </div>
+</div>
+<div class="scroll-hint">SCROLL<span></span></div>
+</header>
+
+<section class="sec" id="s1">
+  <div class="wrap">
+    <div class="ednote reveal">
+      <div class="k">Editor's Note · 第 36 期</div>
+      <p>这是本专题第二次碰「赛博朋克」。上一次是第 05 期，押井守的《攻壳机动队》，一九九五年。两部隔了三十一期，方向正好相反：那一部从身体往灵魂里问，这一部从身体往外炸。为了不重复，这一页<strong>不画天际线，只画一条街</strong>。</p>
+      <p>还有一件事先说在前面：这部电影在日本的电影奖名单上几乎是空的。不是它输给了谁，是那个奖门当年还没开——日本电影学院奖的动画部门要到二〇〇六年才设立。所以下面「荣誉」一节的条目，多数来自英语世界的榜单、票房与影评，而不是日本的奖杯。</p>
+    </div>
+
+    <div class="intro">
+      <div class="lede reveal">
+        <p>东京在片头第三分钟就没有了。一九八八年七月十六日，一枚「新型炸弹」落在市中心，整座城市被抹平，第三次世界大战从这一天开始。片头只给了几行字、一张地图，然后就黑了下去。</p>
+        <p>再亮起来的时候是一九八九年以后的许多年——具体是新东京，二〇一九年。城市建在东京湾的填海地上，正在为二〇二〇年的奥运会做准备：高架一层压着一层，霓虹把夜里的云染成暗红色，街上天天有人举牌子，也天天有人骑着改装摩托在高架上互相追。这个城市很挤，挤到没有人抬头。</p>
+        <p>金田是「胶囊」车队的老大：红色摩托，嗓门最大，打起来永远第一个上。铁雄从小跟着他，瘦，话少，摔了车也是金田替他出头。那天夜里，他们的车队在高架上撞见了一个不该出现在那里的孩子——穿病号服，赤脚，小得不像话。军方的直升机随后就到了，探照灯把整条高架照成白色。</p>
+        <p>铁雄被抬上车，金田被拦在黄色警戒线外面。<strong>那是这部电影最后一次让这两个人站在同一边。</strong></p>
+      </div>
+
+      <aside class="glance reveal">
+        <h3>At A Glance</h3>
+        <dl>
+          <div><dt>导演</dt><dd><b>大友克洋</b><small>原作・脚本・分镜，一手包办</small></dd></div>
+          <div><dt>原作</dt><dd>同名漫画<small>1982–1990，讲谈社</small></dd></div>
+          <div><dt>脚本</dt><dd>大友克洋・桥本以藏</dd></div>
+          <div><dt>音乐</dt><dd>山城祥二<small>Geinoh Yamashirogumi</small></dd></div>
+          <div><dt>片长</dt><dd><b>124 分钟</b><small>1988-07-16 公映</small></dd></div>
+          <div><dt>分级</dt><dd>R<small>血腥与身体变形</small></dd></div>
+        </dl>
+      </aside>
+    </div>
+
+    <div class="acts">
+      <div class="act reveal">
+        <div class="t">ACT I · 序</div>
+        <h4>三分钟的结束</h4>
+        <p>片头不解释、不安抚，直接把一座城市从地图上抹掉。之后的整部电影，都在这三分钟的影子里发生。</p>
+      </div>
+      <div class="act reveal">
+        <div class="t">ACT I · 现在</div>
+        <h4>为奥运建起来的城市</h4>
+        <p>新东京的每一块混凝土都在赶工期。抗议、巡逻、飙车、宵禁，全挤在同一条高架上。</p>
+      </div>
+      <div class="act reveal">
+        <div class="t">ACT I · 那一夜</div>
+        <h4>位置被换掉</h4>
+        <p>一个孩子、一次碰撞、一排军车。两个人从这一夜开始，一个在门里，一个在门外。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s2">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">02</span>
+      <h2>概念海报</h2>
+      <p class="kicker">One Object</p>
+    </div>
+    <div class="poster-grid">
+      <div class="reveal">
+        <div class="poster-frame">
+<svg class="poster-svg" viewBox="0 0 1000 1250" aria-hidden="true">
+  <defs>
+    <linearGradient id="asp36" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141821"/>
+      <stop offset=".42" stop-color="#0d1016"/>
+      <stop offset="1" stop-color="#050608"/>
+    </linearGradient>
+    <radialGradient id="pRed36" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#e0452a" stop-opacity=".34"/>
+      <stop offset=".46" stop-color="#b8371f" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#b8371f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pAmber36" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#d99b52" stop-opacity=".26"/>
+      <stop offset=".5" stop-color="#a86f30" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#a86f30" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shell36" x1=".1" y1="0" x2=".9" y2="1">
+      <stop offset="0" stop-color="#8e2a1c"/>
+      <stop offset=".28" stop-color="#7a2318"/>
+      <stop offset=".62" stop-color="#54170f"/>
+      <stop offset="1" stop-color="#320d09"/>
+    </linearGradient>
+    <linearGradient id="visor36" x1="0" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#243039"/>
+      <stop offset=".4" stop-color="#141c23"/>
+      <stop offset="1" stop-color="#080c11"/>
+    </linearGradient>
+    <linearGradient id="strap36" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d2126"/>
+      <stop offset="1" stop-color="#0b0d10"/>
+    </linearGradient>
+    <filter id="soft36" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="soft36b" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1000" height="1250" fill="url(#asp36)"/>
+  <ellipse cx="912" cy="164" rx="300" ry="240" fill="url(#pRed36)"/>
+  <ellipse cx="494" cy="990" rx="420" ry="180" fill="url(#pAmber36)"/>
+
+  <g opacity=".16">
+    <path d="M0 812 L468 736 L468 758 L0 838 Z" fill="#e6e1d4"/>
+    <path d="M560 697 L1000 622 L1000 644 L560 719 Z" fill="#e6e1d4"/>
+  </g>
+  <g opacity=".07">
+    <path d="M0 900 L1000 730" stroke="#e6e1d4" stroke-width="34"/>
+  </g>
+
+  <ellipse cx="504" cy="938" rx="268" ry="34" fill="#000" opacity=".58" filter="url(#soft36)"/>
+  <ellipse cx="504" cy="930" rx="196" ry="18" fill="#000" opacity=".5" filter="url(#soft36b)"/>
+
+  <g id="p36helmet" transform="rotate(-4 504 700)">
+    <path d="M300 690 C300 512 388 452 504 452 C620 452 708 512 708 690 L708 792 C708 838 684 866 640 872 L368 872 C324 866 300 838 300 792 Z" fill="url(#shell36)"/>
+    <path d="M300 690 C300 512 388 452 504 452 C620 452 708 512 708 690" fill="none" stroke="#f0b295" stroke-opacity=".3" stroke-width="2.6"/>
+    <path d="M318 706 C316 528 396 470 502 470" fill="none" stroke="#ffd9c2" stroke-opacity=".22" stroke-width="7"/>
+    <ellipse cx="420" cy="536" rx="64" ry="92" fill="#ffd9c2" opacity=".1" transform="rotate(-18 420 536)"/>
+
+    <path d="M344 568 C406 552 602 552 664 568 L664 648 C602 664 406 664 344 648 Z" fill="url(#visor36)"/>
+    <path d="M344 568 C406 552 602 552 664 568" fill="none" stroke="#9fb3bd" stroke-opacity=".34" stroke-width="2.2"/>
+    <path d="M352 574 C410 561 598 561 656 574" fill="none" stroke="#dfe8ea" stroke-opacity=".2" stroke-width="5"/>
+    <path d="M356 636 C412 648 596 648 652 636" fill="none" stroke="#000" stroke-opacity=".4" stroke-width="6"/>
+
+    <g stroke="#e9eef0" stroke-opacity=".52" stroke-width="1.8" fill="none">
+      <path d="M566 606 L524 566"/>
+      <path d="M566 606 L610 560"/>
+      <path d="M566 606 L604 630"/>
+      <path d="M566 606 L530 638"/>
+      <path d="M566 606 L578 552"/>
+    </g>
+    <g stroke="#e9eef0" stroke-opacity=".24" stroke-width="1" fill="none">
+      <path d="M566 606 L510 588"/><path d="M566 606 L588 646"/>
+    </g>
+
+    <path d="M300 806 L708 806" stroke="#3d1009" stroke-opacity=".7" stroke-width="3"/>
+    <rect x="462" y="716" width="86" height="26" rx="12" fill="#240a07"/>
+    <rect x="468" y="721" width="74" height="4" rx="2" fill="#8e5a4a" opacity=".35"/>
+    <path d="M358 872 L650 872" stroke="#000" stroke-opacity=".55" stroke-width="14"/>
+    <rect x="470" y="494" width="26" height="7" rx="3.5" fill="#2a0d08"/>
+    <rect x="512" y="494" width="26" height="7" rx="3.5" fill="#2a0d08"/>
+    <path d="M708 700 C716 760 712 812 700 856" fill="none" stroke="#ff9c7a" stroke-opacity=".16" stroke-width="3"/>
+  </g>
+
+  <g id="p36strap">
+    <path d="M352 866 C334 920 326 972 330 1020 L352 1016 C350 972 358 924 372 874 Z" fill="url(#strap36)"/>
+    <path d="M352 866 C336 918 328 970 332 1018" fill="none" stroke="#6c7378" stroke-opacity=".28" stroke-width="1.6"/>
+    <circle cx="340" cy="1032" r="15" fill="none" stroke="#5c6166" stroke-width="4"/>
+    <circle cx="340" cy="1032" r="15" fill="none" stroke="#9aa0a4" stroke-opacity=".3" stroke-width="1.2"/>
+    <ellipse cx="342" cy="1072" rx="46" ry="9" fill="#000" opacity=".34" filter="url(#soft36b)"/>
+  </g>
+
+  <path d="M0 1150 L1000 1150" stroke="#e6e1d4" stroke-opacity=".05" stroke-width="1"/>
+</svg>
+        </div>
+        <p class="pcap">Concept Poster · 无人物 · 纯矢量</p>
+      </div>
+
+      <div class="pnotes">
+        <div class="pnote reveal">
+          <div class="n">01</div>
+          <h4>一顶没有人的头盔</h4>
+          <p>全片出现过很多辆车，海报上却一辆也没有。只留下一顶头盔，倒放在沥青上——<b>物件在这儿，人在哪儿，是这张图唯一的问题</b>。</p>
+        </div>
+        <div class="pnote reveal">
+          <div class="n">02</div>
+          <h4>面罩上那道裂纹</h4>
+          <p>五条裂缝从同一个点散开，方向却是往外的：<em>不是被外面的东西砸的，是被里面的东西顶的</em>。整部电影讲的就是这样一件事。</p>
+        </div>
+        <div class="pnote reveal">
+          <div class="n">03</div>
+          <h4>它压在车道线上</h4>
+          <p>虚线还清楚，说明这条路还在用、还通车、还归这座城市管。<b>一个人暂时不在，路不会等他。</b></p>
+        </div>
+        <div class="pnote reveal">
+          <div class="n">04</div>
+          <h4>右上角那团红</h4>
+          <p>焦外的尾灯，散得看不清形状。它可以是刚过去的那辆车，也可以是<em>正在回来的那辆</em>——这两种可能，这部电影都留着。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s3">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">03</span>
+      <h2>影片档案</h2>
+      <p class="kicker">The Record</p>
+    </div>
+    <dl class="spec">
+      <div class="reveal"><dt>公映</dt><dd>1988-07-16<small>与片中东京毁灭同日</small></dd></div>
+      <div class="reveal"><dt>片长</dt><dd>124 分钟<small>胶片 · 彩色</small></dd></div>
+      <div class="reveal"><dt>原作</dt><dd>大友克洋<small>《AKIRA》1982–1990</small></dd></div>
+      <div class="reveal"><dt>导演</dt><dd>大友克洋<small>兼原作・脚本・分镜</small></dd></div>
+      <div class="reveal"><dt>脚本</dt><dd>大友克洋・桥本以藏</dd></div>
+      <div class="reveal"><dt>音乐</dt><dd>山城祥二<small>Geinoh Yamashirogumi</small></dd></div>
+      <div class="reveal"><dt>摄影</dt><dd>三泽胜治</dd></div>
+      <div class="reveal"><dt>剪辑</dt><dd>濑山武司</dd></div>
+      <div class="reveal"><dt>制片</dt><dd>铃木良平・加藤俊三</dd></div>
+      <div class="reveal"><dt>制作</dt><dd>Tokyo Movie Shinsha<small>TMS</small></dd></div>
+      <div class="reveal"><dt>配给</dt><dd>东宝</dd></div>
+      <div class="reveal"><dt>委员会</dt><dd>7 家<small>讲谈社・每日放送・Bandai・博报堂・东宝・LaserDisc・住友商事</small></dd></div>
+      <div class="reveal"><dt>预算</dt><dd>5 亿起<small>最终 7–11 亿日元</small></dd></div>
+      <div class="reveal"><dt>配给收入</dt><dd>7.5 亿日元<small>兴行 19 亿</small></dd></div>
+      <div class="reveal"><dt>入场</dt><dd>约 170 万人次</dd></div>
+      <div class="reveal"><dt>全球票房</dt><dd>4,900 万美元</dd></div>
+      <div class="reveal"><dt>家庭录像</dt><dd>8,000 万美元以上<small>累计销量</small></dd></div>
+      <div class="reveal"><dt>赛璐珞</dt><dd>16 万张以上</dd></div>
+      <div class="reveal"><dt>分镜</dt><dd>738 页<small>笔记初稿约 2,000 页</small></dd></div>
+      <div class="reveal"><dt>分级</dt><dd>R<small>暴力与身体变形</small></dd></div>
+      <div class="wide reveal"><dt>一句话</dt><dd>它画的不是未来，是一个已经把未来用完的城市。</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec" id="s4">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">04</span>
+      <h2>口碑：四张成绩单</h2>
+      <p class="kicker">Scores</p>
+    </div>
+    <div class="scores">
+      <div class="sc hi reveal">
+        <div class="src">Douban · 豆瓣</div>
+        <div class="val">8.5<small>/ 10</small></div>
+        <div class="meta"><b>108,810</b> 人评分 · 五星 43.4% / 四星 41.4% / 三星 13.3% · 未进 Top250</div>
+      </div>
+      <div class="sc reveal">
+        <div class="src">IMDb</div>
+        <div class="val">8.0<small>/ 10</small></div>
+        <div class="meta"><b>约 23.5 万</b> 票 · 与豆瓣差 0.5，是本专题 36 部里分歧最小的一档</div>
+      </div>
+      <div class="sc pair reveal">
+        <div class="src">Rotten Tomatoes</div>
+        <div class="val">88<small>%</small></div>
+        <div class="meta"><b>103</b> 篇影评 · 共识句大意：极其血腥，但作画与动能替现代动画定了标准</div>
+      </div>
+      <div class="sc dim reveal">
+        <div class="src">Metacritic</div>
+        <div class="val">68<small>/ 100</small></div>
+        <div class="meta"><b>22</b> 篇 · 官方判词「普遍好评」，也是四张表里最低的一张</div>
+      </div>
+    </div>
+
+    <ul class="caliber">
+      <li class="reveal"><i>01</i><span><b>豆瓣 8.5 是这一部的主场。</b>五星 43.4%、四星 41.4%，两极评价少，说明它不是靠「神作滤镜」撑起来的，是四星堆上去的。</span></li>
+      <li class="reveal"><i>02</i><span><b>「未进 Top250」不是漏标。</b>条目页确实没有那个角标，回源确认过。8.5 分在这个站上很常见，票池不够两百万就挤不进去。</span></li>
+      <li class="reveal"><i>03</i><span><b>四张表里最低的是 Metacritic 的 68。</b>原因不神秘：1988 年在英美上映时，多数影评人没把动画当电影看，评的是「一部很吵的日本卡通」。</span></li>
+      <li class="reveal"><i>04</i><span><b>日本本土的空白是制度问题。</b>1988 年度日本电影学院奖没有动画部门（2006 年才设），旬报十佳以真人片为主——它无处可提名，而不是被谁打败。</span></li>
+      <li class="reveal"><i>05</i><span><b>票房：</b>日本配给收入 7.5 亿日元、兴行 19 亿、约 170 万人次；全球 4,900 万美元；家庭录像累计 8,000 万美元以上。后面的数字比前面的重要——它是靠录像带在全世界活下来的。</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="s5">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">05</span>
+      <h2>六个人，一个编号</h2>
+      <p class="kicker">Cast</p>
+    </div>
+    <div class="people">
+      <div class="person reveal">
+        <div class="role">LEADER</div>
+        <h4>金田正太郎<small>声・岩田光央</small></h4>
+        <div class="actor">Shotaro Kaneda</div>
+        <p>「胶囊」的老大。红色摩托、红色夹克、嗓门最大。
+        <span><b>他的问题</b>：他以为自己在保护人，其实一直在替别人做决定。</span></p>
+      </div>
+      <div class="person reveal">
+        <div class="role">THE ONE LEFT BEHIND</div>
+        <h4>岛铁雄<small>声・佐佐木望</small></h4>
+        <div class="actor">Tetsuo Shima</div>
+        <p>车队里最瘦的那个。从小被金田护着，也从小被这份「护着」压着。
+        <span><b>他要的</b>：不是力量。是不再需要别人替他出头。</span></p>
+      </div>
+      <div class="person reveal">
+        <div class="role">THE RESISTANCE</div>
+        <h4>恵<small>声・小山茉美</small></h4>
+        <div class="actor">Kei</div>
+        <p>反政府组织里的人。不骑车，不打架，但她知道这座城市的账本在哪。
+        <span><b>她代表</b>：把私事变成公事的那股力量。</span></p>
+      </div>
+      <div class="person reveal">
+        <div class="role">THE COLONEL</div>
+        <h4>敷岛<small>声・石田太郎</small></h4>
+        <div class="actor">Colonel Shikishima</div>
+        <p>自卫队军官。他要的不是胜利，是「不要再发生一次」。
+        <span><b>他最难受的地方</b>：他怕的东西是对的。</span></p>
+      </div>
+      <div class="person reveal">
+        <div class="role">THE RESEARCH</div>
+        <h4>大酉博士</h4>
+        <div class="actor">Dr. Onishi</div>
+        <p>研究负责人。在他眼里没有「人」，只有「读数」。
+        <span><b>他和敷岛的分歧</b>：一个想关掉，一个想再测一次。</span></p>
+      </div>
+      <div class="person reveal">
+        <div class="role">THE CHILD</div>
+        <h4>高志</h4>
+        <div class="actor">Takashi</div>
+        <p>那个穿病号服的孩子。赤脚，个子小得不像话，出现在不该出现的地方。
+        <span><b>他是</b>：整部电影的第一块多米诺。</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s6">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">06</span>
+      <h2>四组对不上的关系</h2>
+      <p class="kicker">Conflicts</p>
+    </div>
+    <div class="cf-list">
+      <div class="cf reveal">
+        <h4><i>01 · 兄弟</i>「保护」这件事，是有代价的</h4>
+        <p>两个人的关系第一分钟就写好了：一个挡在前面，一个跟在后面。挡的人觉得天经地义，跟的人觉得欠着。这部片子最狠的一手，是它<em>让这份欠账忽然有了偿还的能力</em>——然后看着两个人怎么用这份能力互相伤害。不是反目，是位置换了。</p>
+      </div>
+      <div class="cf reveal">
+        <h4><i>02 · 人与编号</i>他记得自己的名字，档案里没有</h4>
+        <p>在军方那栋楼里，铁雄不是铁雄，是一串编号。敷岛不残忍，他甚至有耐心；他只是把「人」和「样本」分得很清楚。这场冲突最难受的地方在于：<em>敷岛怕的东西是对的</em>。一个正确的人，做着一件不对的事。</p>
+      </div>
+      <div class="cf reveal">
+        <h4><i>03 · 私事与公事</i>他想救一个人，她要救所有人</h4>
+        <p>金田一开始只想把朋友带回来。恵要的是另一样东西：让这座城市停下来。两条线在中间撞上——他想救一个人，她要救所有人，而这两件事在这部片子里<em>从来没有同时成立过</em>。他加入她，一半是被逼的。</p>
+      </div>
+      <div class="cf reveal">
+        <h4><i>04 · 两种正确</i>把它关起来，还是把它用完</h4>
+        <p>一个说「杀掉」，一个说「再测一次」。这两种坏完全不一样：一种是为了不再出事，一种是为了知道能出多大事。他们的争论不会有胜负，因为<em>两个人都不是能拍板的那个人</em>——能拍板的人只关心奥运会能不能按时开。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s7">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">07</span>
+      <h2>从漫画到「预言」</h2>
+      <p class="kicker">Lineage</p>
+    </div>
+    <div class="lineage">
+      <div class="ln reveal">
+        <div class="yr">1982</div>
+        <h4>漫画开始连载</h4>
+        <p>大友克洋在《周刊 Young Magazine》上开始画《AKIRA》。他后来说，把电影放在漫画完结之前做，是<b>「最糟糕的主意」</b>——因为得先想好结局，才能倒推该留下哪些情节。</p>
+      </div>
+      <div class="ln reveal">
+        <div class="yr">1988.07.16</div>
+        <h4>电影公映，同一天东京也没了</h4>
+        <p>片头那枚「新型炸弹」的落点日期，就是这部电影的公映日。首周之后，它成了当年少数以「成人向」大规模发行的动画长片。</p>
+      </div>
+      <div class="ln reveal">
+        <div class="yr">1989</div>
+        <h4>北美院线发行</h4>
+        <p>Streamline Pictures 把它带进美国院线，用的是英语配音版。日本动画在西方从此有了一个不是「合家欢」的入口。</p>
+      </div>
+      <div class="ln reveal">
+        <div class="yr">1990</div>
+        <h4>漫画完结，比电影晚两年</h4>
+        <p>电影先收了尾，漫画后收了尾。两个版本的结局不一样，这件事后来被反复讨论：<b>先有电影的那个结局，才有漫画的那个结局。</b></p>
+      </div>
+      <div class="ln reveal">
+        <div class="yr">2001</div>
+        <h4>第二版英语配音，北美扩映</h4>
+        <p>Pioneer 重新配音、重新扩映。这一版让它在 DVD 时代又活了一次。</p>
+      </div>
+      <div class="ln reveal">
+        <div class="yr">2013</div>
+        <h4>东京拿下 2020 年奥运会</h4>
+        <p>申奥成功的当天，评论界开始集体回忆：这部片子里的新东京，也是为二〇二〇年的奥运会建的。</p>
+      </div>
+      <div class="ln now reveal">
+        <div class="yr">2020.02</div>
+        <h4>离奥运 147 天，一句涂鸦冲上热搜</h4>
+        <p>疫情最紧的时候，片中一句与「取消」有关的涂鸦被翻出来，在日本推特上冲到第一。奥运会最终延期——不是这部片子说中了什么，是它<b>把一种恐惧画得太具体了</b>。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s8">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">08</span>
+      <h2>荣誉，与它的空白</h2>
+      <p class="kicker">Honours</p>
+    </div>
+    <div class="awards">
+      <div class="award gold reveal">
+        <div class="yr">1992</div>
+        <div><h4>Silver Scream Award</h4><p>阿姆斯特丹奇幻电影节。它拿到的少数几座奖杯之一，而且来自欧洲的类型片场子，不是日本。</p></div>
+      </div>
+      <div class="award cold reveal">
+        <div class="yr">2007</div>
+        <div><h4>American Anime Awards 最佳动画长片提名</h4><p>四个提名之一，最后输给《最终幻想 VII：降临之子》。这个奖本身也只办了一届。</p></div>
+      </div>
+      <div class="award reveal">
+        <div class="yr">1989</div>
+        <div><h4>北美院线发行</h4><p>日本动画第一次以「成人向」而不是「合家欢」的身份进入美国院线，这条比任何奖都重要。</p></div>
+      </div>
+      <div class="award reveal">
+        <div class="yr">2001</div>
+        <div><h4>Wizard「北美发行动画 Top 50」第 1 位</h4><p>一份垂直媒体的读者榜。它对一代美国动画迷的意义，接近入门教材。</p></div>
+      </div>
+      <div class="award reveal">
+        <div class="yr">2016</div>
+        <div><h4>《好莱坞报道者》「10 部最好的成人动画」第 4 位</h4><p>同榜多是近十年的作品，它是里面最老的一部。</p></div>
+      </div>
+      <div class="award reveal">
+        <div class="yr">—</div>
+        <div><h4>Time Out 影史 50 部动画 · 第 16 位</h4><p>影评人票选，不是读者票选。这个名次比它在豆瓣的分数更说明问题。</p></div>
+      </div>
+      <div class="award reveal">
+        <div class="yr">—</div>
+        <div><h4>Total Film 影史 50 部动画 · 第 5 位</h4><p>同榜前四是《千与千寻》《玩具总动员》一类。</p></div>
+      </div>
+      <div class="award reveal">
+        <div class="yr">—</div>
+        <div><h4>「Akira Slide」进入影史语汇</h4><p>摩托车侧滑进画的那一秒，被后来的动画、电影、游戏反复引用。这个词第一次被记录是 2009 年。</p></div>
+      </div>
+      <div class="award wide reveal">
+        <div class="yr">1992 · 2001</div>
+        <div><h4>罗杰·伊伯特：先当「本周录像推荐」，再给「竖起拇指」</h4><p>他 1992 年在电视节目里把它选为本周录像，2001 年扩映时又给了一次正面评价。一个美国主流影评人，隔九年替同一部日本动画说了两次话——这在当年不常见。</p></div>
+      </div>
+    </div>
+    <p class="note reveal" style="margin-top:36px;max-width:78ch">口径说明：日本电影学院奖 1988 年度没有动画部门，旬报十佳以真人片为主，因此「本土奖项」一栏天然是空的。本页不把「没拿奖」写成「输给谁」，也不把「榜单名次」写成「获奖」。</p>
+  </div>
+</section>
+
+<section class="sec" id="s9">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">09</span>
+      <h2>六处值得看的地方</h2>
+      <p class="kicker">Details</p>
+    </div>
+    <div class="grid6">
+      <div class="g6 reveal">
+        <div class="n">01</div>
+        <h4>十六万张赛璐珞</h4>
+        <p>全片用了十六万张以上的赛璐珞画。这个数字在今天的日本动画里已经不太可能出现——不是技术退步，是成本结构变了。</p>
+      </div>
+      <div class="g6 reveal">
+        <div class="n">02</div>
+        <h4>七百三十八页分镜</h4>
+        <p>大友克洋自己画完分镜：初稿笔记两千页，压到七百三十八页才开机。他同时是原作、脚本、导演——<b>没有人能跟他吵架</b>。</p>
+      </div>
+      <div class="g6 reveal">
+        <div class="n">03</div>
+        <h4>声音先录，口型后画</h4>
+        <p>台词先录好，动画再照着声音画嘴型。这在动画史上是头一回，今天也极少见——大部分动画是反过来的。</p>
+      </div>
+      <div class="g6 reveal">
+        <div class="n">04</div>
+        <h4>甘美兰与能乐</h4>
+        <p>配乐由山城祥二带着 Geinoh Yamashirogumi 做，底子是巴厘岛甘美兰与日本能乐的节奏，合成器只铺在下面。你听到的那种「不属于任何年代」的感觉，来源在这儿。</p>
+      </div>
+      <div class="g6 reveal">
+        <div class="n">05</div>
+        <h4>那一秒的侧滑</h4>
+        <p>摩托车横着滑进画、刹车烟和电火花一起拖出来——这一秒后来有了专有名词，被无数作品致敬。<b>它不只是帅，它把「速度」画成了一件有重量的事。</b></p>
+      </div>
+      <div class="g6 reveal">
+        <div class="n">06</div>
+        <h4>几乎没有 CG 的东京</h4>
+        <p>计算机只帮了几处小忙：博士的波形显示器、落体的轨迹、背景的视差。城市是一层一层画出来的，所以它有厚度，也有脏。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s10">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">10</span>
+      <h2>为什么值得看</h2>
+      <p class="kicker">Why It Lasts</p>
+    </div>
+    <div class="why">
+      <article class="reveal">
+        <h3>它把「动画」这个词在西方的意思改掉了</h3>
+        <p>在它之前，日本动画在西方的标签是「给孩子看的、配了音的、周末电视台放的」。1989 年它进了美国院线，银幕上是一座被炸过两次的城市、一群会说脏话的少年、一具正在变形的身体。**这不是一次出口，是一次改定义**：从那以后，「动画」在英语世界里可以指一部 R 级片。</p>
+        <p>所以它今天的地位，有一部分不在电影里，在发行史里。你看它的时候可以留意一件事：那些后来被无数作品借走的东西——雨夜的高架、红色的摩托、巨大的爆炸圆形、被力量和身体同时背叛的少年——<em>在这部片子里是第一次被凑齐的</em>。</p>
+      </article>
+      <article class="reveal">
+        <h3>它真正的题目不是末日，是「被落下的人」</h3>
+        <p>末日只是布景。这部片子从头到尾在讲一件很小的事：一群人里有一个跟不上的人。他跟不上的时候，没有人停下来；等他忽然跑到了所有人前面，也没有人跟得上他。</p>
+        <p>这就是为什么它的爆炸不让人兴奋，只让人难受——<b>炸掉的东西，是一个人的求救信号放大了一万倍</b>。</p>
+      </article>
+      <article class="reveal">
+        <h3>你看得见画它的手</h3>
+        <p>十六万张画，没有一张是算出来的。霓虹的晕、雨里的水花、楼上掉下来的玻璃，全是人一笔一笔画的。所以它的画面有一种今天很少见的东西：<em>不够完美，但有人在里面</em>。</p>
+        <p>如果你只在手机上看过它的截图，建议找一次大银幕或者好一点的投影。这部片子的音轨和画面是一起压过来的，小屏幕会把那股力量削掉一半。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s11">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">11</span>
+      <h2>观影提示</h2>
+      <p class="kicker">Before You Press Play</p>
+    </div>
+    <div class="tips">
+      <div class="tip reveal">
+        <div class="k">01 · 分级</div>
+        <h4>R，不是合家欢</h4>
+        <p>有相当直接的血腥场面与身体变形镜头，也有一次大规模的城市毁灭。十几岁以下不建议单独看。</p>
+      </div>
+      <div class="tip reveal">
+        <div class="k">02 · 版本</div>
+        <h4>看日语原声</h4>
+        <p>口型是按日语画的，英语配音有两版（1989 / 2001）。原声的那股少年气，配音版很难还原。</p>
+      </div>
+      <div class="tip reveal">
+        <div class="k">03 · 前二十分钟</div>
+        <h4>别急着记人名</h4>
+        <p>人物一股脑涌出来，帮派、军方、组织、媒体同时在场。记不住是正常的，跟着金田走就行。</p>
+      </div>
+      <div class="tip reveal">
+        <div class="k">04 · 剧透</div>
+        <h4>别看解说</h4>
+        <p>它的后半段是一次不间断的升级，被讲一遍就废了。这一部值得你什么都不知道地坐进去。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="verdict">
+  <div class="wrap">
+    <div class="tag reveal">CODA</div>
+    <p class="q reveal"><span>被落下的人不会想变好，</span><span>他只想变强——</span><span>而这座城市，</span><span>刚好给了他</span><span>一个可以变强的理由。</span></p>
+    <p class="src reveal">非片中台词 · 为本页所写</p>
+    <div class="stamp" aria-hidden="true"><div><span>JAPANESE CINEMA</span><span>NO. 36</span><b>阿基拉</b><span>MCMLXXXVIII</span></div></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>日本电影专题 · 第 36 期 ·《AKIRA 阿基拉》（1988，大友克洋）<br>
+    页面数据回源：豆瓣条目 1302770 · IMDb tt0094625 · 英文维基《Akira (1988 film)》· Rotten Tomatoes 与 Metacritic 条目页 · 日本电影学院奖历史沿革（动画部门 2006 年设立）。<br>
+    梗概止于第一幕：铁雄被抬上车，金田被拦在警戒线外。之后发生的事，一个字都不写。</p>
+  </div>
+</footer>
+
+<div id="hud">
+  <b><i></i>梗概</b>
+  <b><i></i>海报</b>
+  <b><i></i>档案</b>
+  <b><i></i>冲突</b>
+  <b><i></i>细节</b>
+</div>
+
+<script>
+(function(){
+  var c = document.getElementById('heroCanvas');
+  if(c){
+    var ctx = c.getContext('2d'), W=0, H=0, motes=[], dpr=Math.min(window.devicePixelRatio||1,2);
+    function size(){
+      W = c.clientWidth; H = c.clientHeight;
+      c.width = Math.round(W*dpr); c.height = Math.round(H*dpr);
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+      build();
+    }
+    function build(){
+      motes=[];
+      var n = Math.round(W/30);
+      if(n > 60) n = 60;
+      for(var i=0;i < n;i++){
+        motes.push({
+          x: Math.random()*W,
+          y: Math.random()*H,
+          r: .5+Math.random()*1.4,
+          vy: -(.08+Math.random()*.2),
+          vx: .05+Math.random()*.14,
+          a: .04+Math.random()*.14,
+          p: Math.random()*6.28
+        });
+      }
+    }
+    function draw(){
+      ctx.clearRect(0,0,W,H);
+      for(var i=0;i<motes.length;i++){
+        var m=motes[i];
+        m.y+=m.vy; m.x+=m.vx; m.p+=0.011;
+        if(m.y < -10){ m.y=H+10; m.x=Math.random()*W; }
+        if(m.x > W+10) m.x = -10;
+        var al = m.a*(0.6+0.4*Math.sin(m.p));
+        ctx.beginPath();
+        ctx.fillStyle='rgba(224,150,90,'+al.toFixed(3)+')';
+        ctx.arc(m.x,m.y,m.r,0,6.2832);
+        ctx.fill();
+      }
+      requestAnimationFrame(draw);
+    }
+    window.addEventListener('resize',size);
+    size(); draw();
+  }
+
+  var revs = document.querySelectorAll('.reveal');
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{threshold:.08, rootMargin:'0px 0px -6% 0px'});
+  revs.forEach(function(e){ io.observe(e); });
+
+  var hud=document.getElementById('hud'), items=[].slice.call(hud.querySelectorAll('b'));
+  function onScroll(){
+    var y=window.scrollY||window.pageYOffset;
+    hud.classList.toggle('on', y > window.innerHeight*0.55);
+    var p = y/(document.body.scrollHeight - window.innerHeight);
+    var idx = Math.min(4, Math.floor(p*5));
+    items.forEach(function(b,i){ b.classList.toggle('on', i===idx); });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    document.querySelectorAll('.reveal').forEach(function(e){ e.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
