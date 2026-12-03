@@ -10,6 +10,8 @@
 # 用法：
 #   ./tools/poster-qa.sh               # 自检 → 纠错 → 提交推送
 #   ./tools/poster-qa.sh --no-commit   # 只自检与纠错，不提交（供 daily-sync.sh 调用）
+#                                      # 注：未修好的海报只记录，退出码仍为 0，
+#                                      #     绝不阻断调用方发布当天推荐内容
 #   ./tools/poster-qa.sh --check-only  # 只自检，不纠错（纯巡检）
 #
 set -euo pipefail
@@ -86,8 +88,14 @@ else
     fi
   done
   if [ "$RECHECK" -ne 0 ]; then
-    echo "!! 三轮复检仍有未通过项，详见 output/poster-audit.md（下次巡检会继续尝试）"
-    exit 1
+    if [ "$NO_COMMIT" -eq 1 ]; then
+      # --no-commit 是给 daily-sync.sh 用的：海报尚未修好只应留在报告里，
+      # 不能让一张问题海报挡住当天推荐内容的提交推送（历史上连续卡过多天）。
+      echo "!! 三轮复检仍有未通过项（--no-commit：仅记录，不阻断内容发布）"
+    else
+      echo "!! 三轮复检仍有未通过项，详见 output/poster-audit.md（下次巡检会继续尝试）"
+      exit 1
+    fi
   fi
 fi
 

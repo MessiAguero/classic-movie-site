@@ -110,21 +110,17 @@ if ! node tools/run-with-timeout.mjs "${ALIAS_RESOLVE_TIMEOUT_MS:-120000}" npm r
   echo "!! 部分别名暂时无法解析，本轮继续，下次重试"
 fi
 
-# 3.5) 海报自检 + 自动纠错
-#      新抓的海报可能抓错图（张冠李戴 / 横版剧照 / 缩略图），
-#      入库前先体检一遍，发现问题当场换图，避免错误海报被发布上线。
-#      能访问的远程旧图先无损迁移到本地，避免下次 CDN 抖动影响页面。
+# 3.5) 海报问题由独立的 poster-qa 定时任务（每天 03:30）和 self-check 处理，
+#      不放在发布前。原因：整站 170+ 张海报的三轮巡检要 20 分钟左右，
+#      既占住维护锁让独立海报任务一直跳过，又曾因一张历史海报的错图 /
+#      图源超时把当天推荐内容卡在 source-html/ 里连续多天没上线。
+#      如需在同步时顺带跑一轮，显式设置 DAILY_POSTER_QA=1。
 if ! node tools/run-with-timeout.mjs "${POSTER_MIGRATE_TIMEOUT_MS:-120000}" node tools/fix-posters.mjs --self-host-all; then
   echo "!! 部分远程海报暂时无法自托管，本轮保留原引用，下次继续"
 fi
-POSTER_DIRTY=0
-if [ -n "$(git status --porcelain -- src/data/gallery.json public/posters 2>/dev/null)" ]; then
-  POSTER_DIRTY=1
-fi
-if [ "$count" -gt 0 ] || [ "$POSTER_DIRTY" -eq 1 ]; then
+if [ "${DAILY_POSTER_QA:-0}" = "1" ]; then
   if ! "$ROOT/tools/poster-qa.sh" --no-commit; then
-    echo "!! 海报自检仍有未修复项，停止发布以避免上线错误海报" >&2
-    exit 1
+    echo "!! 同步内海报自检未完全通过：已记录报告，内容照常发布" >&2
   fi
 fi
 
