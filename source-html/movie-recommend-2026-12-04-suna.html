@@ -362,12 +362,20 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
       <stop offset=".42" stop-color="#d29a56" stop-opacity=".11"/>
       <stop offset="1" stop-color="#d29a56" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="pit37" cx=".5" cy=".12" r=".82">
-      <stop offset="0" stop-color="#3d2d1c"/>
-      <stop offset=".24" stop-color="#1d150d"/>
-      <stop offset=".58" stop-color="#0b0705"/>
-      <stop offset="1" stop-color="#040302"/>
+    <radialGradient id="pit37" cx=".46" cy=".2" r=".86">
+      <stop offset="0" stop-color="#2a1e12"/>
+      <stop offset=".26" stop-color="#160f09"/>
+      <stop offset=".6" stop-color="#0a0604"/>
+      <stop offset="1" stop-color="#030201"/>
     </radialGradient>
+    <radialGradient id="floor37" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#b08550" stop-opacity=".5"/>
+      <stop offset=".42" stop-color="#7d5a36" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#5c4023" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="pitclip37">
+      <path d="M 604 652 C 640 596 744 566 826 569 C 906 572 966 598 986 638 C 1002 672 944 704 862 711 C 784 717 696 708 650 690 C 618 678 592 668 604 652 Z"/>
+    </clipPath>
     <radialGradient id="win37" cx=".5" cy=".5" r=".5">
       <stop offset="0" stop-color="#ffdca4" stop-opacity=".5"/>
       <stop offset=".36" stop-color="#e8ab60" stop-opacity=".15"/>
@@ -375,9 +383,10 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
     </radialGradient>
     <linearGradient id="lip37" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#f6e2ba" stop-opacity="0"/>
-      <stop offset=".18" stop-color="#f6e2ba" stop-opacity=".44"/>
-      <stop offset=".55" stop-color="#fff0d4" stop-opacity=".6"/>
-      <stop offset=".82" stop-color="#f6e2ba" stop-opacity=".3"/>
+      <stop offset=".1" stop-color="#f4dfb4" stop-opacity=".3"/>
+      <stop offset=".34" stop-color="#f8e6c2" stop-opacity=".26"/>
+      <stop offset=".62" stop-color="#f6e2ba" stop-opacity=".12"/>
+      <stop offset=".86" stop-color="#f6e2ba" stop-opacity=".04"/>
       <stop offset="1" stop-color="#f6e2ba" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="crest37" x1="0" y1="0" x2="1" y2="0">
@@ -574,16 +583,28 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
           fill="url(#pit37)"/>
 
     <path d="M 604 652 C 640 596 744 566 826 569 C 906 572 966 598 986 638 L 972 648 C 952 614 900 592 828 590 C 750 588 660 614 622 658 Z"
-          fill="#5c4329" opacity=".4"/>
+          fill="#5c4329" opacity=".22"/>
 
-    <path d="M 604 652 C 640 596 744 566 826 569 C 906 572 966 598 986 638"
-          fill="none" stroke="url(#lip37)" stroke-width="2.4"/>
-    <path d="M 604 652 C 640 596 744 566 826 569 C 906 572 966 598 986 638"
-          fill="none" stroke="#ffefd0" stroke-width="10" stroke-opacity=".08" filter="url(#sb37b)"/>
+    <path d="M 606 650 C 640 600 730 572 802 572"
+          fill="none" stroke="url(#lip37)" stroke-width="2.2" stroke-linecap="round"/>
+    <g id="h37spill" fill="none" stroke-linecap="round">
+      <path d="M 612 636 C 640 604 668 592 700 588 C 676 602 652 622 636 646" fill="#8a6440" stroke="none" opacity=".18"/>
+      <path d="M 610 640 C 634 612 660 598 690 592" stroke="#d9b184" stroke-opacity=".22" stroke-width="1.6"/>
+      <path d="M 616 646 C 640 620 664 606 692 600" stroke="#d9b184" stroke-opacity=".13" stroke-width="1.2"/>
+      <path d="M 622 652 C 646 628 668 614 694 608" stroke="#d9b184" stroke-opacity=".1" stroke-width="1.1"/>
+      <path d="M 700 588 C 686 606 676 628 672 652" stroke="#e6c69a" stroke-opacity=".1" stroke-width="1.4"/>
+    </g>
+    <path d="M 862 578 C 918 586 962 606 982 632"
+          fill="none" stroke="url(#lip37)" stroke-width="1.8" stroke-linecap="round" stroke-opacity=".5"/>
 
     <path d="M 986 638 C 1002 672 944 704 862 711 C 784 717 696 708 650 690 C 618 678 592 668 604 652"
           fill="none" stroke="#000" stroke-opacity=".5" stroke-width="16" filter="url(#sb37b)"/>
 
+    <g clip-path="url(#pitclip37)">
+      <ellipse cx="826" cy="778" rx="330" ry="112" fill="url(#floor37)"/>
+      <path d="M 604 668 C 648 700 744 720 826 724 C 908 726 968 706 998 676 L 998 760 L 604 760 Z" fill="url(#floor37)" opacity=".7"/>
+    </g>
+    <path d="M 700 704 C 780 716 862 716 920 704" fill="none" stroke="#c9a06a" stroke-opacity=".2" stroke-width="1.6"/>
     <ellipse cx="848" cy="652" rx="122" ry="78" fill="url(#win37)" opacity=".85"/>
 
     <g id="h37house">
@@ -610,20 +631,25 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
     </g>
 
     <g id="h37ladder" fill="none" stroke-linecap="round">
-      <path d="M 652 574 C 658 616 674 658 682 696" stroke="#e2cda4" stroke-opacity=".42" stroke-width="2.4"/>
-      <path d="M 702 570 C 708 612 724 654 732 692" stroke="#e2cda4" stroke-opacity=".42" stroke-width="2.4"/>
-      <g stroke="#e8d5ad" stroke-opacity=".35" stroke-width="1.9">
-        <path d="M 656 592 L 706 588"/>
-        <path d="M 660 612 L 710 608"/>
-        <path d="M 665 632 L 715 628"/>
-        <path d="M 669 652 L 719 648"/>
-        <path d="M 673 672 L 723 668"/>
-        <path d="M 677 690 L 727 686"/>
+      <path d="M 690 574 C 694 620 700 664 704 704" stroke="#000" stroke-opacity=".38" stroke-width="9" filter="url(#sb37c)"/>
+      <path d="M 694 572 C 698 620 704 664 708 706" stroke="#17100a" stroke-opacity=".92" stroke-width="3.6"/>
+      <path d="M 722 569 C 726 617 732 661 736 703" stroke="#17100a" stroke-opacity=".92" stroke-width="3.6"/>
+      <g stroke="#e6c99a" stroke-opacity=".5" stroke-width="2.3">
+        <path d="M 695 592 L 723 589"/>
+        <path d="M 696 612 L 724 609"/>
+        <path d="M 697 632 L 725 629"/>
+        <path d="M 698 652 L 726 649"/>
+        <path d="M 700 672 L 728 669"/>
+        <path d="M 701 692 L 729 689"/>
       </g>
+      <path d="M 694 572 L 690 560" stroke="#17100a" stroke-opacity=".9" stroke-width="3.4"/>
+      <path d="M 722 569 L 718 557" stroke="#17100a" stroke-opacity=".9" stroke-width="3.4"/>
+      <path d="M 690 560 L 699 559 M 718 557 L 727 555" stroke="#e6c99a" stroke-opacity=".34" stroke-width="2"/>
+    </g>
       <path d="M 658 586 C 666 634 682 672 688 698" stroke="#000" stroke-opacity=".3" stroke-width="7" filter="url(#sb37c)"/>
     </g>
 
-    <path d="M 958 648 C 972 660 980 674 978 690 C 966 682 960 666 958 648 Z" fill="#3a2a1a" opacity=".8"/>
+    <path d="M 902 690 C 944 682 972 676 986 668 C 968 690 934 700 900 704 Z" fill="#7a5632" opacity=".3" filter="url(#sb37b)"/>
   </g>
 </svg>
 <div class="hero-scrim"></div>
