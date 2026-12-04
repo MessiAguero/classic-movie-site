@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>春宵苦短，少女前进吧！· 日本电影专题 第 37 期</title>
+<meta name="description" content="汤浅政明《春宵苦短，少女前进吧！ 夜は短し歩けよ乙女》（2017）：剧情梗概、人物冲突、六处细节与观看理由。全程不剧透。">
+<style>
+:root{
+  --bg:#08060e; --bg2:#0d0a16; --panel:#131020;
+  --ink:#e8e4da; --dim:#9a9490; --dim2:#6b6570;
+  --line:rgba(233,226,210,.13); --line2:rgba(233,226,210,.055);
+  --ac:#d9a05c; --ac2:#f2d09a;
+  --steel:#7e9484; --steel2:#bfd0c4;
+  --paper:#ece6dc; --sand:#8a6a52;
+  --seal:#a83c48; --seal2:#d4787f;
+  --serif:"Songti SC","Source Han Serif SC","Noto Serif SC",serif;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --latin:"Didot","Optima","Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+  font-size:16px;line-height:1.95;letter-spacing:.012em;-webkit-font-smoothing:antialiased}
+::selection{background:rgba(217,160,92,.3);color:#fff}
+a{color:inherit}
+body::before{content:"";position:fixed;inset:0;z-index:2;pointer-events:none;opacity:.038;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E")}
+.wrap{width:min(1160px,calc(100% - 96px));margin:0 auto}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:max(100vh,880px);overflow:hidden;background:#080604;
+  border-bottom:1px solid rgba(217,160,92,.14)}
+.hero-svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero-scrim{position:absolute;inset:0;
+  background:
+    linear-gradient(to right,rgba(8,6,14,.94) 0%,rgba(8,6,14,.9) 22%,rgba(8,6,14,.76) 38%,rgba(8,6,14,.42) 52%,rgba(8,6,14,.12) 66%,rgba(8,6,14,0) 78%),
+    linear-gradient(to bottom,rgba(8,6,14,.86) 0%,rgba(8,6,14,.5) 12%,rgba(8,6,14,.1) 26%,rgba(8,6,14,0) 44%,rgba(8,6,14,.02) 64%,rgba(8,6,14,.18) 82%,rgba(8,6,14,.4) 100%)}
+#heroCanvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.notice{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;font-size:11px;
+  letter-spacing:.14em;color:rgba(233,226,210,.74);border:1px solid rgba(233,226,210,.2);
+  border-radius:999px;padding:7px 16px;margin-bottom:34px;background:rgba(8,6,14,.5);backdrop-filter:blur(4px)}
+.notice .dot{width:5px;height:5px;border-radius:50%;background:var(--ac);box-shadow:0 0 9px rgba(217,160,92,.8)}
+.hero-in{position:relative;z-index:3;width:min(1160px,calc(100% - 96px));margin:0 auto;
+  min-height:max(100vh,880px);display:flex;flex-direction:column;justify-content:flex-start;
+  padding-top:10.5vh;padding-bottom:64px}
+.eyebrow{display:flex;align-items:center;gap:14px;font-family:var(--latin);font-size:11px;
+  letter-spacing:.34em;color:var(--steel2);text-transform:uppercase;opacity:.88;white-space:nowrap}
+.eyebrow i{display:block;width:52px;height:1px;background:var(--steel2);opacity:.45}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(34px,5.6vw,82px);line-height:1.12;
+  letter-spacing:.24em;margin:26px 0 0;color:#f6f1e5;white-space:nowrap}
+.latin{margin:22px 0 0;font-family:var(--latin);font-size:13px;letter-spacing:.3em;
+  color:rgba(233,226,210,.62)}
+.latin + .latin{margin-top:7px;font-size:10.5px;letter-spacing:.22em;color:rgba(233,226,210,.58)}
+.hero-sub{margin:28px 0 0;max-width:25em;font-size:16px;line-height:2.05;color:rgba(233,226,210,.9);text-wrap:pretty}
+.hero-sub .nb{white-space:nowrap}
+.hero-sub em{font-style:normal;color:#f8f4e9;border-bottom:1px solid rgba(217,160,92,.72);padding-bottom:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:36px;max-width:880px}
+.chip{font-size:11.5px;letter-spacing:.06em;color:rgba(240,236,226,.92);border:1px solid rgba(240,236,226,.18);
+  border-radius:999px;padding:6px 14px;background:rgba(8,6,14,.66);backdrop-filter:blur(7px)}
+.chip b{color:#fff;font-weight:500}
+.scroll-hint{position:absolute;left:auto;right:28px;bottom:44px;z-index:4;
+  font-family:var(--latin);font-size:9.5px;letter-spacing:.42em;color:rgba(233,226,210,.4);
+  display:flex;flex-direction:column;align-items:center;gap:9px}
+.scroll-hint span{display:block;width:1px;height:32px;background:linear-gradient(to bottom,rgba(233,226,210,.5),transparent)}
+
+/* ---------- sections ---------- */
+.sec{padding:112px 0;border-top:1px solid var(--line2)}
+.sec-head{display:flex;align-items:baseline;gap:20px;flex-wrap:wrap;margin-bottom:52px}
+.sec-head .no{font-family:var(--latin);font-size:11px;letter-spacing:.3em;color:var(--steel2);opacity:.9}
+.sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3.1vw,36px);
+  letter-spacing:.05em;margin:0;color:#f6f1e5;flex:1 1 auto}
+.sec-head .kicker{font-family:var(--latin);font-size:10.5px;letter-spacing:.3em;
+  color:var(--dim2);text-transform:uppercase;margin:0}
+.note{font-size:13px;color:var(--dim);line-height:1.9}
+.ednote{max-width:66ch;margin:0 0 56px;padding:26px 28px;border-left:1px solid rgba(217,160,92,.5);
+  background:linear-gradient(100deg,rgba(217,160,92,.08),rgba(8,6,14,0) 72%)}
+.ednote .k{font-family:var(--latin);font-size:9.5px;letter-spacing:.3em;color:var(--ac2);opacity:.9;
+  margin-bottom:10px}
+.ednote p{margin:0;font-size:13.6px;line-height:1.95;color:var(--dim)}
+.ednote p + p{margin-top:12px}
+.ednote p b{color:#eae4d4;font-weight:500}
+
+.intro{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:64px;align-items:start}
+.lede{font-family:var(--serif);font-size:17.5px;line-height:2.22;color:#cfcabd}
+.lede p{margin:0 0 22px;text-wrap:pretty}
+.lede p:first-child::first-letter{float:left;font-size:5.1em;line-height:.82;padding:.06em .14em 0 0;
+  color:#f6f1e5;font-weight:400}
+.lede strong{font-weight:500;color:#f6f1e5}
+.lede .stop{font-family:var(--sans);font-size:12.5px;color:var(--dim2);letter-spacing:.06em}
+.glance{border:1px solid var(--line);background:linear-gradient(160deg,rgba(22,17,11,.95),rgba(10,8,6,.95));
+  padding:30px 28px}
+.glance h3{font-family:var(--latin);font-size:10px;letter-spacing:.34em;color:var(--steel2);
+  margin:0 0 22px;font-weight:400;text-transform:uppercase;opacity:.9}
+.glance dl{margin:0;display:grid;gap:13px}
+.glance div{display:grid;grid-template-columns:62px 1fr;gap:12px;padding-bottom:13px;border-bottom:1px solid var(--line2)}
+.glance div:last-child{border-bottom:0;padding-bottom:0}
+.glance dt{font-size:11.5px;color:var(--dim2);letter-spacing:.1em}
+.glance dd{margin:0;font-size:13.5px;color:#c8c2b4;line-height:1.7}
+.glance dd b{color:#f6f1e5;font-weight:500}
+.glance dd small{display:block;font-size:11px;color:var(--dim2);margin-top:3px}
+.acts{margin-top:74px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;
+  background:var(--line2);border:1px solid var(--line2)}
+.act{background:var(--bg);padding:34px 30px}
+.act .t{font-family:var(--latin);font-size:10px;letter-spacing:.28em;color:var(--steel2);
+  opacity:.9;margin-bottom:14px}
+.act h4{margin:0 0 12px;font-family:var(--serif);font-weight:400;font-size:18px;color:#f6f1e5;letter-spacing:.04em}
+.act p{margin:0;font-size:13.5px;line-height:1.95;color:var(--dim)}
+
+.poster-grid{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1fr);gap:70px;align-items:start}
+.poster-frame{border:1px solid var(--line);padding:14px;background:#080604;
+  box-shadow:0 40px 90px -50px #000, inset 0 0 0 1px rgba(0,0,0,.6)}
+.poster-svg{display:block;width:100%;height:auto}
+.pcap{margin:16px 2px 0;font-family:var(--latin);font-size:9.5px;letter-spacing:.24em;color:var(--dim2)}
+.pnotes{display:grid;gap:28px}
+.pnote{border-left:1px solid var(--line);padding:2px 0 2px 24px}
+.pnote .n{font-family:var(--latin);font-size:10px;letter-spacing:.26em;color:var(--ac2);opacity:.86}
+.pnote h4{margin:8px 0 10px;font-family:var(--serif);font-weight:400;font-size:17px;color:#f6f1e5}
+.pnote p{margin:0;font-size:13.5px;line-height:1.95;color:var(--dim)}
+.pnote p b{color:#eae4d4;font-weight:500}
+.pnote p em{font-style:normal;color:var(--ac2)}
+
+.spec{margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;
+  background:var(--line2);border:1px solid var(--line2)}
+.spec div{background:var(--bg);padding:22px 20px;min-height:92px}
+.spec dt{font-size:10.5px;letter-spacing:.14em;color:var(--dim2);margin-bottom:8px}
+.spec dd{margin:0;font-size:13.5px;color:#c9c3b5;line-height:1.65}
+.spec dd small{display:block;font-size:11px;color:var(--dim2);margin-top:4px;letter-spacing:.02em}
+.spec .wide{grid-column:1/-1;min-height:0;background:linear-gradient(120deg,rgba(217,160,92,.13),rgba(8,6,14,0) 62%)}
+.spec .wide dd{font-family:var(--serif);font-size:17px;color:#f6f1e5;letter-spacing:.05em}
+
+.scores{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.sc{background:var(--bg);padding:32px 30px}
+.sc .src{font-family:var(--latin);font-size:10px;letter-spacing:.28em;color:var(--dim2);text-transform:uppercase}
+.sc .val{font-family:var(--latin);font-size:52px;line-height:1;margin:16px 0 8px;color:#f6f1e5}
+.sc .val small{font-size:15px;color:var(--dim);letter-spacing:.04em;margin-left:6px}
+.sc .meta{font-size:12.5px;color:var(--dim);line-height:1.8}
+.sc .meta b{color:#e3ddcd;font-weight:500}
+.sc.hi .val{color:var(--ac2)}
+.sc.pair .val{font-size:38px;letter-spacing:.02em}
+.sc.dim .val{color:var(--dim2);font-size:31px;letter-spacing:.05em}
+.caliber{margin:52px 0 0;padding:0;list-style:none;display:grid;gap:0;border-top:1px solid var(--line);max-width:1000px}
+.caliber li{display:grid;grid-template-columns:40px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line2);
+  font-size:13.5px;line-height:1.9;color:var(--dim)}
+.caliber li b{color:#eae4d4;font-weight:500}
+.caliber li i{font-family:var(--latin);font-style:normal;font-size:10.5px;letter-spacing:.2em;color:var(--steel2);opacity:.8;padding-top:4px}
+
+.people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.person{background:var(--bg);padding:30px 28px}
+.person .role{font-family:var(--latin);font-size:9.5px;letter-spacing:.26em;color:var(--ac2);opacity:.82}
+.person h4{margin:12px 0 4px;font-family:var(--serif);font-weight:400;font-size:20px;color:#f6f1e5;letter-spacing:.04em}
+.person h4 small{font-size:11.5px;color:var(--dim2);letter-spacing:.08em;margin-left:4px}
+.person .actor{font-size:11.5px;color:var(--dim2);letter-spacing:.08em;margin-bottom:18px}
+.person p{margin:0;font-size:13px;line-height:1.95;color:var(--dim)}
+.person p span{display:block;margin-top:9px;color:#c9c3b5}
+.person p span b{color:var(--ac2);font-weight:400;font-size:12.5px}
+
+.cf-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:64px;margin-top:8px}
+.cf{padding:30px 0 32px;border-bottom:1px solid var(--line2)}
+.cf h4{margin:0 0 12px;font-family:var(--serif);font-weight:400;font-size:17px;color:#f6f1e5;letter-spacing:.04em;line-height:1.6}
+.cf h4 i{display:block;font-family:var(--latin);font-style:normal;font-size:9.5px;letter-spacing:.26em;
+  color:var(--ac2);opacity:.82;margin-bottom:8px}
+.cf p{margin:0;font-size:13.8px;line-height:2;color:var(--dim)}
+.cf p em{font-style:normal;color:#eae4d4}
+
+.awards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.award{background:var(--bg);padding:28px 26px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start}
+.award .yr{font-family:var(--latin);font-size:11px;letter-spacing:.14em;color:var(--dim2);padding-top:3px}
+.award h4{margin:0 0 6px;font-size:14.5px;font-weight:500;color:#f5f0e4;letter-spacing:.02em;line-height:1.6}
+.award p{margin:0;font-size:12.5px;color:var(--dim);line-height:1.78}
+.award.gold{background:linear-gradient(120deg,rgba(217,160,92,.18),rgba(8,6,14,0) 68%);border-left:2px solid rgba(217,160,92,.55)}
+.award.gold h4{color:#f0dcb6}
+.award.cold{background:linear-gradient(120deg,rgba(126,141,139,.1),rgba(8,6,14,0) 68%);border-left:2px solid rgba(126,141,139,.34)}
+.award.cold h4{color:#cfdcd8}
+.award.wide{grid-column:1/-1}
+
+.lineage{position:relative;display:grid;gap:0;border-top:1px solid var(--line)}
+.ln{display:grid;grid-template-columns:132px minmax(0,1fr);column-gap:36px;
+  padding:26px 0;border-bottom:1px solid var(--line2)}
+.ln .yr{grid-column:1;grid-row:1;font-family:var(--latin);font-size:11px;letter-spacing:.2em;
+  color:var(--dim2);padding-top:5px}
+.ln h4{grid-column:2;grid-row:1;margin:0 0 9px;font-family:var(--serif);font-weight:400;font-size:17.5px;
+  color:#f6f1e5;letter-spacing:.03em}
+.ln p{grid-column:2;grid-row:2;margin:0;font-size:13.2px;color:var(--dim);line-height:1.9;max-width:64ch}
+.ln p b{color:#e8e2d3;font-weight:500}
+.ln.now .yr{color:var(--ac2)}
+.ln.now h4{color:#f8f4e9}
+.ln.now h4::after{content:"";display:inline-block;width:6px;height:6px;margin-left:12px;
+  border-radius:50%;background:rgba(217,160,92,.92);vertical-align:middle}
+
+.grid6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.g6{background:var(--bg);padding:32px 28px;min-height:210px}
+.g6 .n{font-family:var(--latin);font-size:9.5px;letter-spacing:.24em;color:var(--ac2);opacity:.86}
+.g6 h4{margin:14px 0 10px;font-family:var(--serif);font-weight:400;font-size:18px;color:#f6f1e5;letter-spacing:.03em;line-height:1.6}
+.g6 p{margin:0;font-size:13px;line-height:1.95;color:var(--dim)}
+.g6 p b{color:#eae4d4;font-weight:500}
+
+.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:60px;row-gap:0}
+.why article{padding:0 0 34px}
+.why article:first-child{grid-column:1/-1;border-bottom:1px solid var(--line2);margin-bottom:34px;padding-bottom:32px}
+.why h3{margin:0 0 14px;font-family:var(--serif);font-weight:400;font-size:21px;color:#f8f4e9;letter-spacing:.04em}
+.why p{margin:0;font-size:14.5px;line-height:2.05;color:#beb9ab}
+.why p + p{margin-top:14px}
+.why article:first-child p{max-width:72ch}
+.why strong,.why b{color:#f6f1e5;font-weight:500}
+.why em{font-style:normal;color:var(--ac2)}
+
+.tips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.tip{background:var(--bg);padding:30px 24px}
+.tip .k{font-family:var(--latin);font-size:9.5px;letter-spacing:.26em;color:var(--ac2);opacity:.86}
+.tip h4{margin:12px 0 10px;font-size:15.5px;font-weight:500;color:#f5f0e4}
+.tip p{margin:0;font-size:12.8px;line-height:1.95;color:var(--dim)}
+
+.verdict{padding:150px 0 120px;border-top:1px solid var(--line2);position:relative;overflow:hidden}
+.verdict .tag{font-family:var(--latin);font-size:9.5px;letter-spacing:.32em;color:var(--dim2);margin-bottom:34px}
+.verdict .q{font-family:var(--serif);font-size:clamp(22px,3vw,35px);line-height:1.8;letter-spacing:.06em;
+  color:#f8f4e9;margin:0;max-width:24em}
+.verdict .q span{display:block}
+.verdict .src{margin-top:36px;font-size:12px;color:var(--dim2);letter-spacing:.04em;line-height:1.9}
+.stamp{position:absolute;right:200px;bottom:92px;width:152px;height:152px;border:1px solid rgba(168,60,72,.85);
+  border-radius:50%;display:grid;place-items:center;color:rgba(201,116,92,1);text-align:center;
+  transform:rotate(-7deg);box-shadow:inset 0 0 0 4px rgba(168,60,72,.14)}
+.stamp div{display:grid;gap:7px;justify-items:center}
+.stamp span{font-family:var(--latin);font-size:7.4px;letter-spacing:.07em;opacity:.95;line-height:1.2}
+.stamp b{font-family:var(--serif);font-size:12.5px;letter-spacing:.01em;font-weight:400;line-height:1.2;
+  padding:6px 4px;border-top:1px solid rgba(168,60,72,.55);border-bottom:1px solid rgba(168,60,72,.55)}
+
+footer{padding:70px 0 180px;border-top:1px solid var(--line2)}
+footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-height:2}
+
+#hud{position:fixed;right:14px;top:50%;transform:translateY(-50%);z-index:20;display:grid;gap:16px;
+  opacity:0;transition:opacity .7s ease;pointer-events:none}
+#hud.on{opacity:1}
+#hud b{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:400;font-size:13px;
+  color:var(--dim2);letter-spacing:.1em;transition:color .5s}
+#hud b i{display:block;width:16px;height:1px;background:var(--dim2);transition:all .5s}
+#hud b.on{color:#f8f4e9}
+#hud b.on i{width:30px;background:var(--ac2)}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.22,.61,.36,1),transform .9s cubic-bezier(.22,.61,.36,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1380px){
+  #hud{display:none}
+}
+@media (min-width:1041px) and (max-width:1380px){
+  .hero-svg{transform:translateY(3vh)}
+}
+@media (max-width:1000px){
+  .intro{grid-template-columns:1fr;gap:48px}
+  .poster-grid{grid-template-columns:1fr;gap:46px}
+  .poster-frame{max-width:500px}
+  .scores,.awards{grid-template-columns:1fr}
+  .spec{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .people{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid6{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tips{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .acts{grid-template-columns:1fr}
+  #hud{display:none}
+}
+@media (min-width:761px) and (max-width:1040px){
+  .scroll-hint{display:none}
+  .hero-svg{transform:translateY(5vh)}
+  .chips{gap:8px}
+  .chip{font-size:11px;padding:6px 12px;letter-spacing:.04em}
+  .hero-scrim{background:
+    linear-gradient(to right,rgba(8,6,14,.97) 0%,rgba(8,6,14,.93) 30%,rgba(8,6,14,.78) 46%,rgba(8,6,14,.44) 60%,rgba(8,6,14,.14) 76%,rgba(8,6,14,0) 88%),
+    linear-gradient(to bottom,rgba(8,6,14,.92) 0%,rgba(8,6,14,.78) 14%,rgba(8,6,14,.56) 30%,rgba(8,6,14,.38) 44%,rgba(8,6,14,.26) 54%,rgba(8,6,14,.2) 64%,rgba(8,6,14,.16) 74%,rgba(8,6,14,.22) 84%,rgba(8,6,14,.34) 93%,rgba(8,6,14,.46) 100%)}
+}
+@media (min-width:761px) and (max-width:1000px){
+  .hero-sub{max-width:20.5em}
+}
+@media (max-width:760px){
+  .hero-svg{transform:translateY(5vh)}
+  #h37scene{transform:translateX(-80px)}
+  .hero-scrim{background:
+    linear-gradient(to right,rgba(8,6,14,.9) 0%,rgba(8,6,14,.72) 38%,rgba(8,6,14,.36) 62%,rgba(8,6,14,.1) 82%,rgba(8,6,14,0) 94%),
+    linear-gradient(to bottom,rgba(8,6,14,.88) 0%,rgba(8,6,14,.88) 22%,rgba(8,6,14,.86) 34%,rgba(8,6,14,.82) 44%,rgba(8,6,14,.75) 52%,rgba(8,6,14,.64) 59%,rgba(8,6,14,.48) 65%,rgba(8,6,14,.3) 72%,rgba(8,6,14,.18) 80%,rgba(8,6,14,.16) 87%,rgba(8,6,14,.3) 94%,rgba(8,6,14,.46) 100%)}
+  body{font-size:15px;line-height:1.9}
+  .wrap,.hero-in{width:calc(100% - 40px)}
+  .hero{min-height:max(100vh,740px)}
+  .hero-in{min-height:max(100vh,740px);padding-top:8vh;padding-bottom:96px}
+  h1{font-size:clamp(30px,8.4vw,50px);letter-spacing:.16em}
+  .hero-sub{font-size:14.5px;line-height:1.95;max-width:27em}
+  .eyebrow{font-size:9.6px;letter-spacing:.18em;gap:9px}
+  .eyebrow i{width:26px}
+  .notice{font-size:10.4px;letter-spacing:.06em;padding:6px 13px}
+  .sec{padding:76px 0}
+  .sec-head{margin-bottom:36px;gap:12px}
+  .ednote{margin-bottom:40px;padding:22px 20px}
+  .spec{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .spec dd{font-size:12.4px}
+  .spec dd small{font-size:10.4px}
+  .people,.grid6,.tips{grid-template-columns:1fr}
+  .cf-list{grid-template-columns:1fr}
+  .ln{grid-template-columns:1fr;row-gap:6px;padding:22px 0}
+  .ln .yr{grid-column:1;grid-row:1;padding-top:0}
+  .ln h4{grid-column:1;grid-row:2;margin-bottom:8px}
+  .ln p{grid-column:1;grid-row:3}
+  .why{grid-template-columns:1fr}
+  .lede{font-size:16px;line-height:2.05}
+  .lede p:first-child::first-letter{font-size:3.9em;line-height:.88;padding:.04em .1em 0 0}
+  .sc .val{font-size:44px}
+  .sc.pair .val{font-size:32px}
+  .verdict{padding:96px 0 88px}
+  .stamp{position:static;margin-top:48px;transform:rotate(-4deg)}
+  .chips{max-width:100%;padding-top:0;margin-top:26px}
+  footer{padding-bottom:120px}
+  .scroll-hint{display:none}
+  .chip{font-size:11px;padding:5px 11px;letter-spacing:.03em}
+}
+@media (min-width:1001px) and (max-height:860px){
+  .hero,.hero-in{min-height:max(100vh,760px)}
+  .scroll-hint{left:auto;right:22px;transform:none}
+}
+@media (max-width:420px){
+  .lede p:first-child::first-letter{font-size:3.4em}
+  .notice{margin-bottom:22px;font-size:10.5px;padding:6px 13px}
+  h1{font-size:clamp(28px,7.6vw,42px);margin-top:20px;letter-spacing:.14em}
+  .latin{margin-top:14px;font-size:11px;letter-spacing:.2em}
+  .latin + .latin{font-size:9.5px;letter-spacing:.14em}
+  .hero-sub{margin-top:22px;font-size:13.8px}
+}
+@media (max-width:380px){
+  .wrap,.hero-in{width:calc(100% - 32px)}
+  .chip{font-size:10.5px;padding:5px 11px}
+  .glance{padding:24px 20px}
+  h1{font-size:clamp(26px,7vw,34px)}
+}
+@media (max-width:760px) and (max-height:700px){
+  .hero{min-height:100vh}
+  .hero-in{min-height:100vh;padding-top:6vh}
+  .hero-svg{transform:translateY(4vh)}
+  .notice{margin-bottom:16px;font-size:10px;padding:5px 12px}
+  h1{margin-top:14px;font-size:clamp(26px,6.6vw,34px)}
+  .latin{margin-top:12px;font-size:10.5px}
+  .latin + .latin{font-size:9px;margin-top:5px}
+  .hero-sub{margin-top:16px;font-size:13.2px;line-height:1.82}
+  .chips{margin-top:20px}
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+<svg class="hero-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="nsky37" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#05040b"/>
+      <stop offset=".4" stop-color="#0a0917"/>
+      <stop offset=".74" stop-color="#1b1423"/>
+      <stop offset="1" stop-color="#33232a"/>
+    </linearGradient>
+    <radialGradient id="nglow37" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#e8a35f" stop-opacity=".26"/>
+      <stop offset=".44" stop-color="#b06a3a" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#b06a3a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nwater37" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#33232c"/>
+      <stop offset=".14" stop-color="#1e1729"/>
+      <stop offset=".46" stop-color="#100c19"/>
+      <stop offset="1" stop-color="#07050d"/>
+    </linearGradient>
+    <linearGradient id="nrefl37" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd9a3" stop-opacity=".34"/>
+      <stop offset=".34" stop-color="#e8a35f" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#c9853f" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="nlan37" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffe9c4" stop-opacity=".5"/>
+      <stop offset=".36" stop-color="#f3c382" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#c9853f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="npaper37" x1=".1" y1="0" x2=".9" y2="1">
+      <stop offset="0" stop-color="#ffe0ae"/>
+      <stop offset=".42" stop-color="#f0b46e"/>
+      <stop offset="1" stop-color="#a85f2c"/>
+    </linearGradient>
+    <filter id="nsoft37" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <filter id="nsoft37b" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="nsoft37c" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.4"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1440" height="572" fill="url(#nsky37)"/>
+  <ellipse cx="1120" cy="556" rx="560" ry="220" fill="url(#nglow37)"/>
+
+  <path d="M -40 566 L -40 536 C 110 538 190 524 292 526 C 372 528 424 514 516 518
+           C 596 522 654 510 754 514 C 854 518 936 526 1036 522 C 1136 518 1236 530 1336 526
+           C 1398 524 1440 528 1480 526 L 1480 566 Z" fill="#0a0813"/>
+  <path d="M -40 566 L -40 548 C 140 550 260 540 400 542 C 540 544 640 534 800 536
+           C 960 538 1120 546 1300 542 C 1380 540 1440 544 1480 542 L 1480 566 Z" fill="#06050c" opacity=".85"/>
+
+  <g fill="#f0b96f">
+    <rect x="168" y="542" width="7" height="10" opacity=".3"/>
+    <rect x="214" y="548" width="5" height="8" opacity=".22"/>
+    <rect x="296" y="536" width="6" height="12" opacity=".26"/>
+    <rect x="452" y="532" width="8" height="10" opacity=".32"/>
+    <rect x="604" y="528" width="6" height="9" opacity=".2"/>
+    <rect x="712" y="534" width="5" height="8" opacity=".24"/>
+    <rect x="884" y="540" width="7" height="10" opacity=".28"/>
+    <rect x="1042" y="532" width="6" height="9" opacity=".22"/>
+    <rect x="1216" y="544" width="5" height="8" opacity=".18"/>
+  </g>
+
+  <rect x="0" y="566" width="1440" height="238" fill="url(#nwater37)"/>
+
+  <g stroke="#f0b96f" fill="none" stroke-linecap="round">
+    <path d="M -40 592 C 200 596 420 590 660 594 C 900 598 1180 592 1480 596" stroke-width="1.6" stroke-opacity=".1"/>
+    <path d="M -40 626 C 240 630 460 624 700 628 C 940 632 1200 626 1480 630" stroke-width="1.4" stroke-opacity=".07"/>
+    <path d="M -40 672 C 260 676 500 670 740 674 C 980 678 1220 672 1480 676" stroke-width="1.2" stroke-opacity=".05"/>
+    <path d="M -40 726 C 280 730 520 724 760 728 C 1000 732 1240 726 1480 730" stroke-width="1.2" stroke-opacity=".05"/>
+  </g>
+
+  <g id="h37refl">
+    <rect x="596" y="660" width="32" height="132" fill="url(#nrefl37)" filter="url(#nsoft37b)"/>
+    <rect x="668" y="664" width="34" height="136" fill="url(#nrefl37)" filter="url(#nsoft37b)"/>
+    <rect x="740" y="668" width="34" height="138" fill="url(#nrefl37)" filter="url(#nsoft37b)"/>
+    <rect x="812" y="670" width="34" height="138" fill="url(#nrefl37)" filter="url(#nsoft37b)"/>
+    <rect x="884" y="666" width="34" height="134" fill="url(#nrefl37)" filter="url(#nsoft37b)"/>
+    <rect x="956" y="662" width="32" height="130" fill="url(#nrefl37)" filter="url(#nsoft37b)"/>
+  </g>
+
+  <path d="M -40 800 C 160 796 360 790 560 786 C 760 782 960 782 1160 786
+           C 1280 788 1400 792 1480 794 L 1480 920 L -40 920 Z" fill="#08060e"/>
+  <path d="M -40 800 C 160 796 360 790 560 786 C 760 782 960 782 1160 786
+           C 1280 788 1400 792 1480 794" fill="none" stroke="#c8a274" stroke-opacity=".1" stroke-width="2"/>
+  <g stroke="#000" stroke-opacity=".4" stroke-width="2">
+    <path d="M 60 838 L 200 834 M 240 832 L 380 828 M 420 826 L 560 822 M 600 820 L 740 818"/>
+  </g>
+
+  <g id="h37posts">
+    <rect x="557" y="418" width="7" height="380" fill="#0a0813"/>
+    <rect x="557" y="418" width="2" height="380" fill="#c8a274" opacity=".14"/>
+    <rect x="1043" y="418" width="7" height="380" fill="#0a0813"/>
+    <rect x="1043" y="418" width="2" height="380" fill="#c8a274" opacity=".14"/>
+    <path d="M 560 584 Q 803 620 1046 584" fill="none" stroke="#0d0a14" stroke-width="3.4"/>
+    <path d="M 560 582 Q 803 618 1046 582" fill="none" stroke="#c8a274" stroke-opacity=".22" stroke-width="1.2"/>
+  </g>
+
+  <g id="h37lanterns">
+    <ellipse cx="612" cy="626" rx="72" ry="66" fill="url(#nlan37)"/>
+    <ellipse cx="684" cy="633" rx="74" ry="68" fill="url(#nlan37)"/>
+    <ellipse cx="756" cy="636" rx="76" ry="70" fill="url(#nlan37)"/>
+    <ellipse cx="828" cy="637" rx="76" ry="70" fill="url(#nlan37)"/>
+    <ellipse cx="900" cy="634" rx="74" ry="68" fill="url(#nlan37)"/>
+    <ellipse cx="972" cy="628" rx="72" ry="66" fill="url(#nlan37)"/>
+    <g>
+      <rect x="589" y="591" width="46" height="62" rx="13" fill="url(#npaper37)"/>
+      <rect x="593" y="589" width="38" height="5" rx="2" fill="#2a1b10"/>
+      <rect x="593" y="650" width="38" height="5" rx="2" fill="#2a1b10"/>
+      <path d="M 590 610 L 634 610 M 590 626 L 634 626 M 590 642 L 634 642" stroke="#8a4d1e" stroke-opacity=".3" stroke-width="1.4"/>
+    </g>
+    <g>
+      <rect x="661" y="598" width="46" height="62" rx="13" fill="url(#npaper37)"/>
+      <rect x="665" y="596" width="38" height="5" rx="2" fill="#2a1b10"/>
+      <rect x="665" y="657" width="38" height="5" rx="2" fill="#2a1b10"/>
+      <path d="M 662 617 L 706 617 M 662 633 L 706 633 M 662 649 L 706 649" stroke="#8a4d1e" stroke-opacity=".3" stroke-width="1.4"/>
+    </g>
+    <g>
+      <rect x="733" y="601" width="46" height="62" rx="13" fill="url(#npaper37)"/>
+      <rect x="737" y="599" width="38" height="5" rx="2" fill="#2a1b10"/>
+      <rect x="737" y="660" width="38" height="5" rx="2" fill="#2a1b10"/>
+      <path d="M 734 620 L 778 620 M 734 636 L 778 636 M 734 652 L 778 652" stroke="#8a4d1e" stroke-opacity=".3" stroke-width="1.4"/>
+    </g>
+    <g>
+      <rect x="805" y="602" width="46" height="62" rx="13" fill="url(#npaper37)"/>
+      <rect x="809" y="600" width="38" height="5" rx="2" fill="#2a1b10"/>
+      <rect x="809" y="661" width="38" height="5" rx="2" fill="#2a1b10"/>
+      <path d="M 806 621 L 850 621 M 806 637 L 850 637 M 806 653 L 850 653" stroke="#8a4d1e" stroke-opacity=".3" stroke-width="1.4"/>
+    </g>
+    <g>
+      <rect x="877" y="599" width="46" height="62" rx="13" fill="url(#npaper37)"/>
+      <rect x="881" y="597" width="38" height="5" rx="2" fill="#2a1b10"/>
+      <rect x="881" y="658" width="38" height="5" rx="2" fill="#2a1b10"/>
+      <path d="M 878 618 L 922 618 M 878 634 L 922 634 M 878 650 L 922 650" stroke="#8a4d1e" stroke-opacity=".3" stroke-width="1.4"/>
+    </g>
+    <g>
+      <rect x="949" y="593" width="46" height="62" rx="13" fill="url(#npaper37)"/>
+      <rect x="953" y="591" width="38" height="5" rx="2" fill="#2a1b10"/>
+      <rect x="953" y="652" width="38" height="5" rx="2" fill="#2a1b10"/>
+      <path d="M 950 612 L 994 612 M 950 628 L 994 628 M 950 644 L 994 644" stroke="#8a4d1e" stroke-opacity=".3" stroke-width="1.4"/>
+    </g>
+  </g>
+
+  <g fill="#e8b7c0">
+    <ellipse cx="952" cy="452" rx="9" ry="5" opacity=".3" transform="rotate(-24 952 452)"/>
+    <ellipse cx="1096" cy="516" rx="8" ry="4.5" opacity=".22" transform="rotate(18 1096 516)"/>
+    <ellipse cx="842" cy="430" rx="7" ry="4" opacity=".2" transform="rotate(-8 842 430)"/>
+  </g>
+</svg>
+<div class="hero-scrim"></div>
+<canvas id="heroCanvas"></canvas>
+
+<div class="hero-in">
+  <span class="notice"><i class="dot"></i>不剧透 · 梗概止于第一幕的最后一场</span>
+  <div class="eyebrow">Japanese Cinema<i></i>No.37</div>
+  <h1>春宵苦短</h1>
+  <p class="latin">THE NIGHT IS SHORT, WALK ON GIRL</p>
+  <p class="latin">MASAAKI YUASA · 2017</p>
+  <p class="hero-sub">五月的京都，木屋町。社团前辈的婚礼上，她第一次喝到那种深褐色的酒，说今晚要把这条街喝遍。他跟在后面，隔两张桌子、三条街、一整条河——他喜欢她一年了，<em>还没说出口</em>。</p>
+  <div class="chips">
+    <span class="chip">豆瓣 <b>8.7</b></span>
+    <span class="chip">IMDb <b>7.5</b></span>
+    <span class="chip">日本学院奖 <b>最佳动画</b></span>
+    <span class="chip"><b>93</b> 分钟</span>
+    <span class="chip">动画 · <b>2017</b></span>
+  </div>
+</div>
+<div class="scroll-hint">SCROLL<span></span></div>
+</header>
+
+<section class="sec" id="s1">
+  <div class="wrap">
+    <div class="ednote reveal">
+      <div class="k">Editor's Note · 第 37 期</div>
+      <p>三十七期里，这是<strong>第一次做一部 2017 年的片子</strong>，也是第一次做汤浅政明。它不算「老片」，所以我得先把这一句说清楚：这里的「经典」不是指年代，是指<strong>十年后还会被新一代观众重新找到</strong>。这一部在豆瓣有十五万六千人打分，8.7——是本专题三十七部里分数最高的一部。</p>
+      <p>所以这一页的视觉只留一种材质：<strong>夜</strong>。一条河、一串纸灯笼、一张木台，没有人物，没有街景全貌。全页唯一会发光的东西，是那六盏灯。</p>
+      <p>数据上有一根刺要先挑出来：豆瓣 8.7，IMDb 7.5，<strong>差 1.2，是本专题中外分歧最大的一次</strong>。它靠的不是普世情感，是语速、谐音、落语式的对话和一堆京都本地的梗——这些过不了字幕。下面的「口碑」一节会把这件事正面写清楚，不装作没看见。</p>
+    </div>
+
+    <div class="intro">
+      <div class="lede reveal">
+        <p>五月的京都，木屋町。一家料理店的二楼挤满了人：大学社团的一位学长结婚了，来的全是当年一起喝酒、一起胡闹的老社员。前辈坐在靠门的位置——不是因为喜欢靠门，是因为她要来，坐这儿能第一个看见她。</p>
+        <p>他喜欢她一年了。同一个社团，她比他低一届。这一年他一直在执行一套自己命名的计划，叫「<strong>ナカメ作戦</strong>」，全称是「なるべく彼女の目に止まる」，意思是「尽量出现在她的视线里」。今天是这套计划第一次遇到正式场合，他穿了自己最好的一件衬衫。</p>
+        <p>她来了，坐在长桌的另一头。有人给她倒了一杯深褐色的酒，说是这家店的招牌。她喝了一口，眼睛亮了一下——不是被呛到，是被打开。她说，今晚她想把这条街喝遍。</p>
+        <p>散场的时候，前辈在门口等她。她从他身边走过去，脚步很快，像有人在前面叫她。</p>
+        <p><strong>他站在木屋町的路口，第一次发现这条街比他以为的长得多。</strong></p>
+        <p class="stop">（梗概到此为止。他站在路口的那一秒，是本页允许自己写到的最后一格。）</p>
+      </div>
+
+      <aside class="glance reveal">
+        <h3>At A Glance</h3>
+        <dl>
+          <div><dt>导演</dt><dd><b>汤浅政明</b><small>《心理游戏》《四叠半神话大系》</small></dd></div>
+          <div><dt>原作</dt><dd>森见登美彦<small>同名长篇小说，2006</small></dd></div>
+          <div><dt>脚本</dt><dd>上田诚<small>剧团「欧洲企划」</small></dd></div>
+          <div><dt>音乐</dt><dd>大岛满<small>主题歌 ASIAN KUNG-FU GENERATION</small></dd></div>
+          <div><dt>片长</dt><dd><b>93 分钟</b><small>2017-04-07 公映</small></dd></div>
+          <div><dt>画面</dt><dd>彩色 · 动画<small>Science SARU 制作</small></dd></div>
+        </dl>
+      </aside>
+    </div>
+
+    <div class="acts">
+      <div class="act reveal">
+        <div class="t">ACT I · 婚礼的第三杯</div>
+        <h4>酒是门</h4>
+        <p>她第一次喝到那种酒，就知道自己以前喝过的都不算。这一杯把她从「来参加婚礼的人」变成了「今晚要上街的人」。</p>
+      </div>
+      <div class="act reveal">
+        <div class="t">ACT II · 这条街的规矩</div>
+        <h4>什么都有价钱</h4>
+        <p>酒有价，故事有主，位置有先后。她一路往前，一路有人在后面替她把账结掉。</p>
+      </div>
+      <div class="act reveal">
+        <div class="t">ACT III · 天亮以前</div>
+        <h4>他还在找她</h4>
+        <p>她已经走过了他还没走到的地方。两个人在同一座城里，用两种速度过同一个晚上。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s2">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">02</span>
+      <h2>概念海报</h2>
+      <p class="kicker">One Object</p>
+    </div>
+    <div class="poster-grid">
+      <div class="reveal">
+        <div class="poster-frame">
+<svg class="poster-svg" viewBox="0 0 1000 1250" aria-hidden="true">
+  <defs>
+    <radialGradient id="pbg37" cx=".42" cy=".3" r=".82">
+      <stop offset="0" stop-color="#1a1322"/>
+      <stop offset=".48" stop-color="#0e0a16"/>
+      <stop offset="1" stop-color="#05040a"/>
+    </radialGradient>
+    <linearGradient id="pliq37" x1=".2" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#f7b7a8"/>
+      <stop offset=".28" stop-color="#dd7f86"/>
+      <stop offset=".62" stop-color="#a83d58"/>
+      <stop offset="1" stop-color="#5e1f33"/>
+    </linearGradient>
+    <linearGradient id="pglass37" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".1"/>
+      <stop offset=".16" stop-color="#ffffff" stop-opacity=".03"/>
+      <stop offset=".72" stop-color="#ffffff" stop-opacity=".02"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".09"/>
+    </linearGradient>
+    <linearGradient id="ptable37" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#161020"/>
+      <stop offset=".3" stop-color="#0d0a15"/>
+      <stop offset="1" stop-color="#07050c"/>
+    </linearGradient>
+    <radialGradient id="ppool37" cx=".5" cy=".4" r=".5">
+      <stop offset="0" stop-color="#e8a35f" stop-opacity=".2"/>
+      <stop offset=".5" stop-color="#b06a3a" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#b06a3a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pglow37" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffcf9a" stop-opacity=".34"/>
+      <stop offset=".42" stop-color="#d9853f" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#d9853f" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="psoft37" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+    <filter id="psoft37b" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <filter id="psoft37c" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.6"/>
+    </filter>
+    <clipPath id="pclip37">
+      <path d="M 320 560 L 344 862 Q 348 884 420 884 Q 492 884 496 862 L 520 560 Z"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0" y="0" width="1000" height="1250" fill="url(#pbg37)"/>
+
+  <path d="M 0 902 L 1000 902 L 1000 1250 L 0 1250 Z" fill="url(#ptable37)"/>
+  <ellipse cx="420" cy="944" rx="330" ry="120" fill="url(#ppool37)"/>
+  <path d="M 0 902 L 1000 902" stroke="#c8a274" stroke-opacity=".08" stroke-width="2"/>
+
+  <ellipse cx="420" cy="908" rx="152" ry="36" fill="#0f0b17"/>
+  <ellipse cx="420" cy="906" rx="152" ry="36" fill="none" stroke="#c8a274" stroke-opacity=".12" stroke-width="1.6"/>
+
+  <path d="M 344 862 Q 348 884 420 884 Q 492 884 496 862 L 500 806 L 340 806 Z" fill="#000" opacity=".28" filter="url(#psoft37b)"/>
+
+  <g clip-path="url(#pclip37)">
+    <path d="M 328.6 668 A 91.4 23 0 0 0 511.4 668 L 496 862 Q 492 884 420 884 Q 348 884 344 862 Z" fill="url(#pliq37)"/>
+    <ellipse cx="420" cy="668" rx="91.4" ry="23" fill="#f2a89c" opacity=".55"/>
+    <ellipse cx="414" cy="666" rx="62" ry="14" fill="#ffd0bd" opacity=".35"/>
+    <ellipse cx="420" cy="810" rx="150" ry="90" fill="#000" opacity=".18" filter="url(#psoft37b)"/>
+  </g>
+
+  <path d="M 320 560 L 344 862 Q 348 884 420 884 Q 492 884 496 862 L 520 560 Z" fill="url(#pglass37)"/>
+  <ellipse cx="420" cy="560" rx="100" ry="26" fill="none" stroke="#f4dcc4" stroke-opacity=".42" stroke-width="3"/>
+  <ellipse cx="420" cy="560" rx="100" ry="26" fill="none" stroke="#ffffff" stroke-opacity=".1" stroke-width="8" filter="url(#psoft37c)"/>
+
+  <path d="M 352 596 C 344 660 346 760 352 828" stroke="#ffffff" stroke-opacity=".13" stroke-width="7" fill="none" stroke-linecap="round" filter="url(#psoft37c)"/>
+  <path d="M 480 606 C 486 668 486 754 480 820" stroke="#ffffff" stroke-opacity=".06" stroke-width="5" fill="none" stroke-linecap="round" filter="url(#psoft37c)"/>
+  <ellipse cx="420" cy="556" rx="150" ry="34" fill="url(#pglow37)"/>
+
+  <g fill="#e8b7c0">
+    <ellipse cx="600" cy="930" rx="26" ry="13" opacity=".5" transform="rotate(-18 600 930)"/>
+    <ellipse cx="648" cy="962" rx="20" ry="10" opacity=".36" transform="rotate(24 648 962)"/>
+  </g>
+  <g stroke="#e8b7c0" stroke-opacity=".22" stroke-width="1.2" fill="none">
+    <path d="M 578 934 C 592 928 610 926 622 930"/>
+  </g>
+
+  <path d="M 700 60 L 700 1200" stroke="#c8a274" stroke-opacity=".09" stroke-width="1"/>
+
+  <g id="p37title" fill="#f2e9d6" font-family="Songti SC, Source Han Serif SC, serif">
+    <text x="762" y="792" font-size="42" letter-spacing="4">春</text>
+    <text x="762" y="854" font-size="42" letter-spacing="4">宵</text>
+    <text x="762" y="916" font-size="42" letter-spacing="4">苦</text>
+    <text x="762" y="978" font-size="42" letter-spacing="4">短</text>
+  </g>
+  <text x="762" y="1024" fill="#b9b0a4" font-family="Songti SC, serif" font-size="15" letter-spacing="2.6">少女前进吧！</text>
+
+  <g fill="#9a9490" font-family="Didot, Optima, serif" font-size="10.5" letter-spacing="3.6">
+    <text x="60" y="1176">THE NIGHT IS SHORT, WALK ON GIRL</text>
+    <text x="60" y="1200" fill="#6b6570" font-size="9">Y O R U &#160; W A &#160; M I J I K A S H I &#160; · &#160; 2 0 1 7</text>
+  </g>
+
+  <g id="p37seal">
+    <rect x="756" y="1052" width="74" height="74" rx="3" fill="none" stroke="#b03a48" stroke-width="2.4" stroke-opacity=".85"/>
+    <g fill="#d4787f" font-family="Songti SC, serif" font-size="25" text-anchor="middle">
+      <text x="793" y="1086">三</text>
+      <text x="793" y="1116">七</text>
+    </g>
+  </g>
+</svg>
+        </div>
+        <p class="pcap">Concept Poster · 无人物 · 纯矢量</p>
+      </div>
+
+      <div class="pnotes">
+        <div class="pnote reveal">
+          <div class="n">01</div>
+          <h4>整幅画只有一处是暖的</h4>
+          <p>玻璃杯以外全是冷的。这部片子把所有的暖色都攒起来，留给了酒——<b>不是装饰，是叙事</b>：暖的那一块，就是她想去的地方。</p>
+        </div>
+        <div class="pnote reveal">
+          <div class="n">02</div>
+          <h4>杯口的椭圆是斜的</h4>
+          <p>整部电影没有一个水平的镜头。街是斜的、桌子是斜的、人走路时地板会跟着歪——<em>因为摄影机一直站在一个喝了酒的人的身后</em>。</p>
+        </div>
+        <div class="pnote reveal">
+          <div class="n">03</div>
+          <h4>液面是一条时间线</h4>
+          <p>杯里的酒少一点，夜里就过去一段。这部片子的时间不是用钟走的，是用<strong>喝掉多少</strong>走的——所以它可以在一个晚上里塞进一整个季节。</p>
+        </div>
+        <div class="pnote reveal">
+          <div class="n">04</div>
+          <h4>花瓣落在桌上，不在杯里</h4>
+          <p>五月，京都的樱花早谢了。这两片是掉在桌上的——<em>她来的时候它们就在那儿，走的时候还在那儿</em>。整晚发生的一切，对这张桌子毫无影响。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s3">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">03</span>
+      <h2>影片档案</h2>
+      <p class="kicker">The Record</p>
+    </div>
+    <dl class="spec">
+      <div class="reveal"><dt>公映</dt><dd>2017-04-07<small>东宝系 · 全国 120 馆</small></dd></div>
+      <div class="reveal"><dt>片长</dt><dd>93 分钟<small>彩色 · 动画长片</small></dd></div>
+      <div class="reveal"><dt>规格</dt><dd>DCP · 5.1<small>院线数字发行</small></dd></div>
+      <div class="reveal"><dt>原作</dt><dd>森见登美彦<small>《夜は短し歩けよ乙女》2006</small></dd></div>
+      <div class="reveal"><dt>脚本</dt><dd>上田诚<small>剧团「欧洲企划」</small></dd></div>
+      <div class="reveal"><dt>导演</dt><dd>汤浅政明<small>《心理游戏》《四叠半神话大系》</small></dd></div>
+      <div class="reveal"><dt>角色原案</dt><dd>中村佑介<small>小说封面同一位画者</small></dd></div>
+      <div class="reveal"><dt>音乐</dt><dd>大岛满<small>Michiru Oshima</small></dd></div>
+      <div class="reveal"><dt>主题歌</dt><dd>「荒野を歩け」<small>ASIAN KUNG-FU GENERATION 新写</small></dd></div>
+      <div class="reveal"><dt>制作</dt><dd>Science SARU<small>与《宣告黎明露之歌》同期</small></dd></div>
+      <div class="reveal"><dt>制作</dt><dd>ナカメの会<small>制作委员会方式</small></dd></div>
+      <div class="reveal"><dt>配给</dt><dd>东宝映像事业部</dd></div>
+      <div class="reveal"><dt>票房</dt><dd>5.3 亿日元<small>120 馆的小规模长线</small></dd></div>
+      <div class="reveal"><dt>声 · 前辈</dt><dd>星野源<small>导演亲笔信邀约</small></dd></div>
+      <div class="reveal"><dt>声 · 少女</dt><dd>花泽香菜<small>「连女生也会喜欢」的设定</small></dd></div>
+      <div class="reveal"><dt>声 · 局长</dt><dd>神谷浩史<small>学园祭事务局长</small></dd></div>
+      <div class="reveal"><dt>声 · 师匠</dt><dd>中井和哉<small>樋口师匠</small></dd></div>
+      <div class="reveal"><dt>声 · 羽贯</dt><dd>甲斐田裕子<small>酒吧「月面」的老板</small></dd></div>
+      <div class="reveal"><dt>标语</dt><dd>こうして出逢ったのも、何かのご縁<small>「能这样遇见，也是某种缘分」</small></dd></div>
+      <div class="reveal"><dt>片名出处</dt><dd>《ゴンドラの唄》<small>「いのち短し 恋せよ乙女」</small></dd></div>
+      <div class="wide reveal"><dt>一句话</dt><dd>一个男生用一整套作战计划追一个女生，而她整晚都在往前跑——这条街比他的计划长。</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec" id="s4">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">04</span>
+      <h2>口碑：四张成绩单</h2>
+      <p class="kicker">Scores</p>
+    </div>
+    <div class="scores">
+      <div class="sc hi reveal">
+        <div class="src">Douban · 豆瓣</div>
+        <div class="val">8.7<small>/ 10</small></div>
+        <div class="meta"><b>156,858</b> 人评分 · 五星 50.9% / 四星 35.7% / 三星 11.3% · 一星 0.5%</div>
+      </div>
+      <div class="sc reveal">
+        <div class="src">IMDb</div>
+        <div class="val">7.5<small>/ 10</small></div>
+        <div class="meta"><b>约 7 千</b> 票 · 与豆瓣差 1.2，是本专题三十七部里中外分歧最大的一档</div>
+      </div>
+      <div class="sc pair reveal">
+        <div class="src">日本电影学院奖 · 第 41 回</div>
+        <div class="val">1<small>座</small></div>
+        <div class="meta"><b>最优秀动画作品赏</b>（2018）· 同届入围的还有《声之形》《玛丽与魔女之花》等</div>
+      </div>
+      <div class="sc dim reveal">
+        <div class="src">渥太华国际动画节 · 第 41 回</div>
+        <div class="val">GP<small>长篇</small></div>
+        <div class="meta">2017-09-23 <b>长篇部门最高奖</b> · 北美最重要的动画节，不是观众投票</div>
+      </div>
+    </div>
+
+    <ul class="caliber">
+      <li class="reveal"><i>01</i><span><b>豆瓣这张表偏向「喜欢」。</b>五星过半（50.9%），四星 35.7%，一星只有 0.5%。三十七期做下来，这是分布最靠上的一份——不是「勉强好评」，是<em>一大半人直接给了满分</em>。</span></li>
+      <li class="reveal"><i>02</i><span><b>1.2 的差要解释。</b>这不是「外国人看不懂动画」，是<strong>它的笑点长在语言上</strong>：语速极快的对话、谐音、落语式的抬杠、京都本地的地名梗。字幕只能翻意思，翻不了节奏。中文观众靠字幕还能跟上七成，英文观众基本只拿到情节。</span></li>
+      <li class="reveal"><i>03</i><span><b>IMDb 那七千票，样本小。</b>它在美国是限定馆上映 + 流媒体，没有大规模院线。所以 7.5 这个数字的稳定性，远不如豆瓣那十五万。</span></li>
+      <li class="reveal"><i>04</i><span><b>「最优秀动画作品赏」不是「作品赏」。</b>日本电影学院奖的动画部门 2006 年才设立，动画长片进不了最佳影片那一栏。所以这个奖的含金量要说清楚：它是动画这一栏的第一名，不是当年日本电影的第一名。</span></li>
+      <li class="reveal"><i>05</i><span><b>5.3 亿日元，不是一个爆款数字。</b>120 馆起步，靠口碑慢慢加场。这个体量在日本动画电影里属于「作者片」的位置——它的名气是后来在流媒体和影展上长出来的，不是上映当周炸出来的。</span></li>
+      <li class="reveal"><i>06</i><span><b>它不是原著的缩写。</b>小说四章，电影并成一个连续的夜晚，其中一章的戏剧段落被改写成音乐剧。所以书和电影不是「详略」关系，是两种结构——先看哪个都不影响。</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="s5">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">05</span>
+      <h2>六个人，一条街</h2>
+      <p class="kicker">Cast</p>
+    </div>
+    <div class="people">
+      <div class="person reveal">
+        <div class="role">THE SENIOR</div>
+        <h4>前辈<small>声・星野源</small></h4>
+        <div class="actor">Senpai</div>
+        <p>大三，同一个社团，喜欢她一年。发明了「尽量出现在她视线里」作战，执行得很认真，效果很差。
+        <span><b>他的问题</b>：他把喜欢做成了一份计划书，而计划书是不会自己开口的。</span></p>
+      </div>
+      <div class="person reveal">
+        <div class="role">THE GIRL</div>
+        <h4>黑发少女<small>声・花泽香菜</small></h4>
+        <div class="actor">Kurokami no Otome</div>
+        <p>大二，好奇心比酒量大。今晚的目标是「把这条街喝遍」，一路喝一路认识人。
+        <span><b>她不是迟钝</b>：她只是把注意力全放在了前面，没回头看。</span></p>
+      </div>
+      <div class="person reveal">
+        <div class="role">THE BAR OWNER</div>
+        <h4>羽贯小姐<small>声・甲斐田裕子</small></h4>
+        <div class="actor">Hanuki</div>
+        <p>酒吧「月面」的老板，三十几岁，喝酒的速度和判断人的速度一样快。
+        <span><b>她是这条街的翻译</b>：什么酒该在什么顺序喝，什么人该在什么位置坐。</span></p>
+      </div>
+      <div class="person reveal">
+        <div class="role">THE MASTER</div>
+        <h4>樋口师匠<small>声・中井和哉</small></h4>
+        <div class="actor">Higuchi</div>
+        <p>前辈的学长，留级多年，靠一手「诡辩舞」在酒桌上换酒喝。
+        <span><b>他教的东西全是对的</b>，只是他自己一条都没做到。</span></p>
+      </div>
+      <div class="person reveal">
+        <div class="role">THE RIVAL</div>
+        <h4>学园祭事务局长<small>声・神谷浩史</small></h4>
+        <div class="actor">The Secretary</div>
+        <p>前辈的同学，做事极其周全，说话像在念文件，同样在争取她的时间。
+        <span><b>他和前辈的差别</b>：一个有计划不敢用，一个有计划立刻用。</span></p>
+      </div>
+      <div class="person reveal">
+        <div class="role">THE GOD</div>
+        <h4>李白<small>酒桌上的神</small></h4>
+        <div class="actor">Rihaku</div>
+        <p>一个把整条街当成自己家客厅的老头。他不劝酒，他只是让酒变得无法拒绝。
+        <span><b>他代表的东西</b>：夜晚是有主人的，而你只是客人。</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s6">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">06</span>
+      <h2>四组对不上的关系</h2>
+      <p class="kicker">Conflicts</p>
+    </div>
+    <div class="cf-list">
+      <div class="cf reveal">
+        <h4><i>01 · 前辈与少女</i>他把喜欢做成了一套作战计划</h4>
+        <p>这套计划唯一的漏洞是：它的目标是「被她看见」，而它的方法全是「不要打扰她」。于是整晚他都在场，却始终不在她的视野里。<em>他不是不够喜欢，是喜欢得太有纪律</em>——纪律让他每一次都晚一步。</p>
+      </div>
+      <div class="cf reveal">
+        <h4><i>02 · 少女与这条街</i>好奇心是要付账的</h4>
+        <p>她以为自己在自由地走，其实每一步都有人替她买过单：酒钱、车钱、一本书的钱。这条街对她是慷慨的，但慷慨是有条件的——<b>它要她一直往前走，别停下来问价钱</b>。</p>
+      </div>
+      <div class="cf reveal">
+        <h4><i>03 · 两个追求者</i>一个人用等，一个人用抢</h4>
+        <p>事务局长从不掩饰自己的目的，前辈从不暴露自己的目的。前者让人烦，后者让人急。<b>这部片子最刻薄的一句判断是</b>：在这场竞争里，礼貌等于弃权。</p>
+      </div>
+      <div class="cf reveal">
+        <h4><i>04 · 少女与酒</i>她要的不是醉</h4>
+        <p>她一杯一杯地喝，却没有一次是为了喝醉。她要的是<em>每一杯背后那个人的故事</em>——酒的年份、店的历史、倒酒的人为什么留在这条街上。所以她越喝越清醒，别人越喝越糊涂。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s7">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">07</span>
+      <h2>从小说到一夜</h2>
+      <p class="kicker">Lineage</p>
+    </div>
+    <div class="lineage">
+      <div class="ln reveal">
+        <div class="yr">2005.09</div>
+        <h4>先在杂志上连载</h4>
+        <p>森见登美彦在《小说野性时代》上开始连载，写到 2006 年 11 月号。四章，四个短篇，各自独立。</p>
+      </div>
+      <div class="ln reveal">
+        <div class="yr">2006.11.29</div>
+        <h4>单行本，第 20 回山本周五郎赏</h4>
+        <p>角川书店出书，次年拿下山本周五郎赏，本屋大赏第 2 位，直木赏候补。一个写京都大学生胡思乱想的小说，进了那年日本书店店员最爱的前两名。</p>
+      </div>
+      <div class="ln reveal">
+        <div class="yr">2010</div>
+        <h4>同一对组合，先做了电视动画</h4>
+        <p>汤浅政明把森见的《四叠半神话大系》拍成 TV 动画，11 集。电影版的企划就是在那时候埋下的——但之后几年方案反复起落，一度搁置。</p>
+      </div>
+      <div class="ln reveal">
+        <div class="yr">2016.12.15</div>
+        <h4>电影化发表，男主角给了星野源</h4>
+        <p>汤浅亲手写信邀约：「如果星野源先生来演主角，一定会是很有趣的作品。」星野源后来在采访里说，他十二年前看过《心理游戏》，没有拒绝的理由。</p>
+      </div>
+      <div class="ln reveal">
+        <div class="yr">2017.04.07</div>
+        <h4>120 馆公映</h4>
+        <p>东宝系 120 块银幕，小规模起步，最终票房 5.3 亿日元。同一时期汤浅还在做《宣告黎明露之歌》，两部几乎用的是同一批作画人员。</p>
+      </div>
+      <div class="ln now reveal">
+        <div class="yr">2017 / 2018</div>
+        <h4>渥太华，然后学院奖</h4>
+        <p>9 月在渥太华国际动画节拿长篇部门最高奖；次年 3 月，日本电影学院奖把最优秀动画作品赏给了它。一部没有大 IP、没有周边企划的片子，走到了这两步。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s8">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">08</span>
+      <h2>荣誉，与它的年份</h2>
+      <p class="kicker">Honours</p>
+    </div>
+    <div class="awards">
+      <div class="award gold reveal">
+        <div class="yr">2018</div>
+        <div><h4>第 41 回日本电影学院奖 · 最优秀动画作品赏</h4><p>动画部门的第一名。这个部门 2006 年才设立，所以它拿的是「动画里的最佳」，不是「年度最佳影片」。</p></div>
+      </div>
+      <div class="award gold reveal">
+        <div class="yr">2017</div>
+        <div><h4>第 41 回渥太华国际动画节 · 长篇部门最高奖</h4><p>北美最重要的动画节，由评委选，不是观众投票。这是它第一个真正意义上的国际大奖。</p></div>
+      </div>
+      <div class="award reveal">
+        <div class="yr">2007</div>
+        <div><h4>原作 · 第 20 回山本周五郎赏</h4><p>颁给小说，不是电影。同一本书还拿了当年本屋大赏第 2 位——那是全国书店店员投票的榜。</p></div>
+      </div>
+      <div class="award reveal">
+        <div class="yr">2017</div>
+        <div><h4>票房 5.3 亿日元 · 120 馆</h4><p>不是一个爆款数字，但是一部作者动画靠长线跑出来的数字。它的名气是后来长出来的。</p></div>
+      </div>
+      <div class="award reveal">
+        <div class="yr">1915</div>
+        <div><h4>片名来自一首大正时代的歌</h4><p>《ゴンドラの唄》开头两句是「いのち短し 恋せよ乙女」——生命很短，去恋爱吧少女。片名把它改成了「夜很短，走起来吧少女」。</p></div>
+      </div>
+      <div class="award reveal">
+        <div class="yr">2010</div>
+        <div><h4>同一对组合的前作 ·《四叠半神话大系》</h4><p>森见原作 + 汤浅导演的 TV 动画。电影里那个「永远走不出去的京都」的拍法，是在这部剧里练出来的。</p></div>
+      </div>
+      <div class="wide reveal">
+        <div class="yr">口径</div>
+        <div><h4>哪些是奖，哪些不是</h4><p>本页把「获奖」与「提名／入围」分开写，把「作品的奖」与「原作的奖」分开写。学院奖那一项是动画部门的最优秀赏，不等于最佳影片；渥太华是评委奖，不是观众奖；票房是发行方公布的兴行收入，不是分账。</p></div>
+      </div>
+    </div>
+    <p class="note reveal" style="margin-top:36px;max-width:78ch">另需说明：本片在烂番茄上的评分未能取到可靠数字，本页不引用；IMDb 的七千票样本偏小，与豆瓣十五万票不可直接比较。</p>
+  </div>
+</section>
+
+<section class="sec" id="s9">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">09</span>
+      <h2>六处值得看的地方</h2>
+      <p class="kicker">Details</p>
+    </div>
+    <div class="grid6">
+      <div class="g6 reveal">
+        <div class="n">01</div>
+        <h4>画面会「变形」</h4>
+        <p>汤浅政明的招牌不是精细，是<b>形变</b>：人跑起来身体会被拉长，酒杯会跟着情绪弯，街景会像纸一样折起来。<em>他把「喝多了看世界」这件事，画成了世界的属性</em>，而不是滤镜。</p>
+      </div>
+      <div class="g6 reveal">
+        <div class="n">02</div>
+        <h4>中间突然变成音乐剧</h4>
+        <p>有一段戏整段转成歌舞，演员在舞台上唱，观众在台下接。这是汤浅在 TV 版里没做成的形式，这次终于放进了电影——<b>它出现得毫无预警，也结束得毫无歉意</b>。</p>
+      </div>
+      <div class="g6 reveal">
+        <div class="n">03</div>
+        <h4>两个人的语速，两种人生</h4>
+        <p>星野源的独白是慢的、犹疑的、一句话想三遍；花泽香菜的对白是快的、直的、不回头。<b>不用看画面，只听语速就知道谁在追谁。</b></p>
+      </div>
+      <div class="g6 reveal">
+        <div class="n">04</div>
+        <h4>京都画的是真地方</h4>
+        <p>木屋町、先斗町、鸭川、大学旁边的旧书店、学园祭的教室楼——都是实地。所以这部片子在京都有「巡礼」性质的观影，观众会按片中的路线走一遍。</p>
+      </div>
+      <div class="g6 reveal">
+        <div class="n">05</div>
+        <h4>四章并成一晚</h4>
+        <p>小说四章可以分开读，电影把它们缝成一条连续的时间线：酒桌、旧书市、学园祭、生病，全都发生在同一夜的延长线上。<b>结构上是重写，不是删减。</b></p>
+      </div>
+      <div class="g6 reveal">
+        <div class="n">06</div>
+        <h4>男主角几乎不说话</h4>
+        <p>他一半的台词是心里说的。这让整部片子有了一个奇怪的效果：<em>你比女主角更了解他，却和她一样看不见他</em>。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s10">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">10</span>
+      <h2>为什么值得看</h2>
+      <p class="kicker">Why It Lasts</p>
+    </div>
+    <div class="why">
+      <article class="reveal">
+        <h3>它把「暗恋」拍成了一场游击战</h3>
+        <p>大部分爱情片处理暗恋的方式是等待：等一个机会、等一句话、等对方回头。这部片子不一样——它把暗恋拍成了一套持续一整年的战术：出现在哪个位置、坐哪一桌、什么时候递伞、什么时候闭嘴。</p>
+        <p>荒唐的地方在于，这套战术执行得越好，他越像一个背景。<b>它说清了暗恋最真实的物理形态</b>：你花了全部力气，只为了让自己「刚好在那里」，而对方根本不知道那里有人。</p>
+      </article>
+      <article class="reveal">
+        <h3>它相信夜晚有物理法则</h3>
+        <p>这部片子里的夜晚不是气氛，是规则：酒有度数，钱有数目，店有关门时间，人是会醉倒的。老头能横着走，是因为他在这条街上喝了四十年；学生只能一杯一杯地买路。</p>
+        <p>所以在奇幻的外壳下面，它其实非常现实——<em>所有的奇遇都要用现金结算</em>。这一点让它比大多数「一夜狂欢」的电影都诚实：天亮之后，账是平的。</p>
+      </article>
+      <article class="reveal">
+        <h3>它是一部不为难过而难过的日本片</h3>
+        <p>三十七期做下来，日本电影里「安静地承受」的那一类占了太多。这一部是反过来的：它吵闹、失礼、节奏快、人物丑态百出，而且不打算让你在结尾哭。</p>
+        <p>但它也不是没心没肺。它真正在意的事情很小：<b>一个人愿不愿意为另一个人，多走两条街</b>。这个题目小到不需要煽情，也大到值得拍九十三分钟。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s11">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">11</span>
+      <h2>观影提示</h2>
+      <p class="kicker">Before You Press Play</p>
+    </div>
+    <div class="tips">
+      <div class="tip reveal">
+        <div class="k">01 · 状态</div>
+        <h4>别当背景音</h4>
+        <p>它的信息密度在台词里，而且语速很快。一边刷手机一边看，会漏掉一半笑点，然后觉得「也就那样」——这部片子的口碑两极，一半来自这里。</p>
+      </div>
+      <div class="tip reveal">
+        <div class="k">02 · 顺序</div>
+        <h4>不用先补 TV 版</h4>
+        <p>它和《四叠半神话大系》共享世界观和几个配角，但故事是独立的。先看电影完全不影响，看完再回去看 TV 版反而更有意思。</p>
+      </div>
+      <div class="tip reveal">
+        <div class="k">03 · 字幕</div>
+        <h4>挑一个肯翻梗的版本</h4>
+        <p>它的笑点大量依赖谐音和语速，机翻字幕会把整段对话压成一句陈述句。如果条件允许，宁可看带注释的版本，或者看完再找一份梗的解说——但要在看完之后。</p>
+      </div>
+      <div class="tip reveal">
+        <div class="k">04 · 剧透</div>
+        <h4>别看预告片解析</h4>
+        <p>它的后半段靠「你以为是一回事，其实是另一回事」推进，被提前说破就只剩热闹。这一部尤其值得什么都不知道地坐进去。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="verdict">
+  <div class="wrap">
+    <div class="tag reveal">CODA</div>
+    <p class="q reveal"><span>夜很短。</span><span>所以别站在原地</span><span>想该怎么开口。</span><span>往前走，就是回答。</span></p>
+    <p class="src reveal">非片中台词 · 为本页所写</p>
+    <div class="stamp" aria-hidden="true"><div><span>JAPANESE CINEMA</span><span>NO. 37</span><b>春宵苦短</b><span>MMXVII</span></div></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>日本电影专题 · 第 37 期 ·《春宵苦短，少女前进吧！ 夜は短し歩けよ乙女》（2017，汤浅政明）<br>
+    页面数据回源：豆瓣条目 26935251 · IMDb tt6335734 · 日文维基《夜は短し歩けよ乙女》（小说／动画电影两节）· 官方新闻稿与上映资料 · 第 41 回日本电影学院奖受赏名单 · 第 41 回渥太华国际动画节发表。<br>
+    梗概止于第一幕：他站在木屋町的路口。之后发生的事，一个字都不写。</p>
+  </div>
+</footer>
+
+<div id="hud">
+  <b><i></i>梗概</b>
+  <b><i></i>海报</b>
+  <b><i></i>档案</b>
+  <b><i></i>冲突</b>
+  <b><i></i>细节</b>
+</div>
+
+<script>
+(function(){
+  var c = document.getElementById('heroCanvas');
+  if(c){
+    var ctx = c.getContext('2d'), W=0, H=0, motes=[], dpr=Math.min(window.devicePixelRatio||1,2);
+    function size(){
+      W = c.clientWidth; H = c.clientHeight;
+      c.width = Math.round(W*dpr); c.height = Math.round(H*dpr);
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+      build();
+    }
+    function build(){
+      motes=[];
+      var n = Math.round(W/26);
+      if(n > 72) n = 72;
+      for(var i=0;i < n;i++){
+        motes.push({
+          x: Math.random()*W,
+          y: Math.random()*H,
+          r: .5+Math.random()*1.5,
+          vx: .18+Math.random()*.42,
+          vy: .02+Math.random()*.1,
+          a: .05+Math.random()*.16,
+          p: Math.random()*6.28
+        });
+      }
+    }
+    function draw(){
+      ctx.clearRect(0,0,W,H);
+      for(var i=0;i<motes.length;i++){
+        var m=motes[i];
+        m.x+=m.vx; m.y+=m.vy; m.p+=0.012;
+        if(m.x > W+12){ m.x=-12; m.y=Math.random()*H; }
+        if(m.y > H+8){ m.y=-8; m.x=Math.random()*W; }
+        var al = m.a*(0.55+0.45*Math.sin(m.p));
+        ctx.beginPath();
+        ctx.fillStyle='rgba(232,205,158,'+al.toFixed(3)+')';
+        ctx.arc(m.x,m.y,m.r,0,6.2832);
+        ctx.fill();
+      }
+      requestAnimationFrame(draw);
+    }
+    window.addEventListener('resize',size);
+    size(); draw();
+  }
+
+  var revs = document.querySelectorAll('.reveal');
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{threshold:.08, rootMargin:'0px 0px -6% 0px'});
+  revs.forEach(function(e){ io.observe(e); });
+
+  var hud=document.getElementById('hud'), items=[].slice.call(hud.querySelectorAll('b'));
+  function onScroll(){
+    var y=window.scrollY||window.pageYOffset;
+    hud.classList.toggle('on', y > window.innerHeight*0.55);
+    var p = y/(document.body.scrollHeight - window.innerHeight);
+    var idx = Math.min(4, Math.floor(p*5));
+    items.forEach(function(b,i){ b.classList.toggle('on', i===idx); });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    document.querySelectorAll('.reveal').forEach(function(e){ e.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
