@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>砂之女 · 日本电影专题 第 37 期</title>
+<meta name="description" content="敕使河原宏《砂之女 砂の女》（1964）：剧情梗概、人物冲突、六处细节与观看理由。全程不剧透。">
+<style>
+:root{
+  --bg:#0a0806; --bg2:#100c08; --panel:#16110b;
+  --ink:#e9e2d2; --dim:#9c9384; --dim2:#6d6559;
+  --line:rgba(233,226,210,.13); --line2:rgba(233,226,210,.055);
+  --ac:#c9a05e; --ac2:#e4c690;
+  --steel:#7e8d8b; --steel2:#bfcac5;
+  --paper:#eae2cf; --sand:#8a6a42;
+  --seal:#a8402c; --seal2:#c9745c;
+  --serif:"Songti SC","Source Han Serif SC","Noto Serif SC",serif;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --latin:"Didot","Optima","Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+  font-size:16px;line-height:1.95;letter-spacing:.012em;-webkit-font-smoothing:antialiased}
+::selection{background:rgba(201,160,94,.3);color:#fff}
+a{color:inherit}
+body::before{content:"";position:fixed;inset:0;z-index:2;pointer-events:none;opacity:.038;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E")}
+.wrap{width:min(1160px,calc(100% - 96px));margin:0 auto}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:max(100vh,880px);overflow:hidden;background:#080604;
+  border-bottom:1px solid rgba(201,160,94,.14)}
+.hero-svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero-scrim{position:absolute;inset:0;
+  background:
+    linear-gradient(to right,rgba(9,7,5,.94) 0%,rgba(9,7,5,.9) 22%,rgba(9,7,5,.76) 38%,rgba(9,7,5,.42) 52%,rgba(9,7,5,.12) 66%,rgba(9,7,5,0) 78%),
+    linear-gradient(to bottom,rgba(9,7,5,.86) 0%,rgba(9,7,5,.5) 12%,rgba(9,7,5,.1) 26%,rgba(9,7,5,0) 44%,rgba(9,7,5,.02) 64%,rgba(9,7,5,.18) 82%,rgba(9,7,5,.4) 100%)}
+#heroCanvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.notice{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;font-size:11px;
+  letter-spacing:.14em;color:rgba(233,226,210,.74);border:1px solid rgba(233,226,210,.2);
+  border-radius:999px;padding:7px 16px;margin-bottom:34px;background:rgba(9,7,5,.5);backdrop-filter:blur(4px)}
+.notice .dot{width:5px;height:5px;border-radius:50%;background:var(--ac);box-shadow:0 0 9px rgba(201,160,94,.8)}
+.hero-in{position:relative;z-index:3;width:min(1160px,calc(100% - 96px));margin:0 auto;
+  min-height:max(100vh,880px);display:flex;flex-direction:column;justify-content:flex-start;
+  padding-top:10.5vh;padding-bottom:64px}
+.eyebrow{display:flex;align-items:center;gap:14px;font-family:var(--latin);font-size:11px;
+  letter-spacing:.34em;color:var(--steel2);text-transform:uppercase;opacity:.88;white-space:nowrap}
+.eyebrow i{display:block;width:52px;height:1px;background:var(--steel2);opacity:.45}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(34px,5.6vw,82px);line-height:1.12;
+  letter-spacing:.24em;margin:26px 0 0;color:#f6f1e5;white-space:nowrap}
+.latin{margin:22px 0 0;font-family:var(--latin);font-size:13px;letter-spacing:.3em;
+  color:rgba(233,226,210,.62)}
+.latin + .latin{margin-top:7px;font-size:10.5px;letter-spacing:.22em;color:rgba(233,226,210,.58)}
+.hero-sub{margin:28px 0 0;max-width:25em;font-size:16px;line-height:2.05;color:rgba(233,226,210,.9);text-wrap:pretty}
+.hero-sub .nb{white-space:nowrap}
+.hero-sub em{font-style:normal;color:#f8f4e9;border-bottom:1px solid rgba(201,160,94,.72);padding-bottom:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:36px;max-width:880px}
+.chip{font-size:11.5px;letter-spacing:.06em;color:rgba(240,236,226,.92);border:1px solid rgba(240,236,226,.18);
+  border-radius:999px;padding:6px 14px;background:rgba(9,7,5,.66);backdrop-filter:blur(7px)}
+.chip b{color:#fff;font-weight:500}
+.scroll-hint{position:absolute;left:auto;right:28px;bottom:44px;z-index:4;
+  font-family:var(--latin);font-size:9.5px;letter-spacing:.42em;color:rgba(233,226,210,.4);
+  display:flex;flex-direction:column;align-items:center;gap:9px}
+.scroll-hint span{display:block;width:1px;height:32px;background:linear-gradient(to bottom,rgba(233,226,210,.5),transparent)}
+
+/* ---------- sections ---------- */
+.sec{padding:112px 0;border-top:1px solid var(--line2)}
+.sec-head{display:flex;align-items:baseline;gap:20px;flex-wrap:wrap;margin-bottom:52px}
+.sec-head .no{font-family:var(--latin);font-size:11px;letter-spacing:.3em;color:var(--steel2);opacity:.9}
+.sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3.1vw,36px);
+  letter-spacing:.05em;margin:0;color:#f6f1e5;flex:1 1 auto}
+.sec-head .kicker{font-family:var(--latin);font-size:10.5px;letter-spacing:.3em;
+  color:var(--dim2);text-transform:uppercase;margin:0}
+.note{font-size:13px;color:var(--dim);line-height:1.9}
+.ednote{max-width:66ch;margin:0 0 56px;padding:26px 28px;border-left:1px solid rgba(201,160,94,.5);
+  background:linear-gradient(100deg,rgba(201,160,94,.08),rgba(10,8,6,0) 72%)}
+.ednote .k{font-family:var(--latin);font-size:9.5px;letter-spacing:.3em;color:var(--ac2);opacity:.9;
+  margin-bottom:10px}
+.ednote p{margin:0;font-size:13.6px;line-height:1.95;color:var(--dim)}
+.ednote p + p{margin-top:12px}
+.ednote p b{color:#eae4d4;font-weight:500}
+
+.intro{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:64px;align-items:start}
+.lede{font-family:var(--serif);font-size:17.5px;line-height:2.22;color:#cfcabd}
+.lede p{margin:0 0 22px;text-wrap:pretty}
+.lede p:first-child::first-letter{float:left;font-size:5.1em;line-height:.82;padding:.06em .14em 0 0;
+  color:#f6f1e5;font-weight:400}
+.lede strong{font-weight:500;color:#f6f1e5}
+.lede .stop{font-family:var(--sans);font-size:12.5px;color:var(--dim2);letter-spacing:.06em}
+.glance{border:1px solid var(--line);background:linear-gradient(160deg,rgba(22,17,11,.95),rgba(10,8,6,.95));
+  padding:30px 28px}
+.glance h3{font-family:var(--latin);font-size:10px;letter-spacing:.34em;color:var(--steel2);
+  margin:0 0 22px;font-weight:400;text-transform:uppercase;opacity:.9}
+.glance dl{margin:0;display:grid;gap:13px}
+.glance div{display:grid;grid-template-columns:62px 1fr;gap:12px;padding-bottom:13px;border-bottom:1px solid var(--line2)}
+.glance div:last-child{border-bottom:0;padding-bottom:0}
+.glance dt{font-size:11.5px;color:var(--dim2);letter-spacing:.1em}
+.glance dd{margin:0;font-size:13.5px;color:#c8c2b4;line-height:1.7}
+.glance dd b{color:#f6f1e5;font-weight:500}
+.glance dd small{display:block;font-size:11px;color:var(--dim2);margin-top:3px}
+.acts{margin-top:74px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;
+  background:var(--line2);border:1px solid var(--line2)}
+.act{background:var(--bg);padding:34px 30px}
+.act .t{font-family:var(--latin);font-size:10px;letter-spacing:.28em;color:var(--steel2);
+  opacity:.9;margin-bottom:14px}
+.act h4{margin:0 0 12px;font-family:var(--serif);font-weight:400;font-size:18px;color:#f6f1e5;letter-spacing:.04em}
+.act p{margin:0;font-size:13.5px;line-height:1.95;color:var(--dim)}
+
+.poster-grid{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1fr);gap:70px;align-items:start}
+.poster-frame{border:1px solid var(--line);padding:14px;background:#080604;
+  box-shadow:0 40px 90px -50px #000, inset 0 0 0 1px rgba(0,0,0,.6)}
+.poster-svg{display:block;width:100%;height:auto}
+.pcap{margin:16px 2px 0;font-family:var(--latin);font-size:9.5px;letter-spacing:.24em;color:var(--dim2)}
+.pnotes{display:grid;gap:28px}
+.pnote{border-left:1px solid var(--line);padding:2px 0 2px 24px}
+.pnote .n{font-family:var(--latin);font-size:10px;letter-spacing:.26em;color:var(--ac2);opacity:.86}
+.pnote h4{margin:8px 0 10px;font-family:var(--serif);font-weight:400;font-size:17px;color:#f6f1e5}
+.pnote p{margin:0;font-size:13.5px;line-height:1.95;color:var(--dim)}
+.pnote p b{color:#eae4d4;font-weight:500}
+.pnote p em{font-style:normal;color:var(--ac2)}
+
+.spec{margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;
+  background:var(--line2);border:1px solid var(--line2)}
+.spec div{background:var(--bg);padding:22px 20px;min-height:92px}
+.spec dt{font-size:10.5px;letter-spacing:.14em;color:var(--dim2);margin-bottom:8px}
+.spec dd{margin:0;font-size:13.5px;color:#c9c3b5;line-height:1.65}
+.spec dd small{display:block;font-size:11px;color:var(--dim2);margin-top:4px;letter-spacing:.02em}
+.spec .wide{grid-column:1/-1;min-height:0;background:linear-gradient(120deg,rgba(201,160,94,.13),rgba(10,8,6,0) 62%)}
+.spec .wide dd{font-family:var(--serif);font-size:17px;color:#f6f1e5;letter-spacing:.05em}
+
+.scores{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.sc{background:var(--bg);padding:32px 30px}
+.sc .src{font-family:var(--latin);font-size:10px;letter-spacing:.28em;color:var(--dim2);text-transform:uppercase}
+.sc .val{font-family:var(--latin);font-size:52px;line-height:1;margin:16px 0 8px;color:#f6f1e5}
+.sc .val small{font-size:15px;color:var(--dim);letter-spacing:.04em;margin-left:6px}
+.sc .meta{font-size:12.5px;color:var(--dim);line-height:1.8}
+.sc .meta b{color:#e3ddcd;font-weight:500}
+.sc.hi .val{color:var(--ac2)}
+.sc.pair .val{font-size:38px;letter-spacing:.02em}
+.sc.dim .val{color:var(--dim2);font-size:31px;letter-spacing:.05em}
+.caliber{margin:52px 0 0;padding:0;list-style:none;display:grid;gap:0;border-top:1px solid var(--line);max-width:1000px}
+.caliber li{display:grid;grid-template-columns:40px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line2);
+  font-size:13.5px;line-height:1.9;color:var(--dim)}
+.caliber li b{color:#eae4d4;font-weight:500}
+.caliber li i{font-family:var(--latin);font-style:normal;font-size:10.5px;letter-spacing:.2em;color:var(--steel2);opacity:.8;padding-top:4px}
+
+.people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.person{background:var(--bg);padding:30px 28px}
+.person .role{font-family:var(--latin);font-size:9.5px;letter-spacing:.26em;color:var(--ac2);opacity:.82}
+.person h4{margin:12px 0 4px;font-family:var(--serif);font-weight:400;font-size:20px;color:#f6f1e5;letter-spacing:.04em}
+.person h4 small{font-size:11.5px;color:var(--dim2);letter-spacing:.08em;margin-left:4px}
+.person .actor{font-size:11.5px;color:var(--dim2);letter-spacing:.08em;margin-bottom:18px}
+.person p{margin:0;font-size:13px;line-height:1.95;color:var(--dim)}
+.person p span{display:block;margin-top:9px;color:#c9c3b5}
+.person p span b{color:var(--ac2);font-weight:400;font-size:12.5px}
+
+.cf-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:64px;margin-top:8px}
+.cf{padding:30px 0 32px;border-bottom:1px solid var(--line2)}
+.cf h4{margin:0 0 12px;font-family:var(--serif);font-weight:400;font-size:17px;color:#f6f1e5;letter-spacing:.04em;line-height:1.6}
+.cf h4 i{display:block;font-family:var(--latin);font-style:normal;font-size:9.5px;letter-spacing:.26em;
+  color:var(--ac2);opacity:.82;margin-bottom:8px}
+.cf p{margin:0;font-size:13.8px;line-height:2;color:var(--dim)}
+.cf p em{font-style:normal;color:#eae4d4}
+
+.awards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.award{background:var(--bg);padding:28px 26px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start}
+.award .yr{font-family:var(--latin);font-size:11px;letter-spacing:.14em;color:var(--dim2);padding-top:3px}
+.award h4{margin:0 0 6px;font-size:14.5px;font-weight:500;color:#f5f0e4;letter-spacing:.02em;line-height:1.6}
+.award p{margin:0;font-size:12.5px;color:var(--dim);line-height:1.78}
+.award.gold{background:linear-gradient(120deg,rgba(201,160,94,.18),rgba(10,8,6,0) 68%);border-left:2px solid rgba(201,160,94,.55)}
+.award.gold h4{color:#f0dcb6}
+.award.cold{background:linear-gradient(120deg,rgba(126,141,139,.1),rgba(10,8,6,0) 68%);border-left:2px solid rgba(126,141,139,.34)}
+.award.cold h4{color:#cfdcd8}
+.award.wide{grid-column:1/-1}
+
+.lineage{position:relative;display:grid;gap:0;border-top:1px solid var(--line)}
+.ln{display:grid;grid-template-columns:132px minmax(0,1fr);column-gap:36px;
+  padding:26px 0;border-bottom:1px solid var(--line2)}
+.ln .yr{grid-column:1;grid-row:1;font-family:var(--latin);font-size:11px;letter-spacing:.2em;
+  color:var(--dim2);padding-top:5px}
+.ln h4{grid-column:2;grid-row:1;margin:0 0 9px;font-family:var(--serif);font-weight:400;font-size:17.5px;
+  color:#f6f1e5;letter-spacing:.03em}
+.ln p{grid-column:2;grid-row:2;margin:0;font-size:13.2px;color:var(--dim);line-height:1.9;max-width:64ch}
+.ln p b{color:#e8e2d3;font-weight:500}
+.ln.now .yr{color:var(--ac2)}
+.ln.now h4{color:#f8f4e9}
+.ln.now h4::after{content:"";display:inline-block;width:6px;height:6px;margin-left:12px;
+  border-radius:50%;background:rgba(201,160,94,.92);vertical-align:middle}
+
+.grid6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.g6{background:var(--bg);padding:32px 28px;min-height:210px}
+.g6 .n{font-family:var(--latin);font-size:9.5px;letter-spacing:.24em;color:var(--ac2);opacity:.86}
+.g6 h4{margin:14px 0 10px;font-family:var(--serif);font-weight:400;font-size:18px;color:#f6f1e5;letter-spacing:.03em;line-height:1.6}
+.g6 p{margin:0;font-size:13px;line-height:1.95;color:var(--dim)}
+.g6 p b{color:#eae4d4;font-weight:500}
+
+.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:60px;row-gap:0}
+.why article{padding:0 0 34px}
+.why article:first-child{grid-column:1/-1;border-bottom:1px solid var(--line2);margin-bottom:34px;padding-bottom:32px}
+.why h3{margin:0 0 14px;font-family:var(--serif);font-weight:400;font-size:21px;color:#f8f4e9;letter-spacing:.04em}
+.why p{margin:0;font-size:14.5px;line-height:2.05;color:#beb9ab}
+.why p + p{margin-top:14px}
+.why article:first-child p{max-width:72ch}
+.why strong,.why b{color:#f6f1e5;font-weight:500}
+.why em{font-style:normal;color:var(--ac2)}
+
+.tips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.tip{background:var(--bg);padding:30px 24px}
+.tip .k{font-family:var(--latin);font-size:9.5px;letter-spacing:.26em;color:var(--ac2);opacity:.86}
+.tip h4{margin:12px 0 10px;font-size:15.5px;font-weight:500;color:#f5f0e4}
+.tip p{margin:0;font-size:12.8px;line-height:1.95;color:var(--dim)}
+
+.verdict{padding:150px 0 120px;border-top:1px solid var(--line2);position:relative;overflow:hidden}
+.verdict .tag{font-family:var(--latin);font-size:9.5px;letter-spacing:.32em;color:var(--dim2);margin-bottom:34px}
+.verdict .q{font-family:var(--serif);font-size:clamp(22px,3vw,35px);line-height:1.8;letter-spacing:.06em;
+  color:#f8f4e9;margin:0;max-width:24em}
+.verdict .q span{display:block}
+.verdict .src{margin-top:36px;font-size:12px;color:var(--dim2);letter-spacing:.04em;line-height:1.9}
+.stamp{position:absolute;right:200px;bottom:92px;width:152px;height:152px;border:1px solid rgba(168,64,44,.85);
+  border-radius:50%;display:grid;place-items:center;color:rgba(201,116,92,1);text-align:center;
+  transform:rotate(-7deg);box-shadow:inset 0 0 0 4px rgba(168,64,44,.14)}
+.stamp div{display:grid;gap:7px;justify-items:center}
+.stamp span{font-family:var(--latin);font-size:7.4px;letter-spacing:.07em;opacity:.95;line-height:1.2}
+.stamp b{font-family:var(--serif);font-size:12.5px;letter-spacing:.01em;font-weight:400;line-height:1.2;
+  padding:6px 4px;border-top:1px solid rgba(168,64,44,.55);border-bottom:1px solid rgba(168,64,44,.55)}
+
+footer{padding:70px 0 180px;border-top:1px solid var(--line2)}
+footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-height:2}
+
+#hud{position:fixed;right:14px;top:50%;transform:translateY(-50%);z-index:20;display:grid;gap:16px;
+  opacity:0;transition:opacity .7s ease;pointer-events:none}
+#hud.on{opacity:1}
+#hud b{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:400;font-size:13px;
+  color:var(--dim2);letter-spacing:.1em;transition:color .5s}
+#hud b i{display:block;width:16px;height:1px;background:var(--dim2);transition:all .5s}
+#hud b.on{color:#f8f4e9}
+#hud b.on i{width:30px;background:var(--ac2)}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.22,.61,.36,1),transform .9s cubic-bezier(.22,.61,.36,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1380px){
+  #hud{display:none}
+}
+@media (min-width:1041px) and (max-width:1380px){
+  .hero-svg{transform:translateY(3vh)}
+}
+@media (max-width:1000px){
+  .intro{grid-template-columns:1fr;gap:48px}
+  .poster-grid{grid-template-columns:1fr;gap:46px}
+  .poster-frame{max-width:500px}
+  .scores,.awards{grid-template-columns:1fr}
+  .spec{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .people{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid6{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tips{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .acts{grid-template-columns:1fr}
+  #hud{display:none}
+}
+@media (min-width:761px) and (max-width:1040px){
+  .scroll-hint{display:none}
+  .hero-svg{transform:translateY(5vh)}
+  .chips{gap:8px}
+  .chip{font-size:11px;padding:6px 12px;letter-spacing:.04em}
+  .hero-scrim{background:
+    linear-gradient(to right,rgba(9,7,5,.97) 0%,rgba(9,7,5,.93) 30%,rgba(9,7,5,.78) 46%,rgba(9,7,5,.44) 60%,rgba(9,7,5,.14) 76%,rgba(9,7,5,0) 88%),
+    linear-gradient(to bottom,rgba(9,7,5,.92) 0%,rgba(9,7,5,.78) 14%,rgba(9,7,5,.56) 30%,rgba(9,7,5,.38) 44%,rgba(9,7,5,.26) 54%,rgba(9,7,5,.2) 64%,rgba(9,7,5,.16) 74%,rgba(9,7,5,.22) 84%,rgba(9,7,5,.34) 93%,rgba(9,7,5,.46) 100%)}
+}
+@media (min-width:761px) and (max-width:1000px){
+  .hero-sub{max-width:20.5em}
+}
+@media (max-width:760px){
+  .hero-svg{transform:translateY(5vh)}
+  .hero-scrim{background:
+    linear-gradient(to right,rgba(9,7,5,.9) 0%,rgba(9,7,5,.72) 38%,rgba(9,7,5,.36) 62%,rgba(9,7,5,.1) 82%,rgba(9,7,5,0) 94%),
+    linear-gradient(to bottom,rgba(9,7,5,.88) 0%,rgba(9,7,5,.88) 22%,rgba(9,7,5,.86) 34%,rgba(9,7,5,.82) 44%,rgba(9,7,5,.75) 52%,rgba(9,7,5,.64) 59%,rgba(9,7,5,.48) 65%,rgba(9,7,5,.3) 72%,rgba(9,7,5,.18) 80%,rgba(9,7,5,.16) 87%,rgba(9,7,5,.3) 94%,rgba(9,7,5,.46) 100%)}
+  body{font-size:15px;line-height:1.9}
+  .wrap,.hero-in{width:calc(100% - 40px)}
+  .hero{min-height:max(100vh,740px)}
+  .hero-in{min-height:max(100vh,740px);padding-top:8vh;padding-bottom:96px}
+  h1{font-size:clamp(30px,8.4vw,50px);letter-spacing:.16em}
+  .hero-sub{font-size:14.5px;line-height:1.95;max-width:27em}
+  .eyebrow{font-size:9.6px;letter-spacing:.18em;gap:9px}
+  .eyebrow i{width:26px}
+  .notice{font-size:10.4px;letter-spacing:.06em;padding:6px 13px}
+  .sec{padding:76px 0}
+  .sec-head{margin-bottom:36px;gap:12px}
+  .ednote{margin-bottom:40px;padding:22px 20px}
+  .spec{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .spec dd{font-size:12.4px}
+  .spec dd small{font-size:10.4px}
+  .people,.grid6,.tips{grid-template-columns:1fr}
+  .cf-list{grid-template-columns:1fr}
+  .ln{grid-template-columns:1fr;row-gap:6px;padding:22px 0}
+  .ln .yr{grid-column:1;grid-row:1;padding-top:0}
+  .ln h4{grid-column:1;grid-row:2;margin-bottom:8px}
+  .ln p{grid-column:1;grid-row:3}
+  .why{grid-template-columns:1fr}
+  .lede{font-size:16px;line-height:2.05}
+  .lede p:first-child::first-letter{font-size:3.9em;line-height:.88;padding:.04em .1em 0 0}
+  .sc .val{font-size:44px}
+  .sc.pair .val{font-size:32px}
+  .verdict{padding:96px 0 88px}
+  .stamp{position:static;margin-top:48px;transform:rotate(-4deg)}
+  .chips{max-width:100%;padding-top:0;margin-top:26px}
+  footer{padding-bottom:120px}
+  .scroll-hint{display:none}
+  .chip{font-size:11px;padding:5px 11px;letter-spacing:.03em}
+}
+@media (min-width:1001px) and (max-height:860px){
+  .hero,.hero-in{min-height:max(100vh,760px)}
+  .scroll-hint{left:auto;right:22px;transform:none}
+}
+@media (max-width:420px){
+  .lede p:first-child::first-letter{font-size:3.4em}
+  .notice{margin-bottom:22px;font-size:10.5px;padding:6px 13px}
+  h1{font-size:clamp(28px,7.6vw,42px);margin-top:20px;letter-spacing:.14em}
+  .latin{margin-top:14px;font-size:11px;letter-spacing:.2em}
+  .latin + .latin{font-size:9.5px;letter-spacing:.14em}
+  .hero-sub{margin-top:22px;font-size:13.8px}
+}
+@media (max-width:380px){
+  .wrap,.hero-in{width:calc(100% - 32px)}
+  .chip{font-size:10.5px;padding:5px 11px}
+  .glance{padding:24px 20px}
+  h1{font-size:clamp(26px,7vw,34px)}
+}
+@media (max-width:760px) and (max-height:700px){
+  .hero{min-height:100vh}
+  .hero-in{min-height:100vh;padding-top:6vh}
+  .hero-svg{transform:translateY(4vh)}
+  .notice{margin-bottom:16px;font-size:10px;padding:5px 12px}
+  h1{margin-top:14px;font-size:clamp(26px,6.6vw,34px)}
+  .latin{margin-top:12px;font-size:10.5px}
+  .latin + .latin{font-size:9px;margin-top:5px}
+  .hero-sub{margin-top:16px;font-size:13.2px;line-height:1.82}
+  .chips{margin-top:20px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+<svg class="hero-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="sand37" x1="1" y1="0" x2=".14" y2="1">
+      <stop offset="0" stop-color="#82603a"/>
+      <stop offset=".22" stop-color="#634829"/>
+      <stop offset=".46" stop-color="#422f1d"/>
+      <stop offset=".72" stop-color="#271b11"/>
+      <stop offset=".9" stop-color="#150e08"/>
+      <stop offset="1" stop-color="#0c0704"/>
+    </linearGradient>
+    <radialGradient id="sun37" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#e8bd77" stop-opacity=".22"/>
+      <stop offset=".44" stop-color="#c08a44" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#c08a44" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pit37" cx=".5" cy=".3" r=".74">
+      <stop offset="0" stop-color="#1b1208"/>
+      <stop offset=".4" stop-color="#0c0805"/>
+      <stop offset="1" stop-color="#050302"/>
+    </radialGradient>
+    <radialGradient id="win37" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffd89c" stop-opacity=".5"/>
+      <stop offset=".4" stop-color="#e0a45c" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#e0a45c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lip37" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e6c793" stop-opacity="0"/>
+      <stop offset=".18" stop-color="#e6c793" stop-opacity=".3"/>
+      <stop offset=".52" stop-color="#f0d7ab" stop-opacity=".4"/>
+      <stop offset=".84" stop-color="#e6c793" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#e6c793" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rit37" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f0dcb4" stop-opacity="0"/>
+      <stop offset=".3" stop-color="#f0dcb4" stop-opacity=".055"/>
+      <stop offset=".62" stop-color="#f0dcb4" stop-opacity=".075"/>
+      <stop offset="1" stop-color="#f0dcb4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1440" height="900" fill="url(#sand37)"/>
+  <ellipse cx="1110" cy="150" rx="660" ry="400" fill="url(#sun37)"/>
+
+  <g stroke="#000" stroke-opacity=".13" fill="none" stroke-linecap="round">
+    <path d="M-40 300 C 240 282 520 312 770 296 S 1210 318 1480 292" stroke-width="16"/>
+    <path d="M-40 470 C 260 452 500 484 760 470 S 1200 492 1480 466" stroke-width="22"/>
+    <path d="M-40 700 C 280 682 520 714 780 700 S 1220 722 1480 696" stroke-width="30"/>
+  </g>
+
+  <g stroke="#f2e0bc" fill="none" stroke-linecap="round" opacity=".9">
+    <path d="M-40 214 C 200 202 470 226 700 214 S 1150 230 1480 210" stroke-width="1.5" stroke-opacity=".05"/>
+    <path d="M-40 258 C 240 246 500 268 742 258 S 1180 274 1480 252" stroke-width="1.2" stroke-opacity=".045"/>
+    <path d="M-40 344 C 220 330 486 356 726 344 S 1160 360 1480 338" stroke-width="1.8" stroke-opacity=".055"/>
+    <path d="M-40 396 C 250 382 512 406 752 396 S 1190 410 1480 388" stroke-width="1.3" stroke-opacity=".04"/>
+    <path d="M-40 442 C 210 428 480 452 720 440 S 1150 456 1480 434" stroke-width="1.6" stroke-opacity=".05"/>
+    <path d="M-40 508 C 240 494 500 518 740 506 S 1170 520 1480 498" stroke-width="1.4" stroke-opacity=".042"/>
+    <path d="M-40 556 C 230 542 490 566 730 554 S 1160 570 1480 546" stroke-width="1.7" stroke-opacity=".05"/>
+    <path d="M-40 604 C 250 590 510 614 750 602 S 1180 616 1480 594" stroke-width="1.3" stroke-opacity=".04"/>
+    <path d="M-40 668 C 220 654 480 678 720 666 S 1150 682 1480 658" stroke-width="1.9" stroke-opacity=".05"/>
+    <path d="M-40 744 C 240 730 500 754 740 742 S 1170 758 1480 734" stroke-width="1.5" stroke-opacity=".042"/>
+    <path d="M-40 806 C 230 792 490 816 730 804 S 1160 820 1480 796" stroke-width="1.8" stroke-opacity=".048"/>
+    <path d="M-40 862 C 250 848 510 872 750 860 S 1180 876 1480 852" stroke-width="1.4" stroke-opacity=".04"/>
+  </g>
+
+  <path d="M-40 372 C 230 344 512 388 772 366 S 1214 330 1480 356" fill="none"
+        stroke="url(#rit37)" stroke-width="3"/>
+
+  <g id="h37pit">
+    <ellipse cx="800" cy="640" rx="198" ry="92" fill="url(#pit37)"/>
+    <path d="M 602 640 A 198 92 0 0 1 998 640" fill="none" stroke="url(#lip37)" stroke-width="3.2"/>
+    <path d="M 610 656 A 198 92 0 0 0 990 656" fill="none" stroke="#000" stroke-opacity=".45" stroke-width="10"/>
+
+    <ellipse cx="868" cy="656" rx="126" ry="86" fill="url(#win37)" opacity=".8"/>
+
+    <g id="h37house">
+      <path d="M 792 612 L 962 600 L 962 618 L 792 630 Z" fill="#241a10"/>
+      <path d="M 792 612 L 962 600" fill="none" stroke="#c9a86f" stroke-opacity=".3" stroke-width="2"/>
+      <rect x="810" y="620" width="136" height="96" fill="#171008"/>
+      <path d="M 810 620 L 946 620" fill="none" stroke="#8a6a3c" stroke-opacity=".22" stroke-width="2"/>
+      <rect x="852" y="636" width="34" height="42" fill="#f6cd92"/>
+      <rect x="852" y="636" width="34" height="42" fill="#000" opacity=".12"/>
+      <path d="M 869 636 L 869 678" stroke="#1b1208" stroke-width="3.4"/>
+      <path d="M 852 657 L 886 657" stroke="#1b1208" stroke-width="3"/>
+      <path d="M 846 678 L 892 678" stroke="#8a6a3c" stroke-opacity=".4" stroke-width="2.4"/>
+      <rect x="902" y="650" width="26" height="66" fill="#0a0704"/>
+      <rect x="902" y="650" width="26" height="66" fill="none" stroke="#8a6a3c" stroke-opacity=".18" stroke-width="1.6"/>
+      <path d="M 796 716 L 950 716" stroke="#000" stroke-opacity=".55" stroke-width="12"/>
+      <path d="M 806 700 L 806 612 M 940 700 L 940 604" stroke="#120c07" stroke-width="7"/>
+    </g>
+
+    <g id="h37ladder" stroke="#d8c39a" stroke-linecap="round" fill="none">
+      <path d="M 706 556 L 736 700" stroke-width="2.6" stroke-opacity=".52"/>
+      <path d="M 758 552 L 788 696" stroke-width="2.6" stroke-opacity=".52"/>
+      <g stroke-width="2" stroke-opacity=".44">
+        <path d="M 710 578 L 762 574"/>
+        <path d="M 716 602 L 768 598"/>
+        <path d="M 721 626 L 773 622"/>
+        <path d="M 726 650 L 778 646"/>
+        <path d="M 731 674 L 783 670"/>
+        <path d="M 735 696 L 786 692"/>
+      </g>
+    </g>
+
+    <path d="M 606 646 A 196 90 0 0 0 994 646" fill="none" stroke="#e8cfa0" stroke-opacity=".09" stroke-width="26"/>
+  </g>
+
+  <g stroke="#000" fill="none" opacity=".5" stroke-linecap="round">
+    <path d="M 908 736 C 930 752 964 760 1000 756" stroke-width="18" stroke-opacity=".3"/>
+  </g>
+</svg>
+<div class="hero-scrim"></div>
+<canvas id="heroCanvas"></canvas>
+
+<div class="hero-in">
+  <span class="notice"><i class="dot"></i>不剧透 · 梗概止于第一幕的最后一场</span>
+  <div class="eyebrow">Japanese Cinema<i></i>No.37</div>
+  <h1>砂之女</h1>
+  <p class="latin">WOMAN IN THE DUNES</p>
+  <p class="latin">HIROSHI TESHIGAHARA · 1964</p>
+  <p class="hero-sub">他在沙丘上错过了末班车，一个老人好心地领他下到一间屋子住一晚。第二天早上，他醒来，走到门边，抬头去找昨夜下来的<em>那架梯子</em>。</p>
+  <div class="chips">
+    <span class="chip">豆瓣 <b>8.6</b></span>
+    <span class="chip">IMDb <b>8.4</b></span>
+    <span class="chip">烂番茄 <b>100%</b></span>
+    <span class="chip"><b>147</b> 分钟</span>
+    <span class="chip">黑白 · <b>1964</b></span>
+  </div>
+</div>
+<div class="scroll-hint">SCROLL<span></span></div>
+</header>
+
+<section class="sec" id="s1">
+  <div class="wrap">
+    <div class="ednote reveal">
+      <div class="k">Editor's Note · 第 37 期</div>
+      <p>三十七期里，这是第一次<strong>整部片子只有一个景</strong>：一间屋子，两个人，一个坑外的世界。前面做过的《切腹》《生之欲》都还有街、有院子、有人来人往，这一部连一条街都没有。</p>
+      <p>所以这一页的视觉也只留一种材质：沙。首屏不画天、不画人，只画一面被风削过的坡，和坡上那个洞口。配色是<strong>沙金加夜灰</strong>，全页唯一的暖色是坑底那扇窗。</p>
+      <p>另外要如实说一句：它在本站的票池只有一万七千多人，是本专题里偏薄的一张。分数很高，但看的人不多——下面的「口碑」一节会把这一点写清楚，不装作没看见。</p>
+    </div>
+
+    <div class="intro">
+      <div class="lede reveal">
+        <p>沙丘的早上是硬的。一个男人趴在上面，用镊子夹起一只甲虫，放进胸前的小玻璃瓶。他叫仁木顺平，三十一岁，东京的中学教师，假期全部用来采集昆虫——他想在自己的名字后面加一个拉丁学名，哪怕只是这一带某种虎甲虫的一个变种。</p>
+        <p>沙丘却一直在动。海岸这一带的村子，房子不是盖在地上，是沉在坑里：一栋一栋嵌进沙丘的背风面，屋顶与地面齐平。因为沙每天都会落下来，落到屋顶上、院子里、门缝里。人每天把它铲出去，装进桶，让上面的人用绳子吊上去，再卖给水泥厂。水是按配给发的，沙是换水的钱。</p>
+        <p>他错过了回城的末班车。天快黑的时候，一个老人在路边跟他搭话，说村里有空屋，可以住一晚，明天一早再走。他跟着走下去：一道绳梯、一面竖直的沙壁、一间木屋。</p>
+        <p>屋里的女人正在铲沙。她把沙堆到门口，装进桶里，朝上面喊一声，桶就慢慢升上去。晚饭是热的，她话很少，笑起来左脸有个酒窝。她说，这屋子去年那场沙暴之后，就只剩她一个人了。</p>
+        <p><strong>第二天早上，他醒来的时候，屋子里是空的。他走到门边，抬头去找昨夜下来的那架梯子。</strong></p>
+        <p class="stop">（梗概到此为止。他抬头的那一秒，是本页允许自己写到的最后一格。）</p>
+      </div>
+
+      <aside class="glance reveal">
+        <h3>At A Glance</h3>
+        <dl>
+          <div><dt>导演</dt><dd><b>敕使河原宏</b><small>草月流花道世家出身</small></dd></div>
+          <div><dt>原作</dt><dd>安部公房《砂之女》<small>1962，新潮社</small></dd></div>
+          <div><dt>脚本</dt><dd>安部公房<small>本人改写自己的小说</small></dd></div>
+          <div><dt>音乐</dt><dd>武满彻</dd></div>
+          <div><dt>片长</dt><dd><b>147 分钟</b><small>1964-02-15 首映</small></dd></div>
+          <div><dt>画面</dt><dd>黑白 · 35mm<small>全片几乎只有一个景</small></dd></div>
+        </dl>
+      </aside>
+    </div>
+
+    <div class="acts">
+      <div class="act reveal">
+        <div class="t">ACT I · 来的人</div>
+        <h4>一个只够抓虫的假期</h4>
+        <p>他的假期很短，短到只能装下几只虫子。所以他一路往沙丘深处走，走得比谁都快。</p>
+      </div>
+      <div class="act reveal">
+        <div class="t">ACT I · 这间屋子</div>
+        <h4>屋顶与地面齐平</h4>
+        <p>村子不是建在沙上，是建在沙里。住在这里的人，每天的工作是把昨天搬出去。</p>
+      </div>
+      <div class="act reveal">
+        <div class="t">ACT I · 第二天</div>
+        <h4>他抬头</h4>
+        <p>天亮，屋子空了，门开着。他走出去，抬头，视线沿着那面沙壁一直往上——</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s2">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">02</span>
+      <h2>概念海报</h2>
+      <p class="kicker">One Object</p>
+    </div>
+    <div class="poster-grid">
+      <div class="reveal">
+        <div class="poster-frame">
+<svg class="poster-svg" viewBox="0 0 1000 1250" aria-hidden="true">
+  <defs>
+    <radialGradient id="pbg37" cx=".5" cy=".42" r=".72">
+      <stop offset="0" stop-color="#1e1610"/>
+      <stop offset=".52" stop-color="#130e09"/>
+      <stop offset="1" stop-color="#080604"/>
+    </radialGradient>
+    <linearGradient id="psand37" x1=".2" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#7a5a36"/>
+      <stop offset=".26" stop-color="#5a4126"/>
+      <stop offset=".62" stop-color="#332417"/>
+      <stop offset="1" stop-color="#150e08"/>
+    </linearGradient>
+    <linearGradient id="pframe37" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c9a86f" stop-opacity=".62"/>
+      <stop offset=".46" stop-color="#8a6a3c" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#4a3520" stop-opacity=".5"/>
+    </linearGradient>
+    <linearGradient id="pglass37" x1=".2" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#ffe0ab"/>
+      <stop offset=".42" stop-color="#f2c78a"/>
+      <stop offset="1" stop-color="#c98f4e"/>
+    </linearGradient>
+    <radialGradient id="pglow37" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffcf90" stop-opacity=".34"/>
+      <stop offset=".46" stop-color="#d99b52" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#d99b52" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pdrift37" x1=".1" y1="0" x2=".9" y2="1">
+      <stop offset="0" stop-color="#8a6740"/>
+      <stop offset=".38" stop-color="#5b4227"/>
+      <stop offset=".74" stop-color="#312217"/>
+      <stop offset="1" stop-color="#160f09"/>
+    </linearGradient>
+    <filter id="psoft37" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="psoft37b" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1000" height="1250" fill="url(#pbg37)"/>
+
+  <path d="M 0 706 C 180 690 340 716 520 708 S 840 686 1000 700 L 1000 1250 L 0 1250 Z" fill="url(#psand37)"/>
+
+  <g stroke="#f2e0bc" fill="none" stroke-linecap="round" opacity=".075">
+    <path d="M 20 792 C 200 780 380 800 560 792 S 860 806 980 792" stroke-width="2"/>
+    <path d="M 10 846 C 190 834 370 854 550 846 S 850 860 986 846" stroke-width="1.6"/>
+    <path d="M 0 906 C 180 894 360 914 540 906 S 840 920 1000 906" stroke-width="2.2"/>
+    <path d="M 0 968 C 180 956 360 976 540 968 S 840 982 1000 968" stroke-width="1.6"/>
+    <path d="M 0 1032 C 180 1020 360 1040 540 1032 S 840 1046 1000 1032" stroke-width="1.9"/>
+    <path d="M 0 1104 C 180 1092 360 1112 540 1104 S 840 1118 1000 1104" stroke-width="1.5"/>
+  </g>
+
+  <ellipse cx="500" cy="700" rx="330" ry="240" fill="url(#pglow37)"/>
+  <ellipse cx="500" cy="770" rx="250" ry="70" fill="#000" opacity=".5" filter="url(#psoft37)"/>
+
+  <g id="p37window">
+    <rect x="322" y="286" width="356" height="418" fill="#120c07"/>
+    <rect x="336" y="300" width="328" height="390" fill="url(#pglass37)"/>
+    <rect x="336" y="300" width="328" height="390" fill="#000" opacity=".1"/>
+
+    <g fill="none" stroke="#2a1d12">
+      <rect x="336" y="300" width="328" height="390" stroke-width="14"/>
+      <path d="M 500 300 L 500 690" stroke-width="12"/>
+      <path d="M 336 496 L 664 496" stroke-width="11"/>
+    </g>
+
+    <g stroke="#c9a86f" stroke-opacity=".34" fill="none">
+      <path d="M 343 300 L 343 690" stroke-width="2"/>
+      <path d="M 336 307 L 664 307" stroke-width="2"/>
+      <path d="M 336 496 L 664 496" stroke-width="1.6"/>
+    </g>
+
+    <rect x="322" y="286" width="356" height="418" fill="none" stroke="url(#pframe37)" stroke-width="7"/>
+
+    <path d="M 348 322 L 448 690 L 366 690 L 348 322 Z" fill="#fff6e0" opacity=".16"/>
+    <path d="M 520 316 L 604 690 L 556 690 L 500 316 Z" fill="#fff6e0" opacity=".1"/>
+
+    <g fill="#3a2716" opacity=".5">
+      <circle cx="390" cy="380" r="3"/>
+      <circle cx="432" cy="446" r="2.4"/>
+      <circle cx="470" cy="356" r="2"/>
+      <circle cx="560" cy="420" r="2.8"/>
+      <circle cx="612" cy="372" r="2.2"/>
+      <circle cx="588" cy="600" r="2.6"/>
+      <circle cx="408" cy="596" r="2.2"/>
+    </g>
+  </g>
+
+  <g id="p37drift">
+    <path d="M 150 744 C 210 690 268 642 336 620 C 400 600 452 614 470 654 C 490 700 470 742 430 756 C 380 774 300 776 236 768 Z"
+          fill="url(#pdrift37)"/>
+    <path d="M 150 744 C 220 726 300 736 372 758 C 420 772 470 780 512 774"
+          fill="none" stroke="#f0dcb4" stroke-opacity=".22" stroke-width="2.2"/>
+    <path d="M 470 700 C 520 726 560 754 588 792 C 606 818 612 846 608 872 L 512 880 C 500 836 486 796 452 762 Z"
+          fill="#2a1c11"/>
+    <path d="M 330 748 C 372 736 412 740 446 752" fill="none" stroke="#000" stroke-opacity=".28" stroke-width="12" filter="url(#psoft37b)"/>
+  </g>
+
+  <path d="M 868 60 L 868 1180" stroke="#c9a86f" stroke-opacity=".12" stroke-width="1"/>
+
+  <g id="p37title" fill="#eae2cf" font-family="Songti SC, Source Han Serif SC, serif">
+    <text x="806" y="900" font-size="42" letter-spacing="6">砂</text>
+    <text x="806" y="964" font-size="42" letter-spacing="6">の</text>
+    <text x="806" y="1028" font-size="42" letter-spacing="6">女</text>
+  </g>
+  <g fill="#9c9384" font-family="Didot, Optima, serif" font-size="11" letter-spacing="3.4">
+    <text x="60" y="1148">WOMAN IN THE DUNES</text>
+    <text x="60" y="1172" fill="#6d6559" font-size="9.5">S U N A &#160; N O &#160; O N N A &#160; · &#160; 1 9 6 4</text>
+  </g>
+
+  <g id="p37seal">
+    <rect x="782" y="1058" width="78" height="78" rx="3" fill="none" stroke="#b04a33" stroke-width="2.6" stroke-opacity=".85"/>
+    <g fill="#c9745c" font-family="Songti SC, serif" font-size="26" text-anchor="middle">
+      <text x="821" y="1094">三</text>
+      <text x="821" y="1124">七</text>
+    </g>
+  </g>
+</svg>
+        </div>
+        <p class="pcap">Concept Poster · 无人物 · 纯矢量</p>
+      </div>
+
+      <div class="pnotes">
+        <div class="pnote reveal">
+          <div class="n">01</div>
+          <h4>整幅画只有一个光源</h4>
+          <p>没有月亮，没有街灯，没有太阳。亮着的只有一扇窗——<b>而这扇窗在沙的下面</b>。这部电影所有的照明问题，都可以用这一句话概括。</p>
+        </div>
+        <div class="pnote reveal">
+          <div class="n">02</div>
+          <h4>沙是一条水位线</h4>
+          <p>沙不是背景，是尺子。它每天抬高一点，把窗台、门槛、台阶依次吃掉。<em>你数一数还剩几格窗，就知道这里过了多少年。</em></p>
+        </div>
+        <div class="pnote reveal">
+          <div class="n">03</div>
+          <h4>窗棂是自己钉的</h4>
+          <p>横竖两根木条并不居中，钉子补过两排，框上还有一道裂。这不是一栋房子，<b>是一个一直在被修的东西</b>——修它的人没有工具，只有时间。</p>
+        </div>
+        <div class="pnote reveal">
+          <div class="n">04</div>
+          <h4>外面那层沙，擦过又落回来</h4>
+          <p>玻璃上有手擦过的痕迹，痕迹上又落了一层沙。这部电影里最日常的一个动作，就是<em>擦一次，落一次，再擦一次</em>——它比任何台词都更早说清了这里的生活。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s3">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">03</span>
+      <h2>影片档案</h2>
+      <p class="kicker">The Record</p>
+    </div>
+    <dl class="spec">
+      <div class="reveal"><dt>公映</dt><dd>1964-02-15<small>みゆき座首映 · 04-14 全国</small></dd></div>
+      <div class="reveal"><dt>片长</dt><dd>147 分钟<small>导演版 · 另有 122 短版</small></dd></div>
+      <div class="reveal"><dt>规格</dt><dd>黑白 · 35mm<small>单声道</small></dd></div>
+      <div class="reveal"><dt>原作</dt><dd>安部公房《砂の女》<small>1962-06-08 新潮社</small></dd></div>
+      <div class="reveal"><dt>脚本</dt><dd>安部公房<small>本人改写自己的小说</small></dd></div>
+      <div class="reveal"><dt>导演</dt><dd>敕使河原宏<small>花道草月流 · 陶艺 · 书法</small></dd></div>
+      <div class="reveal"><dt>摄影</dt><dd>濑川浩<small>Hiroshi Segawa</small></dd></div>
+      <div class="reveal"><dt>音乐</dt><dd>武满彻<small>Toru Takemitsu</small></dd></div>
+      <div class="reveal"><dt>美术</dt><dd>平川透彻</dd></div>
+      <div class="reveal"><dt>照明</dt><dd>久米光男</dd></div>
+      <div class="reveal"><dt>剪辑</dt><dd>守随房子</dd></div>
+      <div class="reveal"><dt>录音</dt><dd>加藤一郎・奥山重之助</dd></div>
+      <div class="reveal"><dt>音响效果</dt><dd>森启二</dd></div>
+      <div class="reveal"><dt>标题设计</dt><dd>粟津洁<small>指纹与印章的片头</small></dd></div>
+      <div class="reveal"><dt>制片</dt><dd>市川喜一・大野忠</dd></div>
+      <div class="reveal"><dt>制作</dt><dd>敕使河原制作<small>与 ATG 系影人联合</small></dd></div>
+      <div class="reveal"><dt>配给</dt><dd>东宝</dd></div>
+      <div class="reveal"><dt>主演</dt><dd>冈田英次<small>《广岛之恋》</small></dd></div>
+      <div class="reveal"><dt>主演</dt><dd>岸田今日子<small>三岛由纪夫戏剧的常客</small></dd></div>
+      <div class="reveal"><dt>外景</dt><dd>静冈县 浜冈町<small>千浜砂丘 · 今御前崎市</small></dd></div>
+      <div class="wide reveal"><dt>一句话</dt><dd>一个人被安排进一个坑里，然后被要求把坑挖干净。</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec" id="s4">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">04</span>
+      <h2>口碑：四张成绩单</h2>
+      <p class="kicker">Scores</p>
+    </div>
+    <div class="scores">
+      <div class="sc hi reveal">
+        <div class="src">Douban · 豆瓣</div>
+        <div class="val">8.6<small>/ 10</small></div>
+        <div class="meta"><b>17,391</b> 人评分 · 五星 43.7% / 四星 43.2% / 三星 11.2% · 一星仅 0.5%</div>
+      </div>
+      <div class="sc reveal">
+        <div class="src">IMDb</div>
+        <div class="val">8.4<small>/ 10</small></div>
+        <div class="meta"><b>约 2.7 万</b> 票 · 与豆瓣差 0.2，是本专题三十七部里分歧最小的一档</div>
+      </div>
+      <div class="sc pair reveal">
+        <div class="src">Rotten Tomatoes</div>
+        <div class="val">100<small>%</small></div>
+        <div class="meta"><b>29</b> 篇影评 · 均分 9.0 / 10 · 样本不大，但 29 篇全正面在 1960 年代日本片里极少见</div>
+      </div>
+      <div class="sc dim reveal">
+        <div class="src">Sight &amp; Sound</div>
+        <div class="val">72<small>→ 84</small></div>
+        <div class="meta">影史百佳 <b>2012 年第 72 位</b> / 2022 年第 84 位 · 影评人票选，不是读者票选</div>
+      </div>
+    </div>
+
+    <ul class="caliber">
+      <li class="reveal"><i>01</i><span><b>豆瓣这张表最干净。</b>五星 43.7%、四星 43.2%，几乎一样多；二星一星加起来不到 2%。三十七期做下来，这是分布最不极端的一份——不是「神作滤镜」，也不是「看不懂」，是<em>看得懂的人给了四星，看得更深的人给了五星</em>。</span></li>
+      <li class="reveal"><i>02</i><span><b>但票池只有一万七。</b>这是本页唯一要打折的地方：分数高，看的人少。本专题上一部票池最薄的《记我的母亲》是一万八千，两部同量级。它不是一个大众话题，是一部需要被找到的电影。</span></li>
+      <li class="reveal"><i>03</i><span><b>「未进 Top250」不是漏标。</b>条目页确实没有那个角标。这个站的 Top250 门槛基本在两百万票量级，一万七千票的片子进不去，与分数无关。</span></li>
+      <li class="reveal"><i>04</i><span><b>豆瓣与 IMDb 只差 0.2。</b>三十七期里最小的一次。中日两边的观众对它的判断几乎重合——这在一部「没有情节高潮」的黑白片身上，很少见。</span></li>
+      <li class="reveal"><i>05</i><span><b>147 与 122，不是一个版本。</b>他送去戛纳时把片子剪短了（各源记 122 或 124 分钟），后来流传的多是短版；直到 2002 年 4 月发 DVD，147 分钟的首映版才在三十八年后重新露面。今天能看到的修复版，是长的那一个。</span></li>
+      <li class="reveal"><i>06</i><span><b>奖项口径：</b>旬报、蓝丝带、每日电影三个「作品赏」是同一年被三批不同的评委分别选中，不是同一个奖的三连；奥斯卡那两项是<b>提名</b>，不是获奖，而且分属两届——外语片在 1965 年，导演在 1966 年。</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="s5">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">05</span>
+      <h2>六个人，一个坑</h2>
+      <p class="kicker">Cast</p>
+    </div>
+    <div class="people">
+      <div class="person reveal">
+        <div class="role">THE MAN</div>
+        <h4>仁木顺平<small>演・冈田英次</small></h4>
+        <div class="actor">Niki Junpei</div>
+        <p>中学教师，业余昆虫学者，三十一岁。带了镊子、瓶子、相机和一整套证件。
+        <span><b>他的问题</b>：他相信事情都可以被证明，包括他自己。</span></p>
+      </div>
+      <div class="person reveal">
+        <div class="role">THE WOMAN</div>
+        <h4>砂之女<small>演・岸田今日子</small></h4>
+        <div class="actor">The Woman</div>
+        <p>一个人住在那间屋子里。铲沙、做饭、把水省着用。她管他叫「客人」。
+        <span><b>她不是看守</b>：她和他是同一种处境，只是她早来了几年。</span></p>
+      </div>
+      <div class="person reveal">
+        <div class="role">THE ELDER</div>
+        <h4>村中的老人<small>演・三井弘次</small></h4>
+        <div class="actor">The Village Elder</div>
+        <p>在路边搭话的那位。语气和善，说话有分寸，从不说重话。
+        <span><b>他身上最冷的一点</b>：他真心觉得自己是在帮人。</span></p>
+      </div>
+      <div class="person reveal">
+        <div class="role">THE VILLAGERS</div>
+        <h4>坑沿上的人<small>集体角色</small></h4>
+        <div class="actor">The Village</div>
+        <p>吊桶、放绳、分发水和米的人。他们从不出现在近景里，只在画面上方出现。
+        <span><b>演他们的人里有一位能乐师</b>：观世荣夫。</span></p>
+      </div>
+      <div class="person reveal">
+        <div class="role">THE THIRD ACTOR</div>
+        <h4>沙<small>没有台词</small></h4>
+        <div class="actor">Sand</div>
+        <p>它落在屋顶上、饭碗里、皮肤上；它塌下来，堵住路，也堵住手。它不恨任何人。
+        <span><b>它唯一的规则</b>：不休息，也不谈判。</span></p>
+      </div>
+      <div class="person reveal">
+        <div class="role">THE ABSENT</div>
+        <h4>东京<small>从未出现</small></h4>
+        <div class="actor">Tokyo</div>
+        <p>他的学校、他的同事、他请假时签的那张纸。全片没有一场戏在东京。
+        <span><b>但没有它，这部电影就不成立</b>：坑之所以是坑，是因为外面有地方可回。</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s6">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">06</span>
+      <h2>四组对不上的关系</h2>
+      <p class="kicker">Conflicts</p>
+    </div>
+    <div class="cf-list">
+      <div class="cf reveal">
+        <h4><i>01 · 男人与女人</i>她叫他「客人」，他要的是「回去」</h4>
+        <p>这两个人从头到尾没有吵过一次架。她不拦他，也不劝他；她只是继续铲沙，继续把饭端上来，继续用敬语。这种礼貌比敌意更难对付——<em>因为它把「留下」说成了一件天经地义的事</em>。他所有的愤怒，都落在一个人身上，而这个人从不接。</p>
+      </div>
+      <div class="cf reveal">
+        <h4><i>02 · 个人与村子</i>这里的一切都是配给的</h4>
+        <p>水、米、烟、盐，按人头发。村子有一套完整的制度，有分工，有记录，有惩罚——只是没有一个人认为自己在做坏事。这部片子最锋利的地方在于：<em>它不是一群恶人围住一个好人，是一套秩序顺手收下了一个人</em>。</p>
+      </div>
+      <div class="cf reveal">
+        <h4><i>03 · 女人与村子</i>她也是被留下的那一个</h4>
+        <p>很容易把她看成看守，但她没有钥匙，也没有梯子。村子给她的是一间屋子、一份口粮和一个「帮手」。她比谁都清楚这套安排是怎么回事，也比谁都更早接受它。<b>所以她对他说的话，其实是她对自己说过的</b>。</p>
+      </div>
+      <div class="cf reveal">
+        <h4><i>04 · 人与沙</i>对手不说话，也不下班</h4>
+        <p>这部片子没有反派，因为反派是环境。沙不会谈判，不会疲倦，也不会记仇；它只是每天落下来一层。人跟它较劲的方式只有一种：<em>今天再铲一遍</em>。而这一遍，明天还要再铲。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s7">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">07</span>
+      <h2>从小说到砂丘</h2>
+      <p class="kicker">Lineage</p>
+    </div>
+    <div class="lineage">
+      <div class="ln reveal">
+        <div class="yr">1960.09</div>
+        <h4>先是一个短篇</h4>
+        <p>安部公房在《文学界》上发表短篇《チチンデラ ヤパナ》——那是虎甲虫的拉丁学名。长篇《砂之女》的第一章前七节，几乎是从这里长出来的。</p>
+      </div>
+      <div class="ln reveal">
+        <div class="yr">1962.06.08</div>
+        <h4>长篇出版，一部「不写实」的写实小说</h4>
+        <p>新潮社直接出书。灵感来自他在杂志上看到的一张照片：山形县酒田市近海一个被飞沙埋掉的村子。他说，看到那张照片的瞬间，<b>「一群词自己长了出来」</b>。三岛由纪夫为它写了推荐文。</p>
+      </div>
+      <div class="ln reveal">
+        <div class="yr">1963.01</div>
+        <h4>第 14 回读卖文学奖</h4>
+        <p>同年 1 月，剧本刊在《シナリオ》一月号上——改编者就是安部本人。他没有把小说交给别人拆。</p>
+      </div>
+      <div class="ln reveal">
+        <div class="yr">1964.02.15</div>
+        <h4>首映在一家放外国片的影院</h4>
+        <p>东京みゆき座，东宝的洋画路演馆。当年日本片与外国片各有各的影院，一部日本片在这样的馆里首映是例外。同场加映的是冈本喜八的喜剧《啊！炸弹》——<b>一张票，先笑一场，再进沙坑</b>。</p>
+      </div>
+      <div class="ln reveal">
+        <div class="yr">1964.04.14</div>
+        <h4>全国公映</h4>
+        <p>两个月后铺到全国。同一年，东京在办奥运会，这座城市正在被翻新；这部片子里连一条街都没有。</p>
+      </div>
+      <div class="ln reveal">
+        <div class="yr">1964.05</div>
+        <h4>戛纳评审团特别奖</h4>
+        <p>第 17 回戛纳。那一年的金棕榈给了《瑟堡的雨伞》。评委把特别奖给了一部只有两个人的黑白片。</p>
+      </div>
+      <div class="ln reveal">
+        <div class="yr">1965</div>
+        <h4>奥斯卡最佳外语片提名</h4>
+        <p>第 37 回，输给意大利的《昨日、今日、明日》。这是它第一次进奥斯卡的名单。</p>
+      </div>
+      <div class="ln reveal">
+        <div class="yr">1966</div>
+        <h4>最佳导演提名——亚洲第一次</h4>
+        <p>第 38 回，敕使河原宏被提名最佳导演，输给《音乐之声》的罗伯特·怀斯。他是<b>第一位被提名这个奖项的亚洲导演</b>。一个拍花道的人，站进了好莱坞的导演名单。</p>
+      </div>
+      <div class="ln reveal">
+        <div class="yr">2002.04</div>
+        <h4>147 分钟，隔了三十八年回来</h4>
+        <p>DVD 发行时才恢复首映长度。此前全世界看到的多是戛纳的短版——很多人以为自己看过这部电影，其实看的是另一个剪辑。</p>
+      </div>
+      <div class="ln reveal">
+        <div class="yr">2007 / 2016</div>
+        <h4>进入 Criterion</h4>
+        <p>先是与《陷阱》《他人之颜》合成「敕使河原宏三部曲」套装，2016 年又单独发了修复蓝光。英语世界的「正典」名单上，从此有它。</p>
+      </div>
+      <div class="ln now reveal">
+        <div class="yr">2012 / 2022</div>
+        <h4>《视与听》百佳：第 72，第 84</h4>
+        <p>十年一次的影评人总票选，它两次都进了百佳。一部 1964 年的黑白片，靠的不是怀旧，是每一代新观众都还能在里面认出自己的处境。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s8">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">08</span>
+      <h2>荣誉，与它的年份</h2>
+      <p class="kicker">Honours</p>
+    </div>
+    <div class="awards">
+      <div class="award gold reveal">
+        <div class="yr">1964</div>
+        <div><h4>第 38 回电影旬报十佳 · 第 1 位</h4><p>同时拿下作品赏与导演赏。这是当年日本影评人票选的第一名。</p></div>
+      </div>
+      <div class="award reveal">
+        <div class="yr">1964</div>
+        <div><h4>第 15 回蓝丝带赏 · 作品赏・导演赏</h4><p>东京的记者俱乐部评选。与旬报是两批评委，同年给了同一个结论。</p></div>
+      </div>
+      <div class="award reveal">
+        <div class="yr">1964</div>
+        <div><h4>第 19 回每日电影竞赛 · 作品赏・导演赏</h4><p>第三批评委，第三次同样的结果。三个奖不是一件事，是三件事。</p></div>
+      </div>
+      <div class="award gold reveal">
+        <div class="yr">1964</div>
+        <div><h4>第 17 回戛纳 · 评审团特别奖</h4><p>那一年的金棕榈归《瑟堡的雨伞》。它拿的是仅次于金棕榈的特别奖。</p></div>
+      </div>
+      <div class="award reveal">
+        <div class="yr">1964</div>
+        <div><h4>NHK 电影赏 · 优秀电影观赏会 Best 1 · 白铜赏</h4><p>三个民间与半官方的年度评选，同一年一起给到。这一栏通常被中文资料漏掉。</p></div>
+      </div>
+      <div class="award reveal">
+        <div class="yr">1964</div>
+        <div><h4>旧金山电影节 · 外国电影部门银赏</h4><p>它在美国的第一站不是院线，是电影节。</p></div>
+      </div>
+      <div class="award cold reveal">
+        <div class="yr">1965</div>
+        <div><h4>第 37 回奥斯卡 · 最佳外语片提名</h4><p>输给意大利的《昨日、今日、明日》。提名，不是获奖。</p></div>
+      </div>
+      <div class="award gold reveal">
+        <div class="yr">1966</div>
+        <div><h4>第 38 回奥斯卡 · 最佳导演提名</h4><p>输给《音乐之声》的罗伯特·怀斯。第一位被提名该奖项的亚洲导演——注意，与上一张不是同一届。</p></div>
+      </div>
+      <div class="award reveal">
+        <div class="yr">1967</div>
+        <div><h4>比利时影评人协会 · Grand Prix</h4><p>欧洲的第三座奖。它在欧洲的口碑，比在日本本土来得更慢、也更长。</p></div>
+      </div>
+      <div class="award reveal">
+        <div class="yr">1998 · 2007 · 2016</div>
+        <div><h4>伊伯特「Great Movies」· Criterion 套装 · 修复蓝光</h4><p>1998 年伊伯特把它列入「伟大电影」；2007 年 Criterion 出三部曲套装；2016 年单独出修复版蓝光。</p></div>
+      </div>
+      <div class="award wide reveal">
+        <div class="yr">两张私人名单</div>
+        <div><h4>塔可夫斯基的影史十佳里有它；古尔德说它「可能是史上最好的一部」</h4><p>塔可夫斯基把它列进自己最爱的十部电影。钢琴家格伦·古尔德则说自己会「看四五十遍，逐个镜头研究」，并称它「很可能是电影史上最伟大的一部」。这两个人都不是日本电影的常客——他们的评价，比任何一座奖杯都更像一种证词。</p></div>
+      </div>
+    </div>
+    <p class="note reveal" style="margin-top:36px;max-width:78ch">口径说明：本页把「提名」与「获奖」分开写，把「榜单名次」与「奖项」分开写。旬报、蓝丝带、每日电影三个作品赏同年同片，是三位不同评选主体的各自判断，本页不合并成「三冠」这样的说法。</p>
+  </div>
+</section>
+
+<section class="sec" id="s9">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">09</span>
+      <h2>六处值得看的地方</h2>
+      <p class="kicker">Details</p>
+    </div>
+    <div class="grid6">
+      <div class="g6 reveal">
+        <div class="n">01</div>
+        <h4>沙被拍成了主角</h4>
+        <p>摄影濑川浩用长焦和微距把沙拍出了重量：它流动、塌落、粘在皮肤上。<b>罗杰·伊伯特说，影史上没有第二部电影把沙拍成这样——「《阿拉伯的劳伦斯》也没有」。</b></p>
+      </div>
+      <div class="g6 reveal">
+        <div class="n">02</div>
+        <h4>片头是一枚指纹</h4>
+        <p>片头字幕的背景是指纹与印章的印痕，由粟津洁设计。指纹是不能伪造的身份，印章是可以伪造的身份——<b>两个东西并排放在第一秒，这部电影的题目就写完了</b>。</p>
+      </div>
+      <div class="g6 reveal">
+        <div class="n">03</div>
+        <h4>声音从城市走进古代</h4>
+        <p>武满彻的配乐从电车、汽车喇叭、广播开始，慢慢混进文乐的木拍子与鼓。声音先替你把「从现代走进另一种时间」这件事演了一遍——<em>画面还没动，时间已经换了</em>。</p>
+      </div>
+      <div class="g6 reveal">
+        <div class="n">04</div>
+        <h4>一个景，两个演员</h4>
+        <p>全片几乎只有一间屋子。没有街景、没有闪回、没有群像调度，只有两个人在这间屋子里的一举一动。<b>限制越狠，表演越无处可藏。</b></p>
+      </div>
+      <div class="g6 reveal">
+        <div class="n">05</div>
+        <h4>称呼在变，人在被改写</h4>
+        <p>他一开始被叫「老师」，后来被叫「帮手」。称呼不是礼貌问题，是户口问题——<b>一个人被叫什么，他就慢慢变成什么</b>。这部片子把这件事拍得不动声色。</p>
+      </div>
+      <div class="g6 reveal">
+        <div class="n">06</div>
+        <h4>导演的本职是插花</h4>
+        <p>敕使河原宏是草月流创始人之子，1980 年接任第三代家元，也做陶艺、书法、装置。他说过，这部电影用的是他做陶土与做巨型花艺时的手感——<em>所以你看到的沙，是有雕塑感的</em>。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s10">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">10</span>
+      <h2>为什么值得看</h2>
+      <p class="kicker">Why It Lasts</p>
+    </div>
+    <div class="why">
+      <article class="reveal">
+        <h3>它把「环境」拍成了唯一称职的反派</h3>
+        <p>大部分电影的反派是人：有动机、有台词、有可以被说服或被打败的时刻。这部片子的反派是沙。它没有动机，不接受谈判，也不会累。人跟它较劲的唯一方式，是每天再铲一遍——而这一遍，明天还要再铲。</p>
+        <p>所以它看起来像寓言，摸起来却像纪录片。<b>沙的物理性被拍得太实了</b>：它会钻进衣领、磨破皮肤、堵住呼吸；它塌下来的时候没有声音，只有一小片滑动。正因为这么实，那个「坑」才不像一个比喻，而像一个地址。</p>
+      </article>
+      <article class="reveal">
+        <h3>它讲的是两种自由，不是一种</h3>
+        <p>安部公房自己说过一句话，比任何影评都准：<em>「有像鸟一样想飞走的自由，也有想窝在巢里、不被任何人打扰的自由。」</em>这部片子就是把这两种自由放进同一个坑里，看它们怎么互相为难。</p>
+        <p>所以它不适合被读成「反抗体制」那么简单。男人想走，是真的想走；女人想留，也是真的想留。两个人都不坏，两个人的自由却正好相反——<b>这才是它六十年后还没过期的原因</b>。</p>
+      </article>
+      <article class="reveal">
+        <h3>它拍的是「被安排的生活」</h3>
+        <p>坑是一个极端版本，但结构很熟悉：一间屋子、一份口粮、一套每天重复的劳动、一个替你安排好一切的好心人。你不需要真的掉进沙坑，也能认出这种处境——<b>被照顾得很好，同时被安排得很彻底</b>。</p>
+        <p>这也是它最难受的地方：片子里没有一个坏人。老人和善，村人有礼，女人温顺。所有的恶意都被分摊进了制度里，没有一个人需要为此负责。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s11">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">11</span>
+      <h2>观影提示</h2>
+      <p class="kicker">Before You Press Play</p>
+    </div>
+    <div class="tips">
+      <div class="tip reveal">
+        <div class="k">01 · 节奏</div>
+        <h4>前半小时是「进去」</h4>
+        <p>147 分钟，黑白，几乎没有配乐铺底。前半段的信息量很低，是故意低——它要你先习惯沙的节奏，再让事情发生。撑过前三十分钟，后面会越来越紧。</p>
+      </div>
+      <div class="tip reveal">
+        <div class="k">02 · 版本</div>
+        <h4>找 147 分钟的</h4>
+        <p>市面上的短版是 122 分钟上下（戛纳版），长版才是首映版。差别不在画质，在呼吸——短版把很多「什么都不发生」的段落剪掉了，而那些段落正是这部电影的力气所在。</p>
+      </div>
+      <div class="tip reveal">
+        <div class="k">03 · 设备</div>
+        <h4>别在手机上看</h4>
+        <p>它的画面信息几乎全在灰阶的层次里：沙的明暗、皮肤的质感、夜里那一点灯光。小屏幕会把中间调压平，看上去就只剩黑白两块。</p>
+      </div>
+      <div class="tip reveal">
+        <div class="k">04 · 剧透</div>
+        <h4>别看解说</h4>
+        <p>它的后半段靠「一点一点变化」推进，被讲一遍就只剩情节。这一部尤其值得什么都不知道地坐进去——包括不要先看结局的那张剧照。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="verdict">
+  <div class="wrap">
+    <div class="tag reveal">CODA</div>
+    <p class="q reveal"><span>它每天落下来一点，</span><span>不多，</span><span>刚好够你把昨天</span><span>再铲一遍。</span></p>
+    <p class="src reveal">非片中台词 · 为本页所写</p>
+    <div class="stamp" aria-hidden="true"><div><span>JAPANESE CINEMA</span><span>NO. 37</span><b>砂之女</b><span>MCMLXIV</span></div></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>日本电影专题 · 第 37 期 ·《砂之女 砂の女》（1964，敕使河原宏）<br>
+    页面数据回源：豆瓣条目 1295812 · IMDb tt0058625 · 日文维基《砂の女（映画）》与《砂の女》（小说）· 英文维基《Woman in the Dunes》与《Hiroshi Teshigahara》· Rotten Tomatoes 条目页 · Criterion 随笔《Shifting Sands》（Audie Bock）。<br>
+    梗概止于第一幕：第二天早上，他走到门边，抬头去找那架梯子。之后发生的事，一个字都不写。</p>
+  </div>
+</footer>
+
+<div id="hud">
+  <b><i></i>梗概</b>
+  <b><i></i>海报</b>
+  <b><i></i>档案</b>
+  <b><i></i>冲突</b>
+  <b><i></i>细节</b>
+</div>
+
+<script>
+(function(){
+  var c = document.getElementById('heroCanvas');
+  if(c){
+    var ctx = c.getContext('2d'), W=0, H=0, motes=[], dpr=Math.min(window.devicePixelRatio||1,2);
+    function size(){
+      W = c.clientWidth; H = c.clientHeight;
+      c.width = Math.round(W*dpr); c.height = Math.round(H*dpr);
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+      build();
+    }
+    function build(){
+      motes=[];
+      var n = Math.round(W/26);
+      if(n > 72) n = 72;
+      for(var i=0;i < n;i++){
+        motes.push({
+          x: Math.random()*W,
+          y: Math.random()*H,
+          r: .5+Math.random()*1.5,
+          vx: .18+Math.random()*.42,
+          vy: .02+Math.random()*.1,
+          a: .05+Math.random()*.16,
+          p: Math.random()*6.28
+        });
+      }
+    }
+    function draw(){
+      ctx.clearRect(0,0,W,H);
+      for(var i=0;i<motes.length;i++){
+        var m=motes[i];
+        m.x+=m.vx; m.y+=m.vy; m.p+=0.012;
+        if(m.x > W+12){ m.x=-12; m.y=Math.random()*H; }
+        if(m.y > H+8){ m.y=-8; m.x=Math.random()*W; }
+        var al = m.a*(0.55+0.45*Math.sin(m.p));
+        ctx.beginPath();
+        ctx.fillStyle='rgba(232,205,158,'+al.toFixed(3)+')';
+        ctx.arc(m.x,m.y,m.r,0,6.2832);
+        ctx.fill();
+      }
+      requestAnimationFrame(draw);
+    }
+    window.addEventListener('resize',size);
+    size(); draw();
+  }
+
+  var revs = document.querySelectorAll('.reveal');
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{threshold:.08, rootMargin:'0px 0px -6% 0px'});
+  revs.forEach(function(e){ io.observe(e); });
+
+  var hud=document.getElementById('hud'), items=[].slice.call(hud.querySelectorAll('b'));
+  function onScroll(){
+    var y=window.scrollY||window.pageYOffset;
+    hud.classList.toggle('on', y > window.innerHeight*0.55);
+    var p = y/(document.body.scrollHeight - window.innerHeight);
+    var idx = Math.min(4, Math.floor(p*5));
+    items.forEach(function(b,i){ b.classList.toggle('on', i===idx); });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    document.querySelectorAll('.reveal').forEach(function(e){ e.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
