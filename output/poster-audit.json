@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T20:41:14.979Z",
+  "generatedAt": "2026-12-07T20:33:09.771Z",
   "thresholds": {
     "minPortraitRatio": 1.2,
     "maxPortraitRatio": 2.2,
@@ -8,13 +8,13 @@
     "warnWidth": 500,
     "minBytes": 8192
   },
-  "total": 176,
-  "ok": 93,
+  "total": 178,
+  "ok": 94,
   "warn": 83,
-  "error": 0,
+  "error": 1,
   "ocr": {
     "available": true,
-    "checked": 159,
+    "checked": 161,
     "skippedVerified": 17,
     "error": null
   },
@@ -3621,15 +3621,15 @@
     {
       "id": "20261203-akira",
       "zhTitle": "阿基拉",
-      "sourceTitle": "阿基拉（1988年动画电影） - 知乎",
+      "sourceTitle": "阿基拉 (1988) - 海报 — The Movie Database (TMDB)",
       "year": "1988",
       "source": "本地",
       "imageUrl": "posters/20261203-akira.jpg",
-      "host": "pic3.zhimg.com",
-      "tier": "unknown",
-      "size": "52KB",
-      "dims": "480×711",
-      "ratio": 1.48,
+      "host": "image.tmdb.org",
+      "tier": "tmdb",
+      "size": "228KB",
+      "dims": "1000×1408",
+      "ratio": 1.41,
       "identityKind": "name",
       "identityHits": [
         "片名中文",
@@ -3640,7 +3640,8 @@
         "level": "strong",
         "reasons": [
           "片名命中「阿基拉」",
-          "年份命中 1988"
+          "年份命中 1988",
+          "可信图源（tmdb）"
         ],
         "conflicts": []
       },
@@ -3649,26 +3650,15 @@
         "titleHit": null,
         "yearMatch": false,
         "years": [
-          "2001"
+          "2020"
         ],
-        "dominantText": "PIONEER ENTERTAINMENT PRESENTS",
+        "dominantText": "6.25.2020",
         "reasons": [],
         "conflicts": []
       },
       "verified": false,
-      "status": "warn",
-      "issues": [
-        {
-          "code": "low_resolution",
-          "severity": "warn",
-          "detail": "清晰度偏低 480×711"
-        },
-        {
-          "code": "untrusted_host",
-          "severity": "warn",
-          "detail": "图源不在可信白名单（pic3.zhimg.com）"
-        }
-      ]
+      "status": "ok",
+      "issues": []
     },
     {
       "id": "20261204-suna",
@@ -3813,6 +3803,103 @@
           "code": "visual_title_unverified",
           "severity": "warn",
           "detail": "图片能读到文字，但最大文字“YENTOWN”没有对上片名，建议核对"
+        }
+      ]
+    },
+    {
+      "id": "20261207-radio",
+      "zhTitle": "广播时间",
+      "sourceTitle": "广播剧的时间海报 6: 高清原图海报 | 金海报-GoldPoster",
+      "year": "1997",
+      "source": "本地",
+      "imageUrl": "posters/20261207-radio.jpg",
+      "host": "img.goldposter.com",
+      "tier": "aggregator",
+      "size": "192KB",
+      "dims": "1200×1800",
+      "ratio": 1.5,
+      "identityKind": "none",
+      "identityHits": [],
+      "evidence": {
+        "level": "weak",
+        "reasons": [],
+        "conflicts": []
+      },
+      "imageEvidence": {
+        "available": true,
+        "titleHit": null,
+        "yearMatch": false,
+        "years": [],
+        "dominantText": "Mr.McDonald",
+        "reasons": [
+          "图片最大文字为“Mr.McDonald”，未能与片名直接对应"
+        ],
+        "conflicts": []
+      },
+      "verified": false,
+      "status": "error",
+      "issues": [
+        {
+          "code": "aggregator_host",
+          "severity": "warn",
+          "detail": "图源为聚合站（img.goldposter.com），建议换用官方图源"
+        },
+        {
+          "code": "no_identity_signal",
+          "severity": "error",
+          "detail": "海报来源与《广播时间》无任何匹配线索（来源：广播剧的时间海报 6: 高清原图海报 | 金海报-GoldPoster）"
+        },
+        {
+          "code": "visual_title_unverified",
+          "severity": "warn",
+          "detail": "图片能读到文字，但最大文字“Mr.McDonald”没有对上片名，建议核对"
+        }
+      ]
+    },
+    {
+      "id": "20261207-slamdunk",
+      "zhTitle": "灌篮高手",
+      "sourceTitle": "电影《灌篮高手》发布湘北五虎集结海报……|灌篮高手_新浪新闻",
+      "year": "2023",
+      "source": "本地",
+      "imageUrl": "posters/20261207-slamdunk.jpg",
+      "host": "n.sinaimg.cn",
+      "tier": "unknown",
+      "size": "1225KB",
+      "dims": "2048×2898",
+      "ratio": 1.42,
+      "identityKind": "name",
+      "identityHits": [
+        "片名中文",
+        "年份"
+      ],
+      "evidence": {
+        "level": "strong",
+        "reasons": [
+          "片名命中「灌篮高手」",
+          "年份命中 2023",
+          "书名号片名命中「灌篮高手」"
+        ],
+        "conflicts": []
+      },
+      "imageEvidence": {
+        "available": true,
+        "titleHit": "灌篮高手",
+        "yearMatch": false,
+        "years": [],
+        "dominantText": "SLAMDUNK",
+        "reasons": [
+          "图片文字命中片名「灌篮高手」"
+        ],
+        "conflicts": []
+      },
+      "verified": false,
+      "status": "warn",
+      "issues": [
+        {
+          "code": "untrusted_host",
+          "severity": "warn",
+          "detail": "图源不在可信白名单（n.sinaimg.cn）"
         }
       ]
     },
@@ -7849,6 +7936,27 @@
       "issues": [
         "untrusted_host",
         "identity_weak_evidence",
+        "visual_title_unverified"
+      ]
+    },
+    {
+      "id": "20261207-radio",
+      "zhTitle": "广播时间",
+      "year": "1997",
+      "sourceTitle": "广播剧的时间海报 6: 高清原图海报 | 金海报-GoldPoster",
+      "imageUrl": "posters/20261207-radio.jpg",
+      "host": "img.goldposter.com",
+      "dims": "1200×1800",
+      "evidence": {
+        "level": "weak",
+        "reasons": [],
+        "conflicts": []
+      },
+      "verified": false,
+      "status": "error",
+      "issues": [
+        "aggregator_host",
+        "no_identity_signal",
         "visual_title_unverified"
       ]
     },
