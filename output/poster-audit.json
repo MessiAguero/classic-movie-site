@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:59:42.266Z",
+  "generatedAt": "2026-12-08T05:27:29.568Z",
   "thresholds": {
     "minPortraitRatio": 1.2,
     "maxPortraitRatio": 2.2,
@@ -8,13 +8,13 @@
     "warnWidth": 500,
     "minBytes": 8192
   },
-  "total": 178,
+  "total": 179,
   "ok": 94,
   "warn": 83,
-  "error": 1,
+  "error": 2,
   "ocr": {
     "available": true,
-    "checked": 161,
+    "checked": 162,
     "skippedVerified": 17,
     "error": null
   },
@@ -3900,6 +3900,56 @@
           "code": "untrusted_host",
           "severity": "warn",
           "detail": "图源不在可信白名单（n.sinaimg.cn）"
+        }
+      ]
+    },
+    {
+      "id": "20261208-ohayo",
+      "zhTitle": "早安",
+      "sourceTitle": "电影《和我说早安》终极预告海报双发 助力青少年拨开迷雾向阳而生_娱乐频道_中华网",
+      "year": "1959",
+      "source": "本地",
+      "imageUrl": "posters/20261208-ohayo.jpg",
+      "host": "img1.utuku.imgcdc.com",
+      "tier": "unknown",
+      "size": "270KB",
+      "dims": "650×910",
+      "ratio": 1.4,
+      "identityKind": "name",
+      "identityHits": [
+        "片名中文"
+      ],
+      "evidence": {
+        "level": "medium",
+        "reasons": [
+          "片名命中「早安」"
+        ],
+        "conflicts": [
+          "来源引用的是《和我说早安》，不是本站片名",
+          "来源带「新片 / 档期」措辞，与 1959 年的老片对不上"
+        ]
+      },
+      "imageEvidence": {
+        "available": true,
+        "titleHit": null,
+        "yearMatch": false,
+        "years": [],
+        "dominantText": "06/22",
+        "reasons": [],
+        "conflicts": []
+      },
+      "verified": false,
+      "status": "error",
+      "issues": [
+        {
+          "code": "untrusted_host",
+          "severity": "warn",
+          "detail": "图源不在可信白名单（img1.utuku.imgcdc.com）"
+        },
+        {
+          "code": "identity_conflict",
+          "severity": "error",
+          "detail": "来源与本站影片对不上：来源引用的是《和我说早安》，不是本站片名；来源带「新片 / 档期」措辞，与 1959 年的老片对不上（来源：电影《和我说早安》终极预告海报双发 助力青少年拨开迷雾向阳而生_娱乐频道_中华网）"
         }
       ]
     },
@@ -7958,6 +8008,31 @@
         "aggregator_host",
         "no_identity_signal",
         "visual_title_unverified"
+      ]
+    },
+    {
+      "id": "20261208-ohayo",
+      "zhTitle": "早安",
+      "year": "1959",
+      "sourceTitle": "电影《和我说早安》终极预告海报双发 助力青少年拨开迷雾向阳而生_娱乐频道_中华网",
+      "imageUrl": "posters/20261208-ohayo.jpg",
+      "host": "img1.utuku.imgcdc.com",
+      "dims": "650×910",
+      "evidence": {
+        "level": "medium",
+        "reasons": [
+          "片名命中「早安」"
+        ],
+        "conflicts": [
+          "来源引用的是《和我说早安》，不是本站片名",
+          "来源带「新片 / 档期」措辞，与 1959 年的老片对不上"
+        ]
+      },
+      "verified": false,
+      "status": "error",
+      "issues": [
+        "untrusted_host",
+        "identity_conflict"
       ]
     },
     {
