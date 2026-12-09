@@ -255,15 +255,19 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
 @media (min-width:1041px) and (max-width:1380px){
   .hero-svg{transform:translateY(3vh)}
 }
-@media (min-width:761px) and (max-width:1040px){
+@media (min-width:761px) and (max-width:1000px){
   .scroll-hint{display:none}
-  .hero-svg{transform:translateY(1vh)}
+  #h42hearth{display:none}
+  .hero-svg{transform:translateY(12vh)}
   .chips{gap:8px}
   .chip{font-size:11px;padding:6px 12px;letter-spacing:.04em}
   .hero-sub{max-width:20.5em}
   .hero-scrim{background:
     linear-gradient(to right,rgba(8,11,10,.96) 0%,rgba(8,11,10,.93) 28%,rgba(8,11,10,.8) 44%,rgba(8,11,10,.5) 58%,rgba(8,11,10,.18) 72%,rgba(8,11,10,0) 84%),
     linear-gradient(to bottom,rgba(8,11,10,.9) 0%,rgba(8,11,10,.86) 20%,rgba(8,11,10,.76) 34%,rgba(8,11,10,.58) 44%,rgba(8,11,10,.32) 52%,rgba(8,11,10,.12) 60%,rgba(8,11,10,.03) 68%,rgba(8,11,10,0) 76%,rgba(8,11,10,.06) 86%,rgba(8,11,10,.26) 95%,rgba(8,11,10,.44) 100%)}
+}
+@media (min-width:1001px) and (max-width:1040px){
+  .hero-svg{transform:translateY(1vh)}
 }
 @media (max-width:1000px){
   .intro{grid-template-columns:1fr;gap:48px}
@@ -280,7 +284,7 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
 @media (max-width:760px){
   #h42island{display:none}
   #h42buoy{display:none}
-  .hero-svg{transform:translateY(10vh)}
+  .hero-svg{transform:translateY(15vh)}
   .hero-scrim{background:
     linear-gradient(to right,rgba(8,11,10,.9) 0%,rgba(8,11,10,.72) 38%,rgba(8,11,10,.34) 62%,rgba(8,11,10,.09) 82%,rgba(8,11,10,0) 94%),
     linear-gradient(to bottom,rgba(8,11,10,.88) 0%,rgba(8,11,10,.86) 18%,rgba(8,11,10,.8) 30%,rgba(8,11,10,.68) 42%,rgba(8,11,10,.5) 52%,rgba(8,11,10,.28) 60%,rgba(8,11,10,.1) 68%,rgba(8,11,10,.04) 76%,rgba(8,11,10,.06) 84%,rgba(8,11,10,.22) 93%,rgba(8,11,10,.42) 100%)}
@@ -320,6 +324,9 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
   .hero,.hero-in{min-height:max(100vh,760px)}
   .scroll-hint{left:auto;right:22px;transform:none}
 }
+@media (max-width:390px){
+  .hero-svg{transform:translateY(20vh)}
+}
 @media (max-width:420px){
   .hs{display:none}
   .lede p:first-child::first-letter{font-size:3.4em}
@@ -338,7 +345,7 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
 @media (max-width:760px) and (max-height:700px){
   .hero{min-height:100vh}
   .hero-in{min-height:100vh;padding-top:6vh}
-  .hero-svg{transform:translateY(15vh)}
+  .hero-svg{transform:translateY(23vh)}
   .notice{margin-bottom:16px;font-size:10px;padding:5px 12px}
   h1{margin-top:14px;font-size:clamp(26px,7vw,36px)}
   .latin{margin-top:12px;font-size:10.5px}
@@ -418,6 +425,7 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
   <ellipse cx="830" cy="760" rx="400" ry="200" fill="#a05a24" opacity=".1" filter="url(#h42b54)"/>
   <ellipse cx="830" cy="672" rx="260" ry="170" fill="#c07030" opacity=".055" filter="url(#h42b54)"/>
 
+  <g id="h42hearth">
   <path d="M580 600 L1080 600 L1128 768 L532 768 Z" fill="#241a11"/>
   <g stroke="#3d2c1a" stroke-width="1.4" opacity=".3">
     <line x1="586" y1="622" x2="1074" y2="622"/>
@@ -427,7 +435,8 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
     <line x1="552" y1="746" x2="1108" y2="746"/>
   </g>
   <path d="M592 610 L1068 610 L1112 756 L548 756 Z" fill="#060504"/>
-  <path d="M580 600 L1080 600 L1092 612 L592 612 Z" fill="#3d2c18" opacity=".4"/>
+  <path d="M580 600 L1080 600 L1092 612 L592 612 Z" fill="#3d2c18" opacity=".3"/>
+  <path d="M580 600 L1080 600" stroke="#6a4a22" stroke-width="1.6" opacity=".28" filter="url(#h42b8)"/>
   <path d="M606 622 L1054 622 L1092 744 L568 744 Z" fill="url(#h42ashg)"/>
   <path d="M606 622 L1054 622 L1042 640 L618 640 Z" fill="#050403" opacity=".7"/>
   <path d="M606 622 L618 640 L600 730 L568 744 Z" fill="#050403" opacity=".5"/>
@@ -464,11 +473,12 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
     <circle cx="862" cy="662" r="1.6" opacity=".24"/>
   </g>
 
-  <ellipse cx="830" cy="612" rx="78" ry="34" fill="#c86c2a" opacity=".1" filter="url(#h42b30)"/>
   <ellipse cx="830" cy="712" rx="118" ry="38" fill="#f6b566" opacity=".2" filter="url(#h42b30)"/>
 
   <path d="M568 744 L1092 744" stroke="#7a5024" stroke-width="3.4" opacity=".5"/>
   <path d="M606 622 L1054 622" stroke="#3d2c18" stroke-width="2" opacity=".55"/>
+  </g>
+  <ellipse cx="830" cy="612" rx="78" ry="34" fill="#c86c2a" opacity=".1" filter="url(#h42b30)"/>
 
   <rect x="825" y="0" width="11" height="342" fill="#241c13"/>
   <rect x="825" y="0" width="3.4" height="342" fill="#4e3d26" opacity=".5"/>
@@ -478,17 +488,23 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
   <path d="M830 366 C 830 386, 848 390, 852 376" fill="none" stroke="#2a2118" stroke-width="6.5"/>
   <circle cx="830" cy="372" r="4.2" fill="#3a3228"/>
 
-  <path d="M764 432 C 780 372, 880 372, 896 432" fill="none" stroke="#191613" stroke-width="8.5"/>
-  <path d="M768 428 C 784 380, 876 380, 892 428" fill="none" stroke="#4a4036" stroke-width="1.8" opacity=".45"/>
+  <path d="M762 434 C 778 366, 882 366, 898 434" fill="none" stroke="#191613" stroke-width="10.5"/>
+  <path d="M767 430 C 783 374, 877 374, 893 430" fill="none" stroke="#4a4036" stroke-width="2" opacity=".42"/>
 
-  <path d="M734 496 C 734 434, 786 424, 830 424 C 874 424, 926 434, 926 496 C 926 560, 886 588, 830 588 C 774 588, 734 560, 734 496 Z" fill="url(#h42iron)"/>
+  <path d="M734 496 C 734 438, 778 424, 830 424 C 882 424, 926 438, 926 496 C 926 538, 908 566, 882 578 L 778 578 C 752 566, 734 538, 734 496 Z" fill="url(#h42iron)"/>
+  <g stroke="#241d16" stroke-width="1.6" opacity=".55">
+    <path d="M746 500 C 754 534, 776 558, 800 568" fill="none"/>
+    <path d="M914 500 C 906 534, 884 558, 860 568" fill="none"/>
+  </g>
+  <path d="M744 512 C 752 548, 780 570, 810 576" fill="none" stroke="#4a3a26" stroke-width="2" opacity=".22"/>
   <ellipse cx="830" cy="427" rx="35" ry="9.5" fill="#282320"/>
   <ellipse cx="830" cy="425" rx="35" ry="8.5" fill="#332d26"/>
   <circle cx="830" cy="418" r="7.5" fill="#3a322a"/>
   <circle cx="830" cy="416" r="3.4" fill="#5a4e40"/>
 
-  <path d="M738 480 L706 456 L700 468 L732 498 Z" fill="#1a1612"/>
-  <path d="M738 480 L706 456" stroke="#463626" stroke-width="1.5" opacity=".4"/>
+  <path d="M740 474 L694 444 L684 462 L734 500 Z" fill="#191512"/>
+  <path d="M740 474 L694 444" stroke="#4e3c28" stroke-width="1.8" opacity=".42"/>
+  <path d="M694 444 L684 462" stroke="#3a2c1c" stroke-width="3" opacity=".5"/>
 
   <ellipse cx="830" cy="600" rx="86" ry="40" fill="#d97a34" opacity=".12" filter="url(#h42b30)"/>
   <path d="M754 570 C 788 590, 872 590, 906 570" fill="none" stroke="#c87a3a" stroke-width="8" opacity=".72" filter="url(#h42b8)"/>
