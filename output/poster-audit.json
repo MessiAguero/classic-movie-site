@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T05:21:34.241Z",
+  "generatedAt": "2026-12-10T05:32:15.787Z",
   "thresholds": {
     "minPortraitRatio": 1.2,
     "maxPortraitRatio": 2.2,
@@ -8,13 +8,13 @@
     "warnWidth": 500,
     "minBytes": 8192
   },
-  "total": 180,
+  "total": 181,
   "ok": 94,
-  "warn": 84,
+  "warn": 85,
   "error": 2,
   "ocr": {
     "available": true,
-    "checked": 163,
+    "checked": 164,
     "skippedVerified": 17,
     "error": null
   },
@@ -3993,6 +3993,60 @@
           "code": "untrusted_host",
           "severity": "warn",
           "detail": "图源不在可信白名单（k.sinaimg.cn）"
+        }
+      ]
+    },
+    {
+      "id": "20261210-5cm",
+      "zhTitle": "秒速五厘米",
+      "sourceTitle": "秒速五厘米海报高清-千图网",
+      "year": "1995",
+      "source": "本地",
+      "imageUrl": "posters/20261210-5cm.jpg",
+      "host": "img31.mtime.cn",
+      "tier": "unknown",
+      "size": "130KB",
+      "dims": "800×1096",
+      "ratio": 1.37,
+      "identityKind": "name",
+      "identityHits": [
+        "片名中文"
+      ],
+      "evidence": {
+        "level": "medium",
+        "reasons": [
+          "片名命中「秒速五厘米」"
+        ],
+        "conflicts": []
+      },
+      "imageEvidence": {
+        "available": true,
+        "titleHit": null,
+        "yearMatch": false,
+        "years": [],
+        "dominantText": "5 CENTIMETERS PER SECOND",
+        "reasons": [
+          "图片最大文字为“5 CENTIMETERS PER SECOND”，未能与片名直接对应"
+        ],
+        "conflicts": []
+      },
+      "verified": false,
+      "status": "warn",
+      "issues": [
+        {
+          "code": "untrusted_host",
+          "severity": "warn",
+          "detail": "图源不在可信白名单（img31.mtime.cn）"
+        },
+        {
+          "code": "identity_weak_evidence",
+          "severity": "warn",
+          "detail": "只有片名线索、缺年份与主创佐证，无法排除同名不同片，建议人工核对（来源：秒速五厘米海报高清-千图网）"
+        },
+        {
+          "code": "visual_title_unverified",
+          "severity": "warn",
+          "detail": "图片能读到文字，但最大文字“5 CENTIMETERS PER SECOND”没有对上片名，建议核对"
         }
       ]
     },
@@ -8076,6 +8130,29 @@
       "issues": [
         "untrusted_host",
         "identity_conflict"
+      ]
+    },
+    {
+      "id": "20261210-5cm",
+      "zhTitle": "秒速五厘米",
+      "year": "1995",
+      "sourceTitle": "秒速五厘米海报高清-千图网",
+      "imageUrl": "posters/20261210-5cm.jpg",
+      "host": "img31.mtime.cn",
+      "dims": "800×1096",
+      "evidence": {
+        "level": "medium",
+        "reasons": [
+          "片名命中「秒速五厘米」"
+        ],
+        "conflicts": []
+      },
+      "verified": false,
+      "status": "warn",
+      "issues": [
+        "untrusted_host",
+        "identity_weak_evidence",
+        "visual_title_unverified"
       ]
     },
     {
