@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T05:40:03.533Z",
+  "generatedAt": "2026-12-11T05:46:38.416Z",
   "thresholds": {
     "minPortraitRatio": 1.2,
     "maxPortraitRatio": 2.2,
@@ -8,13 +8,13 @@
     "warnWidth": 500,
     "minBytes": 8192
   },
-  "total": 181,
+  "total": 182,
   "ok": 94,
-  "warn": 85,
+  "warn": 86,
   "error": 2,
   "ocr": {
     "available": true,
-    "checked": 164,
+    "checked": 165,
     "skippedVerified": 17,
     "error": null
   },
@@ -4041,6 +4041,53 @@
           "code": "visual_title_unverified",
           "severity": "warn",
           "detail": "图片能读到文字，但最大文字“5 CENTIMETERS PER SECOND”没有对上片名，建议核对"
+        }
+      ]
+    },
+    {
+      "id": "20261211-liz",
+      "zhTitle": "利兹与青鸟",
+      "sourceTitle": "《利兹与青鸟》：一部分不清谁是谁的电影把我看哭了",
+      "year": "2018",
+      "source": "本地",
+      "imageUrl": "posters/20261211-liz.jpg",
+      "host": "n.sinaimg.cn",
+      "tier": "unknown",
+      "size": "180KB",
+      "dims": "700×991",
+      "ratio": 1.42,
+      "identityKind": "name",
+      "identityHits": [
+        "片名中文",
+        "年份"
+      ],
+      "evidence": {
+        "level": "strong",
+        "reasons": [
+          "片名命中「利兹与青鸟」",
+          "年份命中 2018",
+          "书名号片名命中「利兹与青鸟」"
+        ],
+        "conflicts": []
+      },
+      "imageEvidence": {
+        "available": true,
+        "titleHit": "リズと青い鳥",
+        "yearMatch": false,
+        "years": [],
+        "dominantText": "リズと青い鳥",
+        "reasons": [
+          "图片文字命中片名「リズと青い鳥」"
+        ],
+        "conflicts": []
+      },
+      "verified": false,
+      "status": "warn",
+      "issues": [
+        {
+          "code": "untrusted_host",
+          "severity": "warn",
+          "detail": "图源不在可信白名单（n.sinaimg.cn）"
         }
       ]
     },
