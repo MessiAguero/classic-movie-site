@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:30:11.915Z",
+  "generatedAt": "2026-12-12T05:36:04.656Z",
   "thresholds": {
     "minPortraitRatio": 1.2,
     "maxPortraitRatio": 2.2,
@@ -8,13 +8,13 @@
     "warnWidth": 500,
     "minBytes": 8192
   },
-  "total": 182,
+  "total": 183,
   "ok": 94,
-  "warn": 86,
+  "warn": 87,
   "error": 2,
   "ocr": {
     "available": true,
-    "checked": 165,
+    "checked": 166,
     "skippedVerified": 17,
     "error": null
   },
@@ -4088,6 +4088,60 @@
           "code": "untrusted_host",
           "severity": "warn",
           "detail": "图源不在可信白名单（n.sinaimg.cn）"
+        }
+      ]
+    },
+    {
+      "id": "20261212-golden",
+      "zhTitle": "金色梦乡",
+      "sourceTitle": "金色梦乡 (DVD)日本电影 中文字幕",
+      "year": "2010",
+      "source": "本地",
+      "imageUrl": "posters/20261212-golden.jpg",
+      "host": "www.zoommovie.com",
+      "tier": "unknown",
+      "size": "58KB",
+      "dims": "500×718",
+      "ratio": 1.44,
+      "identityKind": "name",
+      "identityHits": [
+        "片名中文"
+      ],
+      "evidence": {
+        "level": "medium",
+        "reasons": [
+          "片名命中「金色梦乡」"
+        ],
+        "conflicts": []
+      },
+      "imageEvidence": {
+        "available": true,
+        "titleHit": null,
+        "yearMatch": false,
+        "years": [],
+        "dominantText": "NOIGとEA",
+        "reasons": [
+          "图片最大文字为“NOIGとEA”，未能与片名直接对应"
+        ],
+        "conflicts": []
+      },
+      "verified": false,
+      "status": "warn",
+      "issues": [
+        {
+          "code": "untrusted_host",
+          "severity": "warn",
+          "detail": "图源不在可信白名单（www.zoommovie.com）"
+        },
+        {
+          "code": "identity_weak_evidence",
+          "severity": "warn",
+          "detail": "只有片名线索、缺年份与主创佐证，无法排除同名不同片，建议人工核对（来源：金色梦乡 (DVD)日本电影 中文字幕）"
+        },
+        {
+          "code": "visual_title_unverified",
+          "severity": "warn",
+          "detail": "图片能读到文字，但最大文字“NOIGとEA”没有对上片名，建议核对"
         }
       ]
     },
@@ -8183,6 +8237,29 @@
         "level": "medium",
         "reasons": [
           "片名命中「秒速五厘米」"
+        ],
+        "conflicts": []
+      },
+      "verified": false,
+      "status": "warn",
+      "issues": [
+        "untrusted_host",
+        "identity_weak_evidence",
+        "visual_title_unverified"
+      ]
+    },
+    {
+      "id": "20261212-golden",
+      "zhTitle": "金色梦乡",
+      "year": "2010",
+      "sourceTitle": "金色梦乡 (DVD)日本电影 中文字幕",
+      "imageUrl": "posters/20261212-golden.jpg",
+      "host": "www.zoommovie.com",
+      "dims": "500×718",
+      "evidence": {
+        "level": "medium",
+        "reasons": [
+          "片名命中「金色梦乡」"
         ],
         "conflicts": []
       },
