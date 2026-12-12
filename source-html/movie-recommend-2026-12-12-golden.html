@@ -1,0 +1,1273 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>金色梦乡 · 日本电影专题 第 45 期</title>
+<meta name="description" content="中村义洋《ゴールデンスランバー》（2010）：剧情梗概、人物冲突、六处细节与观看理由。全程不剧透。">
+<style>
+:root{
+  --bg:#06080b; --bg2:#0b0f14; --panel:#10151c;
+  --ink:#e8e5db; --dim:#9b978e; --dim2:#66645e;
+  --line:rgba(232,229,219,.13); --line2:rgba(232,229,219,.055);
+  --ac:#c08a4a; --ac2:#e2b982;
+  --sea:#7e97a8; --sea2:#b3c8d4;
+  --sand:#8d6b45; --sand2:#c9a679;
+  --seal:#a8432f; --seal2:#cf7259;
+  --serif:"Songti SC","Source Han Serif SC","Noto Serif SC",serif;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --latin:"Didot","Optima","Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+  font-size:16px;line-height:1.95;letter-spacing:.012em;-webkit-font-smoothing:antialiased}
+::selection{background:rgba(192,138,74,.34);color:#fff}
+a{color:inherit}
+body::before{content:"";position:fixed;inset:0;z-index:2;pointer-events:none;opacity:.038;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E")}
+.wrap{width:min(1160px,calc(100% - 96px));margin:0 auto}
+
+.hero{position:relative;min-height:max(100vh,880px);overflow:hidden;background:#05070a;
+  border-bottom:1px solid rgba(192,138,74,.16)}
+.hero-svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero-scrim{position:absolute;inset:0;
+  background:
+    linear-gradient(to right,rgba(5,7,10,.96) 0%,rgba(5,7,10,.94) 17%,rgba(5,7,10,.85) 31%,rgba(5,7,10,.55) 43%,rgba(5,7,10,.22) 53%,rgba(5,7,10,0) 63%),
+    linear-gradient(to bottom,rgba(5,7,10,.72) 0%,rgba(5,7,10,.36) 11%,rgba(5,7,10,.05) 24%,rgba(5,7,10,0) 44%,rgba(5,7,10,.02) 62%,rgba(5,7,10,.22) 84%,rgba(5,7,10,.5) 100%)}
+.notice{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;font-size:11px;
+  letter-spacing:.14em;color:rgba(233,231,223,.76);border:1px solid rgba(233,231,223,.2);
+  border-radius:999px;padding:7px 16px;margin-bottom:34px;background:rgba(5,7,10,.55);backdrop-filter:blur(4px)}
+.notice .dot{width:5px;height:5px;border-radius:50%;background:var(--ac2);box-shadow:0 0 9px rgba(163,195,218,.85)}
+.hero-in{position:relative;z-index:3;width:min(1160px,calc(100% - 96px));margin:0 auto;
+  min-height:max(100vh,880px);display:flex;flex-direction:column;justify-content:flex-start;
+  padding-top:10.5vh;padding-bottom:64px}
+.eyebrow{display:flex;align-items:center;gap:14px;font-family:var(--latin);font-size:11px;
+  letter-spacing:.34em;color:var(--sea2);text-transform:uppercase;opacity:.88;white-space:nowrap}
+.eyebrow i{display:block;width:52px;height:1px;background:var(--sea2);opacity:.45}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(38px,6.2vw,92px);line-height:1.12;
+  letter-spacing:.2em;margin:26px 0 0;color:#f6f3ea;white-space:nowrap}
+.latin{margin:22px 0 0;font-family:var(--latin);font-size:13px;letter-spacing:.3em;
+  color:rgba(233,231,223,.62)}
+.latin + .latin{margin-top:7px;font-size:10.5px;letter-spacing:.22em;color:rgba(233,231,223,.56)}
+.hero-sub{margin:28px 0 0;max-width:23.5em;font-size:16px;line-height:2.05;color:rgba(233,231,223,.9);text-wrap:pretty}
+.hero-sub em{display:block;margin-top:14px;padding-left:14px;font-style:normal;color:#fbf8ef;
+  border-left:2px solid rgba(192,138,74,.95);letter-spacing:.02em}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:36px;max-width:880px}
+.chip{font-size:11.5px;letter-spacing:.06em;color:rgba(243,240,232,.92);border:1px solid rgba(243,240,232,.18);
+  border-radius:999px;padding:6px 14px;background:rgba(5,7,10,.72);backdrop-filter:blur(7px)}
+.chip b{color:#fff;font-weight:500}
+.scroll-hint{position:absolute;left:auto;right:28px;bottom:44px;z-index:4;
+  font-family:var(--latin);font-size:9.5px;letter-spacing:.42em;color:rgba(233,231,223,.4);
+  display:flex;flex-direction:column;align-items:center;gap:9px}
+.scroll-hint span{display:block;width:1px;height:32px;background:linear-gradient(to bottom,rgba(233,231,223,.5),transparent)}
+
+.sec{padding:112px 0;border-top:1px solid var(--line2)}
+.sec-head{display:flex;align-items:baseline;gap:20px;flex-wrap:wrap;margin-bottom:52px}
+.sec-head .no{font-family:var(--latin);font-size:11px;letter-spacing:.3em;color:var(--sea2);opacity:.9}
+.sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3.1vw,36px);
+  letter-spacing:.05em;margin:0;color:#f6f3ea;flex:1 1 auto}
+.sec-head .kicker{font-family:var(--latin);font-size:10.5px;letter-spacing:.3em;
+  color:var(--dim2);text-transform:uppercase;margin:0}
+.note{font-size:13px;color:var(--dim);line-height:1.9}
+.ednote{max-width:66ch;margin:0 0 56px;padding:26px 28px;border-left:1px solid rgba(192,138,74,.62);
+  background:linear-gradient(100deg,rgba(192,138,74,.1),rgba(6,8,11,0) 72%)}
+.ednote .k{font-family:var(--latin);font-size:9.5px;letter-spacing:.3em;color:var(--ac2);opacity:.9;
+  margin-bottom:10px}
+.ednote p{margin:0;font-size:13.6px;line-height:1.95;color:var(--dim)}
+.ednote p + p{margin-top:12px}
+.ednote p b{color:#e9e7df;font-weight:500}
+
+.intro{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:64px;align-items:start}
+.lede{font-family:var(--serif);font-size:17.5px;line-height:2.22;color:#cecac1}
+.lede p{margin:0 0 22px;text-wrap:pretty}
+.lede p:first-child::first-letter{float:left;font-size:5.1em;line-height:.82;padding:.06em .14em 0 0;
+  color:#f6f3ea;font-weight:400}
+.lede strong{font-weight:500;color:#f6f3ea}
+.lede .stop{font-family:var(--sans);font-size:12.5px;color:var(--dim2);letter-spacing:.06em}
+.glance{border:1px solid var(--line);background:linear-gradient(160deg,rgba(14,20,28,.95),rgba(7,9,13,.95));
+  padding:30px 28px}
+.glance h3{font-family:var(--latin);font-size:10px;letter-spacing:.34em;color:var(--sea2);
+  margin:0 0 22px;font-weight:400;text-transform:uppercase;opacity:.9}
+.glance dl{margin:0;display:grid;gap:13px}
+.glance div{display:grid;grid-template-columns:62px 1fr;gap:12px;padding-bottom:13px;border-bottom:1px solid var(--line2)}
+.glance div:last-child{border-bottom:0;padding-bottom:0}
+.glance dt{font-size:11.5px;color:var(--dim2);letter-spacing:.1em}
+.glance dd{margin:0;font-size:13.5px;color:#c7c3bb;line-height:1.7}
+.glance dd b{color:#f6f3ea;font-weight:500}
+.glance dd small{display:block;font-size:11px;color:var(--dim2);margin-top:3px}
+.acts{margin-top:74px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;
+  background:var(--line2);border:1px solid var(--line2)}
+.act{background:var(--bg);padding:34px 30px}
+.act .t{font-family:var(--latin);font-size:10px;letter-spacing:.28em;color:var(--sea2);
+  opacity:.9;margin-bottom:14px}
+.act h4{margin:0 0 12px;font-family:var(--serif);font-weight:400;font-size:18px;color:#f6f3ea;letter-spacing:.04em}
+.act p{margin:0;font-size:13.5px;line-height:1.95;color:var(--dim)}
+
+.poster-grid{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1fr);gap:70px;align-items:start}
+.poster-frame{border:1px solid var(--line);padding:14px;background:#070a0f;
+  box-shadow:0 40px 90px -50px #000, inset 0 0 0 1px rgba(0,0,0,.6)}
+.poster-svg{display:block;width:100%;height:auto}
+.pcap{margin:16px 2px 0;font-family:var(--latin);font-size:9.5px;letter-spacing:.24em;color:var(--dim2)}
+.pnotes{display:grid;gap:28px}
+.pnote{border-left:1px solid var(--line);padding:2px 0 2px 24px}
+.pnote .n{font-family:var(--latin);font-size:10px;letter-spacing:.26em;color:var(--ac2);opacity:.86}
+.pnote h4{margin:8px 0 10px;font-family:var(--serif);font-weight:400;font-size:17px;color:#f6f3ea}
+.pnote p{margin:0;font-size:13.5px;line-height:1.95;color:var(--dim)}
+.pnote p b{color:#e9e7df;font-weight:500}
+.pnote p em{font-style:normal;color:var(--ac2)}
+
+.spec{margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;
+  background:var(--line2);border:1px solid var(--line2)}
+.spec div{background:var(--bg);padding:22px 20px;min-height:92px}
+.spec dt{font-size:10.5px;letter-spacing:.14em;color:var(--dim2);margin-bottom:8px}
+.spec dd{margin:0;font-size:13.5px;color:#c8c4bc;line-height:1.65}
+.spec dd small{display:block;font-size:11px;color:var(--dim2);margin-top:4px;letter-spacing:.02em}
+.spec .wide{grid-column:1/-1;min-height:0;background:linear-gradient(120deg,rgba(192,138,74,.16),rgba(6,8,11,0) 62%)}
+.spec .wide dd{font-family:var(--serif);font-size:17px;color:#f6f3ea;letter-spacing:.05em}
+
+.scores{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.sc{background:var(--bg);padding:32px 30px}
+.sc .src{font-family:var(--latin);font-size:10px;letter-spacing:.28em;color:var(--dim2);text-transform:uppercase}
+.sc .val{font-family:var(--latin);font-size:52px;line-height:1;margin:16px 0 8px;color:#f6f3ea}
+.sc .val small{font-size:15px;color:var(--dim);letter-spacing:.04em;margin-left:6px}
+.sc .meta{font-size:12.5px;color:var(--dim);line-height:1.8}
+.sc .meta b{color:#e4e0d7;font-weight:500}
+.sc.hi .val{color:var(--ac2)}
+.sc.dim .val{color:var(--dim2);font-size:31px;letter-spacing:.05em}
+.bars{display:grid;gap:9px;margin-top:18px}
+.bar{display:grid;grid-template-columns:34px 1fr 46px;gap:10px;align-items:center;font-size:11px;color:var(--dim2)}
+.bar i{display:block;height:4px;background:rgba(233,231,223,.2);position:relative}
+.bar i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--w);background:var(--ac);opacity:.9;
+  transform-origin:left;transform:scaleX(0);transition:transform 1.1s cubic-bezier(.22,.61,.36,1) .2s}
+.reveal.in .bar i::after{transform:scaleX(1)}
+.caliber{margin:52px 0 0;padding:0;list-style:none;display:grid;gap:0;border-top:1px solid var(--line);max-width:1000px}
+.caliber li{display:grid;grid-template-columns:40px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line2);
+  font-size:13.5px;line-height:1.9;color:var(--dim)}
+.caliber li b{color:#e9e7df;font-weight:500}
+.caliber li i{font-family:var(--latin);font-style:normal;font-size:10.5px;letter-spacing:.2em;color:var(--sea2);opacity:.8;padding-top:4px}
+
+.people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.person{background:var(--bg);padding:30px 28px}
+.person .role{font-family:var(--latin);font-size:9.5px;letter-spacing:.26em;color:var(--ac2);opacity:.82}
+.person h4{margin:12px 0 4px;font-family:var(--serif);font-weight:400;font-size:20px;color:#f6f3ea;letter-spacing:.04em}
+.person h4 small{font-size:11.5px;color:var(--dim2);letter-spacing:.08em;margin-left:4px}
+.person .actor{font-size:11.5px;color:var(--dim2);letter-spacing:.08em;margin-bottom:18px}
+.person p{margin:0;font-size:13px;line-height:1.95;color:var(--dim)}
+.person p span{display:block;margin-top:9px;color:#c8c4bc}
+.person p span b{color:var(--ac2);font-weight:400;font-size:12.5px}
+
+.cf-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:64px;margin-top:8px}
+.cf{padding:30px 0 32px;border-bottom:1px solid var(--line2)}
+.cf h4{margin:0 0 12px;font-family:var(--serif);font-weight:400;font-size:17px;color:#f6f3ea;letter-spacing:.04em;line-height:1.6}
+.cf h4 i{display:block;font-family:var(--latin);font-style:normal;font-size:9.5px;letter-spacing:.26em;
+  color:var(--ac2);opacity:.82;margin-bottom:8px}
+.cf p{margin:0;font-size:13.8px;line-height:2;color:var(--dim)}
+.cf p em{font-style:normal;color:#e9e7df}
+
+.awards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.award{background:var(--bg);padding:28px 26px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start}
+.award .yr{font-family:var(--latin);font-size:11px;letter-spacing:.14em;color:var(--dim2);padding-top:3px}
+.award h4{margin:0 0 6px;font-size:14.5px;font-weight:500;color:#f4f1e8;letter-spacing:.02em;line-height:1.6}
+.award p{margin:0;font-size:12.5px;color:var(--dim);line-height:1.78}
+.award.gold{background:linear-gradient(120deg,rgba(192,138,74,.3),rgba(6,8,11,0) 74%);border-left:3px solid rgba(192,138,74,.9)}
+.award.gold h4{color:#ecd5b8}
+.award.gold .yr{color:rgba(226,185,130,.9)}
+.award.cold{background:linear-gradient(120deg,rgba(126,151,168,.15),rgba(6,8,11,0) 72%);border-left:2px solid rgba(126,151,168,.55)}
+.award.cold h4{color:#d2dfe7}
+.award.wide{grid-column:1/-1}
+
+.lineage{position:relative;display:grid;gap:0;border-top:1px solid var(--line)}
+.ln{display:grid;grid-template-columns:132px minmax(0,1fr);column-gap:36px;
+  padding:26px 0;border-bottom:1px solid var(--line2)}
+.ln .yr{grid-column:1;grid-row:1;font-family:var(--latin);font-size:11px;letter-spacing:.2em;
+  color:var(--dim2);padding-top:5px}
+.ln h4{grid-column:2;grid-row:1;margin:0 0 9px;font-family:var(--serif);font-weight:400;font-size:17.5px;
+  color:#f6f3ea;letter-spacing:.03em}
+.ln p{grid-column:2;grid-row:2;margin:0;font-size:13.2px;color:var(--dim);line-height:1.9;max-width:64ch}
+.ln p b{color:#e6e2d9;font-weight:500}
+.ln.now .yr{color:var(--ac2)}
+.ln.now h4{color:#fbf8ef}
+.ln.now h4::after{content:"";display:inline-block;width:6px;height:6px;margin-left:12px;
+  border-radius:50%;background:rgba(226,185,130,.95);vertical-align:middle}
+
+.grid6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.g6{background:var(--bg);padding:32px 28px;min-height:210px}
+.g6 .n{font-family:var(--latin);font-size:9.5px;letter-spacing:.24em;color:var(--ac2);opacity:.86}
+.g6 h4{margin:14px 0 10px;font-family:var(--serif);font-weight:400;font-size:18px;color:#f6f3ea;letter-spacing:.03em;line-height:1.6}
+.g6 p{margin:0;font-size:13px;line-height:1.95;color:var(--dim)}
+.g6 p b{color:#e9e7df;font-weight:500}
+
+.why{display:grid;grid-template-columns:1.04fr .96fr;column-gap:30px;row-gap:30px;align-items:start}
+.why article{padding:0 0 0}
+.why article:first-child{grid-column:1;grid-row:1 / span 2;border-right:1px solid var(--line2);padding-right:30px}
+.why article:nth-child(2){grid-column:2;grid-row:1}
+.why article:nth-child(3){grid-column:2;grid-row:2}
+.why h3{margin:0 0 14px;font-family:var(--serif);font-weight:400;font-size:21px;color:#fbf8ef;letter-spacing:.04em}
+.why p{margin:0;font-size:14.5px;line-height:2.05;color:#bdb9b0}
+.why p + p{margin-top:14px}
+.why article:first-child p{max-width:none}
+.why strong,.why b{color:#f6f3ea;font-weight:500}
+.why em{font-style:normal;color:var(--ac2)}
+
+.tips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.tip{background:var(--bg);padding:30px 24px}
+.tip .k{font-family:var(--latin);font-size:9.5px;letter-spacing:.26em;color:var(--ac2);opacity:.86}
+.tip h4{margin:12px 0 10px;font-size:15.5px;font-weight:500;color:#f4f1e8}
+.tip p{margin:0;font-size:12.8px;line-height:1.95;color:var(--dim)}
+
+.verdict{padding:150px 0 120px;border-top:1px solid var(--line2);position:relative;overflow:hidden}
+.verdict .tag{font-family:var(--latin);font-size:9.5px;letter-spacing:.32em;color:var(--dim2);margin-bottom:34px}
+.verdict .q{font-family:var(--serif);font-size:clamp(22px,3vw,35px);line-height:1.8;letter-spacing:.06em;
+  color:#fbf8ef;margin:0;max-width:24em}
+.verdict .q span{display:block}
+.verdict .src{margin-top:36px;font-size:12px;color:var(--dim2);letter-spacing:.04em;line-height:1.9}
+.stamp{position:absolute;right:200px;bottom:92px;width:152px;height:152px;border:1px solid rgba(168,64,47,.85);
+  border-radius:50%;display:grid;place-items:center;color:rgba(207,114,89,1);text-align:center;
+  transform:rotate(-7deg);box-shadow:inset 0 0 0 4px rgba(168,64,47,.14)}
+.stamp div{display:grid;gap:7px;justify-items:center}
+.stamp span{font-family:var(--latin);font-size:7.4px;letter-spacing:.07em;opacity:.95;line-height:1.2}
+.stamp b{font-family:var(--serif);font-size:12.5px;letter-spacing:.01em;font-weight:400;line-height:1.2;
+  padding:6px 4px;border-top:1px solid rgba(168,64,47,.55);border-bottom:1px solid rgba(168,64,47,.55)}
+
+footer{padding:70px 0 180px;border-top:1px solid var(--line2)}
+footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-height:2}
+
+#hud{position:fixed;right:14px;top:50%;transform:translateY(-50%);z-index:20;display:grid;gap:16px;
+  opacity:0;transition:opacity .7s ease;pointer-events:none}
+#hud.on{opacity:1}
+#hud b{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:400;font-size:13px;
+  color:var(--dim2);letter-spacing:.1em;transition:color .5s}
+#hud b i{display:block;width:16px;height:1px;background:var(--dim2);transition:all .5s}
+#hud b.on{color:#fbf8ef}
+#hud b.on i{width:30px;background:var(--ac2)}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.22,.61,.36,1),transform .9s cubic-bezier(.22,.61,.36,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1380px){
+  #hud{display:none}
+}
+@media (min-width:1001px) and (max-width:1380px){
+  .hero-svg{transform:translateY(0)}
+}
+@media (min-width:761px) and (max-width:1000px){
+  .scroll-hint{display:none}
+  #h45cam{display:none}
+  .hero-svg{transform:translateY(6vh)}
+  .chips{gap:8px}
+  .chip{font-size:11px;padding:6px 12px;letter-spacing:.04em}
+  .hero-sub{max-width:26em}
+  .hero-scrim{background:
+    linear-gradient(to right,rgba(5,7,10,.97) 0%,rgba(5,7,10,.95) 34%,rgba(5,7,10,.9) 54%,rgba(5,7,10,.76) 68%,rgba(5,7,10,.48) 80%,rgba(5,7,10,.2) 91%,rgba(5,7,10,.06) 100%),
+    linear-gradient(to bottom,rgba(5,7,10,.9) 0%,rgba(5,7,10,.86) 20%,rgba(5,7,10,.74) 34%,rgba(5,7,10,.54) 44%,rgba(5,7,10,.3) 52%,rgba(5,7,10,.11) 60%,rgba(5,7,10,.03) 68%,rgba(5,7,10,0) 76%,rgba(5,7,10,.06) 86%,rgba(5,7,10,.26) 95%,rgba(5,7,10,.44) 100%)}
+}
+@media (max-width:1000px){
+  .intro{grid-template-columns:1fr;gap:48px}
+  .poster-grid{grid-template-columns:1fr;gap:46px}
+  .poster-frame{max-width:500px}
+  .scores,.awards{grid-template-columns:1fr}
+  .spec{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .people{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid6{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tips{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .acts{grid-template-columns:1fr}
+  #hud{display:none}
+}
+@media (max-width:760px){
+  .hero-svg{transform:translateY(27vh)}
+  #h45cam,#h45bill{display:none}
+  .hero-scrim{background:
+    linear-gradient(to right,rgba(5,7,10,.45) 0%,rgba(5,7,10,.3) 55%,rgba(5,7,10,.12) 85%,rgba(5,7,10,0) 100%),
+    linear-gradient(to bottom,rgba(5,7,10,.93) 0%,rgba(5,7,10,.92) 26%,rgba(5,7,10,.88) 40%,rgba(5,7,10,.78) 50%,rgba(5,7,10,.62) 60%,rgba(5,7,10,.44) 68%,rgba(5,7,10,.3) 76%,rgba(5,7,10,.22) 84%,rgba(5,7,10,.28) 92%,rgba(5,7,10,.4) 100%)}
+  body{font-size:15px;line-height:1.9}
+  .wrap,.hero-in{width:calc(100% - 40px)}
+  .hero{min-height:max(100vh,740px)}
+  .hero-in{min-height:max(100vh,740px);padding-top:8vh;padding-bottom:96px}
+  h1{font-size:clamp(32px,9vw,54px);letter-spacing:.14em}
+  .hero-sub{font-size:14.5px;line-height:1.95;max-width:27em}
+  .eyebrow{font-size:9.6px;letter-spacing:.18em;gap:9px}
+  .eyebrow i{width:26px}
+  .notice{font-size:10.4px;letter-spacing:.06em;padding:6px 13px}
+  .sec{padding:76px 0}
+  .sec-head{margin-bottom:36px;gap:12px}
+  .ednote{margin-bottom:40px;padding:22px 20px}
+  .spec{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .spec dd{font-size:12.4px}
+  .spec dd small{font-size:10.4px}
+  .people,.grid6,.tips{grid-template-columns:1fr}
+  .cf-list{grid-template-columns:1fr}
+  .ln{grid-template-columns:1fr;row-gap:6px;padding:22px 0}
+  .ln .yr{grid-column:1;grid-row:1;padding-top:0}
+  .ln h4{grid-column:1;grid-row:2;margin-bottom:8px}
+  .ln p{grid-column:1;grid-row:3}
+  .why{grid-template-columns:1fr;row-gap:32px}
+  .why article:first-child{grid-column:1;grid-row:auto;border-right:none;padding-right:0;border-bottom:1px solid var(--line2);padding-bottom:28px}
+  .why article:nth-child(2),.why article:nth-child(3){grid-column:1;grid-row:auto}
+  .lede{font-size:16px;line-height:2.05}
+  .lede p:first-child::first-letter{font-size:3.9em;line-height:.88;padding:.04em .1em 0 0}
+  .sc .val{font-size:44px}
+  .verdict{padding:96px 0 88px}
+  .stamp{position:static;margin-top:48px;transform:rotate(-4deg)}
+  .chips{max-width:100%;padding-top:0;margin-top:26px}
+  footer{padding-bottom:120px}
+  .scroll-hint{display:none}
+  .chip{font-size:11px;padding:5px 11px;letter-spacing:.03em}
+}
+@media (min-width:1001px) and (max-height:860px){
+  .hero,.hero-in{min-height:max(100vh,760px)}
+  .scroll-hint{left:auto;right:22px;transform:none}
+}
+@media (max-width:420px){
+  .lede p:first-child::first-letter{font-size:3.4em}
+  .notice{margin-bottom:22px;font-size:10.5px;padding:6px 13px}
+  h1{font-size:clamp(28px,8vw,44px);margin-top:20px;letter-spacing:.12em}
+  .latin{margin-top:14px;font-size:11px;letter-spacing:.2em}
+  .latin + .latin{font-size:9.5px;letter-spacing:.14em}
+  .hero-sub{margin-top:22px;font-size:13.8px}
+}
+@media (max-width:380px){
+  .wrap,.hero-in{width:calc(100% - 32px)}
+  .chip{font-size:10.5px;padding:5px 11px}
+  .glance{padding:24px 20px}
+  h1{font-size:clamp(26px,7.4vw,36px)}
+}
+@media (max-width:760px) and (max-height:700px){
+  .hero{min-height:100vh}
+  .hero-in{min-height:100vh;padding-top:6vh}
+  .hero-svg{transform:translateY(31vh)}
+  .notice{margin-bottom:16px;font-size:10px;padding:5px 12px}
+  h1{margin-top:14px;font-size:clamp(26px,7vw,36px)}
+  .latin{margin-top:12px;font-size:10.5px}
+  .latin + .latin{font-size:9px;margin-top:5px}
+  .hero-sub{margin-top:16px;font-size:13.2px;line-height:1.82}
+  .chips{margin-top:20px}
+}
+</style>
+</head>
+
+<body>
+<header class="hero">
+<svg id="h45" class="hero-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<linearGradient id="g45ceil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16202a"/><stop offset=".52" stop-color="#101823"/><stop offset="1" stop-color="#0b1016"/></linearGradient>
+<linearGradient id="g45lw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141c25"/><stop offset=".55" stop-color="#0d131a"/><stop offset="1" stop-color="#070b10"/></linearGradient>
+<linearGradient id="g45rw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#18222d"/><stop offset=".55" stop-color="#121922"/><stop offset="1" stop-color="#080c11"/></linearGradient>
+<linearGradient id="g45floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#080c11"/><stop offset=".4" stop-color="#0d1218"/><stop offset="1" stop-color="#12181f"/></linearGradient>
+<linearGradient id="g45shut" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#27303b"/><stop offset=".45" stop-color="#1d252e"/><stop offset="1" stop-color="#121821"/></linearGradient>
+<linearGradient id="g45far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101823"/><stop offset="1" stop-color="#05080c"/></linearGradient>
+<radialGradient id="g45shopg" cx=".5" cy=".45" r=".5"><stop offset="0" stop-color="#ffdda6" stop-opacity=".34"/><stop offset=".42" stop-color="#e8b271" stop-opacity=".12"/><stop offset="1" stop-color="#c98b48" stop-opacity="0"/></radialGradient>
+<radialGradient id="g45pool" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f0c994" stop-opacity=".28"/><stop offset=".48" stop-color="#c79a5e" stop-opacity=".10"/><stop offset="1" stop-color="#a87c46" stop-opacity="0"/></radialGradient>
+<linearGradient id="g45win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9c2"/><stop offset=".5" stop-color="#f4cd8e"/><stop offset="1" stop-color="#d8a45f"/></linearGradient>
+<linearGradient id="g45refl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dfae" stop-opacity=".34"/><stop offset="1" stop-color="#f6dfae" stop-opacity="0"/></linearGradient>
+<radialGradient id="g45lampg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe3b4" stop-opacity=".34"/><stop offset=".38" stop-color="#f3c188" stop-opacity=".15"/><stop offset="1" stop-color="#c08a4a" stop-opacity="0"/></radialGradient>
+<filter id="b45soft" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="20"/></filter>
+<filter id="b45soft2" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect x="0" y="0" width="1440" height="900" fill="#06080b"/>
+<path d="M-60,0 L1500,0 L1500,352.0 A 780.0,312.0 0 0 0 -60,352.0 Z" fill="url(#g45ceil)"/>
+<path d="M1492.4,308.6 L770.0,428.0" stroke="#71808b" stroke-opacity=".09" stroke-width="1.6"/>
+<path d="M1421.1,215.2 L770.0,428.0" stroke="#71808b" stroke-opacity=".09" stroke-width="1.6"/>
+<path d="M1281.1,135.3 L770.0,428.0" stroke="#71808b" stroke-opacity=".09" stroke-width="1.6"/>
+<path d="M1086.2,76.5 L770.0,428.0" stroke="#71808b" stroke-opacity=".09" stroke-width="1.6"/>
+<path d="M855.4,44.7 L770.0,428.0" stroke="#71808b" stroke-opacity=".09" stroke-width="1.6"/>
+<path d="M584.6,44.7 L770.0,428.0" stroke="#71808b" stroke-opacity=".09" stroke-width="1.6"/>
+<path d="M353.8,76.5 L770.0,428.0" stroke="#71808b" stroke-opacity=".09" stroke-width="1.6"/>
+<path d="M158.9,135.3 L770.0,428.0" stroke="#71808b" stroke-opacity=".09" stroke-width="1.6"/>
+<path d="M18.9,215.2 L770.0,428.0" stroke="#71808b" stroke-opacity=".09" stroke-width="1.6"/>
+<path d="M-52.4,308.6 L770.0,428.0" stroke="#71808b" stroke-opacity=".09" stroke-width="1.6"/>
+<path d="M39.6,361.4 A 686.4,274.6 0 0 1 1412.4,361.4" fill="none" stroke="#7d8c97" stroke-opacity="0.226" stroke-width="2.40"/>
+<path d="M147.5,371.5 A 585.0,234.0 0 0 1 1317.5,371.5" fill="none" stroke="#7d8c97" stroke-opacity="0.210" stroke-width="2.18"/>
+<path d="M247.1,380.9 A 491.4,196.6 0 0 1 1229.9,380.9" fill="none" stroke="#7d8c97" stroke-opacity="0.196" stroke-width="1.97"/>
+<path d="M338.4,389.4 A 405.6,162.2 0 0 1 1149.6,389.4" fill="none" stroke="#7d8c97" stroke-opacity="0.182" stroke-width="1.78"/>
+<path d="M421.4,397.2 A 327.6,131.0 0 0 1 1076.6,397.2" fill="none" stroke="#7d8c97" stroke-opacity="0.170" stroke-width="1.61"/>
+<path d="M471.2,401.9 A 280.8,112.3 0 0 1 1032.8,401.9" fill="none" stroke="#7d8c97" stroke-opacity="0.163" stroke-width="1.51"/>
+<path d="M-60.0,352.0 L521.0,406.6 L521.0,590.6 L-60.0,872.0 Z" fill="url(#g45lw)"/>
+<path d="M1500.0,352.0 L989.0,406.6 L989.0,590.6 L1500.0,872.0 Z" fill="url(#g45rw)"/>
+<path d="M-60.0,352.0 L521.0,406.6 L521.0,450.8 L-60.0,410.0 Z" fill="#1c242e" opacity="0.92"/>
+<path d="M-60.0,410.0 L521.0,450.8" stroke="#2c353f" stroke-opacity=".55" stroke-width="1.4"/>
+<path d="M1500.0,352.0 L989.0,406.6 L989.0,450.8 L1500.0,410.0 Z" fill="#1c242e" opacity="1.0"/>
+<path d="M1500.0,410.0 L989.0,450.8" stroke="#2c353f" stroke-opacity=".55" stroke-width="1.4"/>
+<path d="M-43.4,415.6 L81.1,427.3 L81.1,797.7 L-43.4,858.0 Z" fill="url(#g45shut)" opacity=".95"/>
+<path d="M-43.4,452.4 L81.1,458.1" stroke="#394450" stroke-opacity=".6" stroke-width="1.7"/>
+<path d="M-43.4,489.3 L81.1,489.0" stroke="#394450" stroke-opacity=".6" stroke-width="1.7"/>
+<path d="M-43.4,526.2 L81.1,519.9" stroke="#394450" stroke-opacity=".6" stroke-width="1.7"/>
+<path d="M-43.4,563.0 L81.1,550.7" stroke="#394450" stroke-opacity=".6" stroke-width="1.7"/>
+<path d="M-43.4,599.9 L81.1,581.6" stroke="#394450" stroke-opacity=".6" stroke-width="1.7"/>
+<path d="M-43.4,636.8 L81.1,612.5" stroke="#394450" stroke-opacity=".6" stroke-width="1.7"/>
+<path d="M-43.4,673.6 L81.1,643.3" stroke="#394450" stroke-opacity=".6" stroke-width="1.7"/>
+<path d="M-43.4,710.5 L81.1,674.2" stroke="#394450" stroke-opacity=".6" stroke-width="1.7"/>
+<path d="M-43.4,747.4 L81.1,705.1" stroke="#394450" stroke-opacity=".6" stroke-width="1.7"/>
+<path d="M-43.4,784.2 L81.1,735.9" stroke="#394450" stroke-opacity=".6" stroke-width="1.7"/>
+<path d="M-43.4,821.1 L81.1,766.8" stroke="#394450" stroke-opacity=".6" stroke-width="1.7"/>
+<path d="M-43.4,402.6 L81.1,414.3 L112.1,430.3 L-6.8,418.6 Z" fill="#12181f" opacity="0.94"/>
+<path d="M-6.8,418.6 L112.1,430.3" stroke="#3b4650" stroke-opacity=".32" stroke-width="1.3"/>
+<path d="M-43.4,373.6 L-43.4,858.0" stroke="#04060a" stroke-width="4.9" opacity=".92"/>
+<path d="M97.7,428.8 L222.2,440.5 L222.2,729.3 L97.7,789.6 Z" fill="url(#g45shut)" opacity=".76"/>
+<path d="M97.7,458.9 L222.2,464.6" stroke="#394450" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M97.7,489.0 L222.2,488.7" stroke="#394450" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M97.7,519.0 L222.2,512.7" stroke="#394450" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M97.7,549.1 L222.2,536.8" stroke="#394450" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M97.7,579.2 L222.2,560.9" stroke="#394450" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M97.7,609.2 L222.2,584.9" stroke="#394450" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M97.7,639.3 L222.2,609.0" stroke="#394450" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M97.7,669.4 L222.2,633.1" stroke="#394450" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M97.7,699.4 L222.2,657.1" stroke="#394450" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M97.7,729.5 L222.2,681.2" stroke="#394450" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M97.7,759.6 L222.2,705.3" stroke="#394450" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M97.7,415.8 L222.2,427.5 L246.9,443.5 L128.0,431.8 Z" fill="#12181f" opacity="0.85"/>
+<path d="M128.0,431.8 L246.9,443.5" stroke="#3b4650" stroke-opacity=".32" stroke-width="1.3"/>
+<path d="M97.7,386.8 L97.7,789.6" stroke="#04060a" stroke-width="4.4" opacity=".92"/>
+<path d="M238.8,442.1 L355.0,453.0 L355.0,665.0 L238.8,721.3 Z" fill="url(#g45shut)" opacity=".56"/>
+<path d="M238.8,465.3 L355.0,470.7" stroke="#394450" stroke-opacity=".6" stroke-width="1.3"/>
+<path d="M238.8,488.6 L355.0,488.3" stroke="#394450" stroke-opacity=".6" stroke-width="1.3"/>
+<path d="M238.8,511.9 L355.0,506.0" stroke="#394450" stroke-opacity=".6" stroke-width="1.3"/>
+<path d="M238.8,535.1 L355.0,523.7" stroke="#394450" stroke-opacity=".6" stroke-width="1.3"/>
+<path d="M238.8,558.4 L355.0,541.3" stroke="#394450" stroke-opacity=".6" stroke-width="1.3"/>
+<path d="M238.8,581.7 L355.0,559.0" stroke="#394450" stroke-opacity=".6" stroke-width="1.3"/>
+<path d="M238.8,604.9 L355.0,576.7" stroke="#394450" stroke-opacity=".6" stroke-width="1.3"/>
+<path d="M238.8,628.2 L355.0,594.3" stroke="#394450" stroke-opacity=".6" stroke-width="1.3"/>
+<path d="M238.8,651.5 L355.0,612.0" stroke="#394450" stroke-opacity=".6" stroke-width="1.3"/>
+<path d="M238.8,674.7 L355.0,629.7" stroke="#394450" stroke-opacity=".6" stroke-width="1.3"/>
+<path d="M238.8,698.0 L355.0,647.3" stroke="#394450" stroke-opacity=".6" stroke-width="1.3"/>
+<path d="M238.8,429.1 L355.0,440.0 L373.7,456.0 L262.7,445.1 Z" fill="#12181f" opacity="0.77"/>
+<path d="M262.7,445.1 L373.7,456.0" stroke="#3b4650" stroke-opacity=".32" stroke-width="1.3"/>
+<path d="M238.8,400.1 L238.8,721.3" stroke="#04060a" stroke-width="3.8" opacity=".92"/>
+<path d="M371.6,454.6 L487.8,465.5 L487.8,600.7 L371.6,657.0 Z" fill="url(#g45shut)" opacity=".38"/>
+<path d="M371.6,471.4 L487.8,476.7" stroke="#394450" stroke-opacity=".6" stroke-width="1.2"/>
+<path d="M371.6,488.3 L487.8,488.0" stroke="#394450" stroke-opacity=".6" stroke-width="1.2"/>
+<path d="M371.6,505.2 L487.8,499.3" stroke="#394450" stroke-opacity=".6" stroke-width="1.2"/>
+<path d="M371.6,522.0 L487.8,510.5" stroke="#394450" stroke-opacity=".6" stroke-width="1.2"/>
+<path d="M371.6,538.9 L487.8,521.8" stroke="#394450" stroke-opacity=".6" stroke-width="1.2"/>
+<path d="M371.6,555.8 L487.8,533.1" stroke="#394450" stroke-opacity=".6" stroke-width="1.2"/>
+<path d="M371.6,572.6 L487.8,544.3" stroke="#394450" stroke-opacity=".6" stroke-width="1.2"/>
+<path d="M371.6,589.5 L487.8,555.6" stroke="#394450" stroke-opacity=".6" stroke-width="1.2"/>
+<path d="M371.6,606.4 L487.8,566.9" stroke="#394450" stroke-opacity=".6" stroke-width="1.2"/>
+<path d="M371.6,623.2 L487.8,578.1" stroke="#394450" stroke-opacity=".6" stroke-width="1.2"/>
+<path d="M371.6,640.1 L487.8,589.4" stroke="#394450" stroke-opacity=".6" stroke-width="1.2"/>
+<path d="M371.6,441.6 L487.8,452.5 L500.5,468.5 L389.5,457.6 Z" fill="#12181f" opacity="0.69"/>
+<path d="M389.5,457.6 L500.5,468.5" stroke="#3b4650" stroke-opacity=".32" stroke-width="1.3"/>
+<path d="M371.6,412.6 L371.6,657.0" stroke="#04060a" stroke-width="3.3" opacity=".92"/>
+<path d="M1485.4,415.6 L1375.9,427.3 L1375.9,797.7 L1485.4,858.0 Z" fill="url(#g45shut)" opacity=".95"/>
+<path d="M1485.4,452.4 L1375.9,458.1" stroke="#394450" stroke-opacity=".6" stroke-width="1.7"/>
+<path d="M1485.4,489.3 L1375.9,489.0" stroke="#394450" stroke-opacity=".6" stroke-width="1.7"/>
+<path d="M1485.4,526.2 L1375.9,519.9" stroke="#394450" stroke-opacity=".6" stroke-width="1.7"/>
+<path d="M1485.4,563.0 L1375.9,550.7" stroke="#394450" stroke-opacity=".6" stroke-width="1.7"/>
+<path d="M1485.4,599.9 L1375.9,581.6" stroke="#394450" stroke-opacity=".6" stroke-width="1.7"/>
+<path d="M1485.4,636.8 L1375.9,612.5" stroke="#394450" stroke-opacity=".6" stroke-width="1.7"/>
+<path d="M1485.4,673.6 L1375.9,643.3" stroke="#394450" stroke-opacity=".6" stroke-width="1.7"/>
+<path d="M1485.4,710.5 L1375.9,674.2" stroke="#394450" stroke-opacity=".6" stroke-width="1.7"/>
+<path d="M1485.4,747.4 L1375.9,705.1" stroke="#394450" stroke-opacity=".6" stroke-width="1.7"/>
+<path d="M1485.4,784.2 L1375.9,735.9" stroke="#394450" stroke-opacity=".6" stroke-width="1.7"/>
+<path d="M1485.4,821.1 L1375.9,766.8" stroke="#394450" stroke-opacity=".6" stroke-width="1.7"/>
+<path d="M1485.4,402.6 L1375.9,414.3 L1348.6,430.3 L1453.2,418.6 Z" fill="#12181f" opacity="0.94"/>
+<path d="M1453.2,418.6 L1348.6,430.3" stroke="#3b4650" stroke-opacity=".32" stroke-width="1.3"/>
+<path d="M1485.4,373.6 L1485.4,858.0" stroke="#04060a" stroke-width="4.9" opacity=".92"/>
+<path d="M1361.3,428.8 L1251.8,440.5 L1251.8,729.3 L1361.3,789.6 Z" fill="url(#g45shut)" opacity=".76"/>
+<path d="M1361.3,458.9 L1251.8,464.6" stroke="#394450" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M1361.3,489.0 L1251.8,488.7" stroke="#394450" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M1361.3,519.0 L1251.8,512.7" stroke="#394450" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M1361.3,549.1 L1251.8,536.8" stroke="#394450" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M1361.3,579.2 L1251.8,560.9" stroke="#394450" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M1361.3,609.2 L1251.8,584.9" stroke="#394450" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M1361.3,639.3 L1251.8,609.0" stroke="#394450" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M1361.3,669.4 L1251.8,633.1" stroke="#394450" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M1361.3,699.4 L1251.8,657.1" stroke="#394450" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M1361.3,729.5 L1251.8,681.2" stroke="#394450" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M1361.3,759.6 L1251.8,705.3" stroke="#394450" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M1361.3,415.8 L1251.8,427.5 L1230.1,443.5 L1334.7,431.8 Z" fill="#12181f" opacity="0.85"/>
+<path d="M1334.7,431.8 L1230.1,443.5" stroke="#3b4650" stroke-opacity=".32" stroke-width="1.3"/>
+<path d="M1361.3,386.8 L1361.3,789.6" stroke="#04060a" stroke-width="4.4" opacity=".92"/>
+<path d="M1237.2,442.1 L1135.0,453.0 L1135.0,665.0 L1237.2,721.3 Z" fill="url(#g45shut)" opacity=".56"/>
+<path d="M1237.2,465.3 L1135.0,470.7" stroke="#394450" stroke-opacity=".6" stroke-width="1.3"/>
+<path d="M1237.2,488.6 L1135.0,488.3" stroke="#394450" stroke-opacity=".6" stroke-width="1.3"/>
+<path d="M1237.2,511.9 L1135.0,506.0" stroke="#394450" stroke-opacity=".6" stroke-width="1.3"/>
+<path d="M1237.2,535.1 L1135.0,523.7" stroke="#394450" stroke-opacity=".6" stroke-width="1.3"/>
+<path d="M1237.2,558.4 L1135.0,541.3" stroke="#394450" stroke-opacity=".6" stroke-width="1.3"/>
+<path d="M1237.2,581.7 L1135.0,559.0" stroke="#394450" stroke-opacity=".6" stroke-width="1.3"/>
+<path d="M1237.2,604.9 L1135.0,576.7" stroke="#394450" stroke-opacity=".6" stroke-width="1.3"/>
+<path d="M1237.2,628.2 L1135.0,594.3" stroke="#394450" stroke-opacity=".6" stroke-width="1.3"/>
+<path d="M1237.2,651.5 L1135.0,612.0" stroke="#394450" stroke-opacity=".6" stroke-width="1.3"/>
+<path d="M1237.2,674.7 L1135.0,629.7" stroke="#394450" stroke-opacity=".6" stroke-width="1.3"/>
+<path d="M1237.2,698.0 L1135.0,647.3" stroke="#394450" stroke-opacity=".6" stroke-width="1.3"/>
+<path d="M1237.2,429.1 L1135.0,440.0 L1118.6,456.0 L1216.2,445.1 Z" fill="#12181f" opacity="0.77"/>
+<path d="M1216.2,445.1 L1118.6,456.0" stroke="#3b4650" stroke-opacity=".32" stroke-width="1.3"/>
+<path d="M1237.2,400.1 L1237.2,721.3" stroke="#04060a" stroke-width="3.8" opacity=".92"/>
+<path d="M1120.4,454.6 L1018.2,465.5 L1018.2,600.7 L1120.4,657.0 Z" fill="url(#g45shut)" opacity=".38"/>
+<path d="M1120.4,471.4 L1018.2,476.7" stroke="#394450" stroke-opacity=".6" stroke-width="1.2"/>
+<path d="M1120.4,488.3 L1018.2,488.0" stroke="#394450" stroke-opacity=".6" stroke-width="1.2"/>
+<path d="M1120.4,505.2 L1018.2,499.3" stroke="#394450" stroke-opacity=".6" stroke-width="1.2"/>
+<path d="M1120.4,522.0 L1018.2,510.5" stroke="#394450" stroke-opacity=".6" stroke-width="1.2"/>
+<path d="M1120.4,538.9 L1018.2,521.8" stroke="#394450" stroke-opacity=".6" stroke-width="1.2"/>
+<path d="M1120.4,555.8 L1018.2,533.1" stroke="#394450" stroke-opacity=".6" stroke-width="1.2"/>
+<path d="M1120.4,572.6 L1018.2,544.3" stroke="#394450" stroke-opacity=".6" stroke-width="1.2"/>
+<path d="M1120.4,589.5 L1018.2,555.6" stroke="#394450" stroke-opacity=".6" stroke-width="1.2"/>
+<path d="M1120.4,606.4 L1018.2,566.9" stroke="#394450" stroke-opacity=".6" stroke-width="1.2"/>
+<path d="M1120.4,623.2 L1018.2,578.1" stroke="#394450" stroke-opacity=".6" stroke-width="1.2"/>
+<path d="M1120.4,640.1 L1018.2,589.4" stroke="#394450" stroke-opacity=".6" stroke-width="1.2"/>
+<path d="M1120.4,441.6 L1018.2,452.5 L1007.0,468.5 L1104.6,457.6 Z" fill="#12181f" opacity="0.69"/>
+<path d="M1104.6,457.6 L1007.0,468.5" stroke="#3b4650" stroke-opacity=".32" stroke-width="1.3"/>
+<path d="M1120.4,412.6 L1120.4,657.0" stroke="#04060a" stroke-width="3.3" opacity=".92"/>
+<g id="h45bill"><rect x="126" y="492" width="46" height="64" fill="#c9c3b4" opacity=".23"/><rect x="131" y="499" width="36" height="26" fill="#8d9089" opacity=".26"/><rect x="131" y="531" width="28" height="2.6" fill="#c9c3b4" opacity=".2"/><rect x="131" y="538" width="34" height="2.6" fill="#c9c3b4" opacity=".16"/></g>
+<g id="h45cam"><path d="M198,401 L186,401" stroke="#1a2028" stroke-width="3"/><rect x="198" y="393" width="28" height="15" rx="2" fill="#1c232b"/><path d="M226,400 L236,405" stroke="#1c232b" stroke-width="4"/><circle cx="203" cy="400" r="5" fill="#0a0e12" stroke="#3b454f" stroke-width="1.2"/><circle cx="202" cy="399" r="1.5" fill="#c0563d" opacity=".9"/></g>
+<path d="M-60.0,872.0 L521.0,590.6 L1500.0,900 L-60.0,900 Z" fill="url(#g45floor)"/>
+<path d="M-18.5,851.9 L1463.5,851.9" stroke="#333d47" stroke-opacity=".42" stroke-width="2.3"/>
+<path d="M39.6,823.8 L1412.4,823.8" stroke="#333d47" stroke-opacity=".42" stroke-width="2.2"/>
+<path d="M114.3,787.6 L1346.7,787.6" stroke="#333d47" stroke-opacity=".42" stroke-width="2.1"/>
+<path d="M197.3,747.4 L1273.7,747.4" stroke="#333d47" stroke-opacity=".42" stroke-width="1.9"/>
+<path d="M288.6,703.2 L1193.4,703.2" stroke="#333d47" stroke-opacity=".42" stroke-width="1.7"/>
+<path d="M379.9,658.9 L1113.1,658.9" stroke="#333d47" stroke-opacity=".42" stroke-width="1.6"/>
+<path d="M454.6,622.8 L1047.4,622.8" stroke="#333d47" stroke-opacity=".42" stroke-width="1.4"/>
+<path d="M504.4,598.6 L1003.6,598.6" stroke="#333d47" stroke-opacity=".42" stroke-width="1.3"/>
+<path d="M20.0,872.0 L770.0,470.0" stroke="#2a333d" stroke-opacity=".32" stroke-width="1.7"/>
+<path d="M270.0,872.0 L770.0,470.0" stroke="#2a333d" stroke-opacity=".32" stroke-width="1.7"/>
+<path d="M520.0,872.0 L770.0,470.0" stroke="#2a333d" stroke-opacity=".32" stroke-width="1.7"/>
+<path d="M1020.0,872.0 L770.0,470.0" stroke="#2a333d" stroke-opacity=".32" stroke-width="1.7"/>
+<path d="M1270.0,872.0 L770.0,470.0" stroke="#2a333d" stroke-opacity=".32" stroke-width="1.7"/>
+<path d="M1520.0,872.0 L770.0,470.0" stroke="#2a333d" stroke-opacity=".32" stroke-width="1.7"/>
+<path d="M521.0,406.6 A 234.0,93.6 0 0 1 989.0,406.6 L 989.0,590.6 L 521.0,590.6 Z" fill="url(#g45far)"/>
+<ellipse cx="770.0" cy="514.6" rx="188" ry="150" fill="url(#g45shopg)" filter="url(#b45soft)"/>
+<rect x="672.0" y="442.6" width="196.0" height="144.0" fill="url(#g45win)"/>
+<rect x="672.0" y="556.6" width="196.0" height="30.0" fill="#8a5f30" opacity=".26"/>
+<rect x="730.0" y="478.6" width="80.0" height="108.0" fill="#1d1409" opacity=".55"/>
+<path d="M730.0,478.6 L730.0,586.6" stroke="#f3cd96" stroke-opacity=".30" stroke-width="2"/>
+<path d="M731.0,472.6 h24.7 v44.0 h-24.7 Z" fill="#c69a63" opacity=".72"/>
+<path d="M733.0,472.6 h20.7 v37.0 h-20.7 Z" fill="#96693a" opacity=".34"/>
+<path d="M731.0,516.6 L754.7,516.6" stroke="#ffe6bb" stroke-opacity=".62" stroke-width="1.5"/>
+<path d="M757.7,472.6 h24.7 v44.0 h-24.7 Z" fill="#c69a63" opacity=".72"/>
+<path d="M759.7,472.6 h20.7 v37.0 h-20.7 Z" fill="#96693a" opacity=".34"/>
+<path d="M757.7,516.6 L781.3,516.6" stroke="#ffe6bb" stroke-opacity=".62" stroke-width="1.5"/>
+<path d="M784.3,472.6 h24.7 v44.0 h-24.7 Z" fill="#c69a63" opacity=".72"/>
+<path d="M786.3,472.6 h20.7 v37.0 h-20.7 Z" fill="#96693a" opacity=".34"/>
+<path d="M784.3,516.6 L808.0,516.6" stroke="#ffe6bb" stroke-opacity=".62" stroke-width="1.5"/>
+<rect x="668.0" y="438.6" width="204.0" height="152.0" fill="none" stroke="#100c08" stroke-width="6"/>
+<rect x="638.0" y="422.6" width="264.0" height="7" fill="#151a21"/>
+<rect x="638.0" y="422.6" width="264.0" height="2" fill="#3e4954" opacity=".6"/>
+<path d="M652.0,429.6 L652.0,437.6" stroke="#2b333c" stroke-width="1.6"/>
+<ellipse cx="652.0" cy="440.6" rx="18" ry="18" fill="url(#g45shopg)" filter="url(#b45soft2)"/>
+<ellipse cx="652.0" cy="440.6" rx="8" ry="11" fill="#e8a960" opacity=".9"/>
+<ellipse cx="652.0" cy="440.6" rx="8" ry="11" fill="none" stroke="#9a6633" stroke-opacity=".55"/>
+<path d="M888.0,429.6 L888.0,437.6" stroke="#2b333c" stroke-width="1.6"/>
+<ellipse cx="888.0" cy="440.6" rx="18" ry="18" fill="url(#g45shopg)" filter="url(#b45soft2)"/>
+<ellipse cx="888.0" cy="440.6" rx="8" ry="11" fill="#e8a960" opacity=".9"/>
+<ellipse cx="888.0" cy="440.6" rx="8" ry="11" fill="none" stroke="#9a6633" stroke-opacity=".55"/>
+<ellipse cx="770" cy="516" rx="235" ry="175" fill="url(#g45shopg)" opacity=".55" filter="url(#b45soft)"/>
+<ellipse cx="770.0" cy="588.6" rx="120" ry="16" fill="#000" opacity=".4" filter="url(#b45soft2)"/>
+<ellipse cx="561.0" cy="466.6" rx="150" ry="120" fill="url(#g45pool)" opacity=".55" filter="url(#b45soft)"/>
+<ellipse cx="949.0" cy="466.6" rx="150" ry="120" fill="url(#g45pool)" opacity=".55" filter="url(#b45soft)"/>
+<ellipse cx="770" cy="690" rx="250" ry="104" fill="url(#g45pool)" filter="url(#b45soft)"/>
+<ellipse cx="770" cy="652" rx="118" ry="46" fill="url(#g45pool)" filter="url(#b45soft2)"/>
+<ellipse cx="770" cy="640" rx="215" ry="74" fill="url(#g45pool)" opacity=".55" filter="url(#b45soft)"/>
+<rect x="724.0" y="592.6" width="8" height="150" fill="url(#g45refl)" opacity="0.3" filter="url(#b45soft2)"/>
+<rect x="749.0" y="592.6" width="14" height="196" fill="url(#g45refl)" opacity="0.4" filter="url(#b45soft2)"/>
+<rect x="779.5" y="592.6" width="9" height="168" fill="url(#g45refl)" opacity="0.26" filter="url(#b45soft2)"/>
+<rect x="813.0" y="592.6" width="6" height="120" fill="url(#g45refl)" opacity="0.18" filter="url(#b45soft2)"/>
+<rect x="703.5" y="592.6" width="5" height="96" fill="url(#g45refl)" opacity="0.14" filter="url(#b45soft2)"/>
+</svg>
+<div class="hero-scrim"></div>
+
+<div class="hero-in">
+  <span class="notice"><span class="dot"></span>本篇不含关键情节与结局 · 只写到第一幕的转折</span>
+  <div class="eyebrow"><i></i>Japanese Cinema · No.45</div>
+  <h1>金色梦乡</h1>
+  <p class="latin">ゴールデンスランバー</p>
+  <p class="latin">GOLDEN SLUMBER · 139 MIN · TOHO</p>
+  <p class="hero-sub">仙台的冬天。青柳雅春是个送货的，几个月前刚辞职，靠失业保险过日子；几年前他送件途中救下一个被袭击的女孩，从那以后这张脸在本地很好认。这天他按约定去站前见大学时代的朋友森田——森田说了半句他听不懂的话，然后把他推下了车。
+    <em>他什么也没做。但两天之内，全日本都认得了这张脸。</em></p>
+  <div class="chips">
+    <span class="chip"><b>2010</b> · 139 分钟</span>
+    <span class="chip">中村义洋</span>
+    <span class="chip">原作 伊坂幸太郎</span>
+    <span class="chip">豆瓣 <b>8.3</b></span>
+    <span class="chip">本屋大賞 第 <b>1</b> 位</span>
+    <span class="chip">興行 <b>11.5</b> 億</span>
+  </div>
+</div>
+<div class="scroll-hint">SCROLL<span></span></div>
+</header>
+
+<main>
+
+<section class="sec wrap">
+  <div class="sec-head reveal">
+    <span class="no">01</span>
+    <h2>先说清楚</h2>
+    <p class="kicker">Before Anything</p>
+  </div>
+  <div class="ednote reveal">
+    <div class="k">EDITOR'S NOTE</div>
+    <p>这是这个专题的第四十五期。前四十四期里，<b>「逃亡」这一格一直空着</b>——不是没有片子，是没遇到一部主角真的什么都没做错的。</p>
+    <p>选它的理由不是它拍得多聪明。是它把「被认错」拍成了一件很日常的事：没有阴谋论的大反派，只有一套正常运转的东西——电视要一张脸，警察要一个人，公众要一个解释。<b>而这三样，恰好都长在他身上。</b></p>
+    <p>数字先摆在这里：豆瓣 8.3（92,465 人），IMDb 7.0（1,500 人）。同一部电影，一边九万人打分，一边一千五百人打分。这个落差后面单独说，它本身也是这部电影处境的一部分。</p>
+  </div>
+
+  <div class="intro">
+    <div class="lede reveal">
+      <p>仙台的冬天，城里在为一件事热闹：刚当选的首相要回老家游街。青柳雅春没去看。他要去站前的百货店门口，见一个好几年没见的人——大学同一个社团的森田森吾。</p>
+      <p>两个人坐在车里说话。森田的样子不对，话说得也绕：他先说自己听得见「森林的声音」，然后说了一句莫名其妙的话——「你，会被当成奥斯瓦尔德。」</p>
+      <p>这句话的意思是：会有人把一件事推到你头上，而你会成为那个「被指认的人」。青柳没听懂，也不需要听懂——因为下一秒，街那头的队伍里出了事。</p>
+      <p>森田让他下车，让他跑。他下了车，跑出去几十米，身后的车炸了。</p>
+      <p>那天晚上，他在电器店的样机前面看见了自己：所有频道都在放同一张脸，下面写着「重要参考人」。这张脸他确实认识——几年前他救过一个被袭击的女孩，从那以后，<strong>全城都认得他</strong>。</p>
+      <p class="stop">剧情写到这里为止。他后来怎么跑、跑去了哪里、是谁在背后安排这一切，本页一个字都不写。</p>
+    </div>
+
+    <aside class="glance reveal">
+      <h3>At a Glance</h3>
+      <dl>
+        <div><dt>片长</dt><dd><b>139 分钟</b><small>2010-01-30 公映 · 東宝</small></dd></div>
+        <div><dt>监督</dt><dd>中村义洋<small>《鸭子和野鸭子的投币式自动存放柜》</small></dd></div>
+        <div><dt>原作</dt><dd>伊坂幸太郎<small>2008 年本屋大賞 第 1 位</small></dd></div>
+        <div><dt>主演</dt><dd>堺雅人<small>竹内结子・吉冈秀隆・香川照之</small></dd></div>
+        <div><dt>评分</dt><dd>豆瓣 <b>8.3</b> / IMDb 7.0<small>IMDb 仅 1,500 人打分</small></dd></div>
+        <div><dt>兴行</dt><dd>11.5 亿日元<small>全篇在仙台实景拍摄</small></dd></div>
+      </dl>
+    </aside>
+  </div>
+
+  <div class="acts reveal">
+    <div class="act">
+      <div class="t">First</div>
+      <h4>一个约定</h4>
+      <p>首相回老家游街的那天，青柳去站前见一个老朋友。整部电影只讲两天，而它开始的这一小时，看上去像一部普通的都市片。</p>
+    </div>
+    <div class="act">
+      <div class="t">Second</div>
+      <h4>一句话</h4>
+      <p>森田说了一句他听不懂的话，然后把他推下车。这句话在后面两个小时里会被反复想起——每一次想起，意思都变一点。</p>
+    </div>
+    <div class="act">
+      <div class="t">Third</div>
+      <h4>一张脸</h4>
+      <p>那天晚上起，他的脸不再属于他自己。故事从这里换了一种类型：从都市片，变成一场长跑。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap">
+  <div class="sec-head reveal">
+    <span class="no">02</span>
+    <h2>台阶上的一只纸箱</h2>
+    <p class="kicker">Concept Poster</p>
+  </div>
+  <div class="poster-grid">
+    <div class="reveal">
+      <div class="poster-frame">
+<svg class="poster-svg" viewBox="0 0 640 800" xmlns="http://www.w3.org/2000/svg" role="img"
+  aria-label="概念海报：台阶上的一只宅配纸箱，箱面贴着一张写着名字的送り状">
+<defs>
+  <linearGradient id="p45bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0b1016"/>
+    <stop offset=".55" stop-color="#080c11"/>
+    <stop offset="1" stop-color="#05070a"/>
+  </linearGradient>
+  <radialGradient id="p45light" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#f0c98d" stop-opacity=".17"/>
+    <stop offset=".5" stop-color="#c99a5f" stop-opacity=".05"/>
+    <stop offset="1" stop-color="#a87c46" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="p45step" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1a2129"/>
+    <stop offset=".5" stop-color="#131920"/>
+    <stop offset="1" stop-color="#0a0e13"/>
+  </linearGradient>
+  <linearGradient id="p45riser" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0e141a"/>
+    <stop offset="1" stop-color="#05070a"/>
+  </linearGradient>
+  <linearGradient id="p45top" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#9a7a51"/>
+    <stop offset="1" stop-color="#7d6039"/>
+  </linearGradient>
+  <linearGradient id="p45front" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#77593a"/>
+    <stop offset=".6" stop-color="#6a4e31"/>
+    <stop offset="1" stop-color="#513a24"/>
+  </linearGradient>
+  <linearGradient id="p45side" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#54402a"/>
+    <stop offset="1" stop-color="#38291a"/>
+  </linearGradient>
+  <linearGradient id="p45slip" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#e6e0d2"/>
+    <stop offset="1" stop-color="#cdc6b6"/>
+  </linearGradient>
+  <filter id="p45b1" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="9"/>
+  </filter>
+  <filter id="p45b2" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="2.2"/>
+  </filter>
+</defs>
+
+<rect x="0" y="0" width="640" height="800" fill="url(#p45bg)"/>
+<ellipse cx="470" cy="250" rx="280" ry="240" fill="url(#p45light)"/>
+
+<!-- 竖排片名 -->
+<g font-family="Songti SC,Source Han Serif SC,Noto Serif SC,serif" fill="#efe9dc" text-anchor="middle">
+  <text x="76" y="212" font-size="27" letter-spacing="0">金</text>
+  <text x="76" y="252" font-size="27">色</text>
+  <text x="76" y="292" font-size="27">梦</text>
+  <text x="76" y="332" font-size="27">乡</text>
+</g>
+<g font-family="Didot,Optima,Times New Roman,serif" fill="#8f8a7f" font-size="8.6" letter-spacing="2.6">
+  <text x="52" y="400">G</text><text x="52" y="416">O</text><text x="52" y="432">L</text>
+  <text x="52" y="448">D</text><text x="52" y="464">E</text><text x="52" y="480">N</text>
+  <text x="52" y="496">S</text><text x="52" y="512">L</text><text x="52" y="528">U</text>
+  <text x="52" y="544">M</text><text x="52" y="560">B</text><text x="52" y="576">E</text>
+  <text x="52" y="592">R</text>
+</g>
+
+<!-- 台阶：台面 + 立面 -->
+<path d="M0,546 L640,546 L640,600 L0,600 Z" fill="url(#p45step)"/>
+<path d="M0,600 L640,600 L640,672 L0,672 Z" fill="#0a0e13"/>
+<path d="M0,600 L640,600 L640,672 L0,672 Z" fill="url(#p45riser)" opacity=".9"/>
+<path d="M0,546 L640,546" stroke="#2b333c" stroke-opacity=".5" stroke-width="1.4"/>
+<path d="M0,600 L640,600" stroke="#4a5560" stroke-opacity=".62" stroke-width="1.8"/>
+<path d="M0,603 L640,603" stroke="#000" stroke-opacity=".5" stroke-width="5" filter="url(#p45b2)"/>
+<path d="M0,672 L640,672" stroke="#2b343d" stroke-opacity=".7" stroke-width="3"/>
+<path d="M0,676 L640,676" stroke="#000" stroke-opacity=".5" stroke-width="5" filter="url(#p45b2)"/>
+
+<!-- 箱底接触影 -->
+<ellipse cx="318" cy="594" rx="180" ry="10" fill="#000" opacity=".66" filter="url(#p45b1)"/>
+<ellipse cx="318" cy="591" rx="150" ry="5" fill="#000" opacity=".5" filter="url(#p45b2)"/>
+
+<g transform="translate(0,-8)">
+<!-- 纸箱：顶面 / 正面 / 右侧面 -->
+<path d="M168,404 L452,404 L516,352 L232,352 Z" fill="url(#p45top)"/>
+<path d="M452,404 L516,352 L516,548 L452,600 Z" fill="url(#p45side)"/>
+<path d="M168,404 L452,404 L452,600 L168,600 Z" fill="url(#p45front)"/>
+
+<!-- 箱体棱线 -->
+<path d="M168,404 L452,404 L516,352" fill="none" stroke="#b79a71" stroke-opacity=".55" stroke-width="1.6"/>
+<path d="M168,404 L168,600" fill="none" stroke="#8d7047" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M452,404 L452,600" fill="none" stroke="#2c1f13" stroke-opacity=".7" stroke-width="1.4"/>
+<path d="M452,600 L516,548" fill="none" stroke="#2c1f13" stroke-opacity=".6" stroke-width="1.4"/>
+
+<!-- 封箱胶带：顶面一段 + 正面一段 -->
+<path d="M296,404 L344,404 L372,352 L324,352 Z" fill="#b39a72" opacity=".38"/>
+<path d="M296,404 L344,404 L344,566 L296,572 Z" fill="#c0a87f" opacity=".26"/>
+<path d="M296,404 L296,572" stroke="#d8c39a" stroke-opacity=".4" stroke-width="1.2"/>
+<path d="M344,404 L344,566" stroke="#7a6444" stroke-opacity=".5" stroke-width="1.2"/>
+<path d="M296,566 L344,560" stroke="#d8c39a" stroke-opacity=".3" stroke-width="1.6"/>
+
+<!-- 箱面折痕 / 磨损 -->
+<path d="M186,470 L262,470" stroke="#000" stroke-opacity=".14" stroke-width="1.2"/>
+<path d="M186,486 L240,486" stroke="#000" stroke-opacity=".1" stroke-width="1.2"/>
+<path d="M392,520 L440,500" stroke="#2a1e12" stroke-opacity=".22" stroke-width="1.4"/>
+<path d="M180,592 L196,588" stroke="#c9b28a" stroke-opacity=".18" stroke-width="2"/>
+<path d="M470,570 L508,548" stroke="#c9b28a" stroke-opacity=".14" stroke-width="2"/>
+
+<!-- 送り状 -->
+<g transform="rotate(-1.4 246 476)">
+  <rect x="182" y="424" width="118" height="104" fill="#000" opacity=".26" filter="url(#p45b2)" transform="translate(3,4)"/>
+  <rect x="182" y="424" width="118" height="104" fill="url(#p45slip)"/>
+  <path d="M182,446 L300,446" stroke="#a9a294" stroke-opacity=".85" stroke-width="1.2"/>
+  <path d="M182,508 L300,508" stroke="#bdb6a7" stroke-opacity=".8" stroke-width=".9"/>
+  <text x="188" y="439" font-family="Hiragino Sans GB,PingFang SC,sans-serif" font-size="7"
+    fill="#6b6558" letter-spacing=".6">宅配便 送り状</text>
+  <text x="188" y="460" font-family="Hiragino Sans GB,PingFang SC,sans-serif" font-size="6.2"
+    fill="#7c7566" letter-spacing=".5">お届け先</text>
+  <text x="188" y="488" font-family="Songti SC,Hiragino Sans GB,serif" font-size="16"
+    fill="#232019" letter-spacing="1.2">青柳 雅春</text>
+  <text x="272" y="488" font-family="Hiragino Sans GB,serif" font-size="10" fill="#3a352b">様</text>
+  <g fill="#2b2720">
+    <rect x="188" y="514" width="1.5" height="11"/><rect x="192" y="514" width="2.8" height="11"/>
+    <rect x="197" y="514" width="1.3" height="11"/><rect x="201" y="514" width="2.2" height="11"/>
+    <rect x="206" y="514" width="1.2" height="11"/><rect x="210" y="514" width="3" height="11"/>
+    <rect x="216" y="514" width="1.5" height="11"/><rect x="220" y="514" width="1.9" height="11"/>
+    <rect x="225" y="514" width="1.2" height="11"/><rect x="229" y="514" width="2.8" height="11"/>
+    <rect x="235" y="514" width="1.5" height="11"/><rect x="239" y="514" width="2" height="11"/>
+    <rect x="244" y="514" width="1.2" height="11"/><rect x="248" y="514" width="2.6" height="11"/>
+    <rect x="253" y="514" width="1.4" height="11"/><rect x="257" y="514" width="1.9" height="11"/>
+  </g>
+  <g transform="rotate(8 282 440)">
+    <circle cx="282" cy="440" r="11.6" fill="none" stroke="#b0432e" stroke-opacity=".85" stroke-width="1.5"/>
+    <circle cx="282" cy="440" r="9.2" fill="none" stroke="#b0432e" stroke-opacity=".45" stroke-width=".7"/>
+    <text x="282" y="443.8" text-anchor="middle" font-family="Songti SC,serif" font-size="8.4"
+      fill="#b0432e" fill-opacity=".92">済</text>
+  </g>
+</g>
+
+</g>
+<!-- 台面上的投影 -->
+<path d="M452,592 L516,540 L556,548 L470,600 Z" fill="#000" opacity=".3" filter="url(#p45b2)"/>
+<!-- 地面反光与尘点 -->
+<path d="M196,604 L456,604" stroke="#c9a870" stroke-opacity=".10" stroke-width="3" filter="url(#p45b2)"/>
+<circle cx="470" cy="640" r="1.6" fill="#d9c9a6" opacity=".16"/>
+<circle cx="150" cy="626" r="1.2" fill="#d9c9a6" opacity=".12"/>
+<circle cx="520" cy="612" r="1.4" fill="#d9c9a6" opacity=".1"/>
+
+<!-- 期号印（纸箱之外） -->
+<g transform="rotate(-6 536 700)">
+  <circle cx="536" cy="700" r="42" fill="none" stroke="#b0432e" stroke-opacity=".8" stroke-width="1.4"/>
+  <circle cx="536" cy="700" r="37" fill="none" stroke="#b0432e" stroke-opacity=".4" stroke-width=".7"/>
+  <text x="536" y="694" text-anchor="middle" font-family="Songti SC,serif" font-size="17"
+    fill="#c76a52" fill-opacity=".95" letter-spacing="1">四五</text>
+  <text x="536" y="712" text-anchor="middle" font-family="Didot,serif" font-size="6.2"
+    fill="#c76a52" fill-opacity=".8" letter-spacing="1.4">NO.45</text>
+</g>
+</svg>
+      </div>
+      <p class="pcap">CONCEPT POSTER · 本页所绘，非官方海报</p>
+    </div>
+    <div class="pnotes reveal">
+      <div class="pnote">
+        <div class="n">01</div>
+        <h4>正面朝着街</h4>
+        <p>箱子放在台阶上，贴单子的那一面朝外。这个国家管它叫「送り状」——一张写着「谁寄给谁」的纸，每天有几十万张在街上走。<b>他是送这些纸的人。</b></p>
+      </div>
+      <div class="pnote">
+        <div class="n">02</div>
+        <h4>单子上是他的名字</h4>
+        <p>他一天要念几十个别人的名字。这一次，纸上写的是「青柳 雅春 様」。<em>名字一旦被印出来、贴上去、被很多人看见，性质就变了。</em></p>
+      </div>
+      <div class="pnote">
+        <div class="n">03</div>
+        <h4>角上一个「済」字</h4>
+        <p>那枚红章的意思是「已处理」。整部电影讲的就是这个字——<b>一个人要从「有人」变成「处理完毕」，需要的手续比想象中少得多。</b></p>
+      </div>
+      <div class="pnote">
+        <div class="n">04</div>
+        <h4>四个角都磨破了</h4>
+        <p>纸箱的四角起了毛，封箱胶带压过单子的一角——它被搬过、放下过、又搬起来过。<em>不是一只新箱子，是一只走过一趟的箱子。</em></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sec wrap">
+  <div class="sec-head reveal">
+    <span class="no">03</span>
+    <h2>影片档案</h2>
+    <p class="kicker">Credits</p>
+  </div>
+  <dl class="spec reveal">
+    <div><dt>原名</dt><dd>ゴールデンスランバー</dd></div>
+    <div><dt>英文</dt><dd>Golden Slumber</dd></div>
+    <div><dt>年份</dt><dd>2010</dd></div>
+    <div><dt>片长</dt><dd>139 分钟</dd></div>
+    <div><dt>公开</dt><dd>2010-01-30<small>配給 東宝</small></dd></div>
+    <div><dt>原作</dt><dd>伊坂幸太郎<small>新潮社 · 2007-11</small></dd></div>
+    <div><dt>脚本</dt><dd>中村义洋・林民夫・鈴木謙一</dd></div>
+    <div><dt>监督</dt><dd>中村义洋</dd></div>
+    <div><dt>音乐</dt><dd>斉藤和義<small>全片配乐一人包办</small></dd></div>
+    <div><dt>主题歌</dt><dd>「Golden Slumbers」<small>Lennon–McCartney，斉藤和義 翻唱</small></dd></div>
+    <div><dt>片尾曲</dt><dd>「幸福な朝食 退屈な夕食」<small>斉藤和義 1997 年旧作重录</small></dd></div>
+    <div><dt>摄影</dt><dd>小松高志</dd></div>
+    <div><dt>美术</dt><dd>磯見俊裕</dd></div>
+    <div><dt>剪辑</dt><dd>阿部亙英</dd></div>
+    <div><dt>主演</dt><dd>堺雅人</dd></div>
+    <div><dt>共演</dt><dd>竹内结子・吉冈秀隆・香川照之<small>柄本明・滨田岳・剧团一人</small></dd></div>
+    <div><dt>类型</dt><dd>剧情・悬疑</dd></div>
+    <div><dt>制作</dt><dd>「ゴールデンスランバー」製作委員会</dd></div>
+    <div><dt>外景</dt><dd>全篇仙台市内<small>2009-05 开拍，07 杀青</small></dd></div>
+    <div><dt>别译</dt><dd>宅配男与披头四摇篮曲</dd></div>
+    <div class="wide"><dt>发行侧写</dt><dd>兴行 11.5 亿日元。这个数字在 2010 年的邦画里排不进前列——同年有《借东西的小人阿莉埃蒂》和《海猿》。它真正的长尾不在电影院里：原著小说在文库化之前已经加印到无人预料，电影上映三年后（2013）还有人在仙台的下水道参观会上，领一张印着这部片名的井盖卡。</dd></div>
+  </dl>
+</section>
+
+<section class="sec wrap">
+  <div class="sec-head reveal">
+    <span class="no">04</span>
+    <h2>口碑与口径</h2>
+    <p class="kicker">Scores &amp; Sources</p>
+  </div>
+  <div class="scores reveal">
+    <div class="sc hi">
+      <div class="src">Douban</div>
+      <div class="val">8.3<small>／92,465 人</small></div>
+      <div class="meta">五星 <b>36.3%</b> · 四星 44.2% · 三星 16.9% · 二星 2.1% · 一星 0.6%<br>未进入豆瓣 Top250</div>
+      <div class="bars">
+        <div class="bar"><span>5★</span><i style="--w:36.3%"></i><span>36.3%</span></div>
+        <div class="bar"><span>4★</span><i style="--w:44.2%"></i><span>44.2%</span></div>
+        <div class="bar"><span>3★</span><i style="--w:16.9%"></i><span>16.9%</span></div>
+        <div class="bar"><span>2★</span><i style="--w:2.1%"></i><span>2.1%</span></div>
+      </div>
+    </div>
+    <div class="sc dim">
+      <div class="src">IMDb</div>
+      <div class="val">7.0<small>／1,500 人</small></div>
+      <div class="meta">与豆瓣相差 <b>1.3 分</b>。更要紧的是分母——<b>1,500 人</b>，是这个专题四十五期里最薄的一次之一。<br>它几乎没有海外发行。</div>
+    </div>
+    <div class="sc dim">
+      <div class="src">Rotten Tomatoes</div>
+      <div class="val">74%<small>／100+ 样本</small></div>
+      <div class="meta">观众评分 <b>3.7 / 5</b>。页面标注的样本口径是「100+」，本页只当参考，不作论证。</div>
+    </div>
+    <div class="sc">
+      <div class="src">In This Series</div>
+      <div class="val">8.3</div>
+      <div class="meta">与第 43 期《秒速5厘米》同分，但票池只有它的七分之一（92,465 对 625,892）。<b>同分不同命。</b></div>
+    </div>
+  </div>
+  <ul class="caliber reveal">
+    <li><i>01</i><span><b>抓取时间。</b>豆瓣数据抓取于 2026-12-12：8.3 分，92,465 人评价，分布如上。它没有进 Top250——按这个分和这个票数，本来也不该进。</span></li>
+    <li><i>02</i><span><b>四星比五星多。</b>44.2% 对 36.3%，三星还有 16.9%。<b>它不是一部「人人打五星」的电影。</b>它的好要看完第二幕才成立，很多人停在了第一幕的慢。</span></li>
+    <li><i>03</i><span><b>1,500 人这个分母，比 7.0 这个分更说明问题。</b>不是外国观众觉得它差，是几乎没人看过。所以本页不写「国际口碑如何」，只写这一条事实。</span></li>
+    <li><i>04</i><span><b>烂番茄的样本量。</b>页面标 100+，观众 3.7/5。样本口径以页面显示为准，本页不用它支撑任何判断。</span></li>
+    <li><i>05</i><span><b>本页不写日本电影学院奖。</b>第 34 回的名单里没有这部片——不是输给谁，是没进那张名单（那一年最优秀作品是《告白》）。查不到的东西不写，这是本页的规矩。</span></li>
+  </ul>
+</section>
+
+<section class="sec wrap">
+  <div class="sec-head reveal">
+    <span class="no">05</span>
+    <h2>六个人</h2>
+    <p class="kicker">Six Faces</p>
+  </div>
+  <div class="people reveal">
+    <div class="person">
+      <div class="role">THE DELIVERY MAN</div>
+      <h4>青柳 雅春<small>あおやぎ まさはる</small></h4>
+      <div class="actor">堺雅人</div>
+      <p>三十四岁，送货司机，几个月前辞了职，靠失业保险过日子。不算机灵，也不算迟钝；长处是记得住路，也记得住人。
+        <span><b>整部电影要他做的事只有一件：跑。</b>而他恰好是个跑得不慢的普通人。</span></p>
+    </div>
+    <div class="person">
+      <div class="role">THE FRIEND</div>
+      <h4>森田 森吾<small>もりた しんご</small></h4>
+      <div class="actor">吉冈秀隆</div>
+      <p>大学社团的同届，如今有家有孩子，欠着一笔债。说话爱绕、爱引经据典，爱说自己「听得见森林的声音」。
+        <span><b>他约青柳出来，是为了说一句必须当面说的话。</b>而他只来得及说一半。</span></p>
+    </div>
+    <div class="person">
+      <div class="role">THE EX</div>
+      <h4>樋口 晴子<small>ひぐち はるこ</small></h4>
+      <div class="actor">竹内结子</div>
+      <p>大学时青柳的女朋友。现在她姓樋口，是别人的妻子，有一个四岁的女儿。
+        <span><b>她在这部片里做的每一个决定，都要绕过一个家庭。</b>所以她动作慢，但每一步都算过。</span></p>
+    </div>
+    <div class="person">
+      <div class="role">THE JUNIOR</div>
+      <h4>小野 一夫<small>かず</small></h4>
+      <div class="actor">剧团一人</div>
+      <p>社团的后辈，开了家小公司，混得不算好。嘴上永远在算计，手上永远比嘴快。
+        <span><b>全片最不体面、也最靠得住的人。</b>他的义气是带着脏话的。</span></p>
+    </div>
+    <div class="person">
+      <div class="role">THE OTHER</div>
+      <h4>キルオ<small>三浦</small></h4>
+      <div class="actor">滨田岳</div>
+      <p>两年前在仙台连续刺伤路人的男人。这个名字是媒体起的，不是他的。
+        <span><b>因为他，这座城装上了三千个摄像头。</b>这部剧里所有人都活在那批镜头下面。</span></p>
+    </div>
+    <div class="person">
+      <div class="role">THE INVESTIGATOR</div>
+      <h4>佐々木 一太郎<small>ささき いちたろう</small></h4>
+      <div class="actor">香川照之</div>
+      <p>警察厅警备局总合情报课课长助理，这个案子的指挥。一张娃娃脸，头发剪得像六十年代。
+        <span><b>他不需要真相，他需要结案。</b>全片最有效率的人，也是最可怕的人。</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap">
+  <div class="sec-head reveal">
+    <span class="no">06</span>
+    <h2>四组冲突</h2>
+    <p class="kicker">Four Frictions</p>
+  </div>
+  <div class="cf-list reveal">
+    <div class="cf">
+      <h4><i>ONE</i>一个被指认的人，与一个必须结案的人</h4>
+      <p>佐々木不是在追一个犯人，他是在把一件案子做完。案卷上必须写一个名字，而满城的人都认得那张脸。<em>这场冲突最冷的地方在于：对方没有私仇，只有进度。</em>你没法跟进度讲道理。</p>
+    </div>
+    <div class="cf">
+      <h4><i>TWO</i>先被播出，再被审判</h4>
+      <p>电视比法庭快得多。青柳是在电器店的样机前，和一整排屏幕一起知道自己成了「重要参考人」的。<em>片子把「舆论」拍成了一种天气：它不需要证据，只需要画面。</em>而他连一个记者都不认识。</p>
+    </div>
+    <div class="cf">
+      <h4><i>THREE</i>「你最好别知道」，与「我得知道」</h4>
+      <p>森田把他推下车，是为了让他活；他后来所有的追问，是为了弄明白那一天。<em>一个朋友的保护方式，是让你什么都不知道——这本身也是一种伤害。</em>这条线全片没有吵过一次，却最疼。</p>
+    </div>
+    <div class="cf">
+      <h4><i>FOUR</i>她还是那个会帮他的人，她已经是别人的家人</h4>
+      <p>晴子没有变。变的是她身边的坐标：丈夫、女儿、幼儿园的接送时间。<em>她每一次伸手，都得先把手收回来一次。</em>这条线是整部片子最成年人的部分——善意没有被否定，只是被排进了日程。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap">
+  <div class="sec-head reveal">
+    <span class="no">07</span>
+    <h2>从一本书到一部电影</h2>
+    <p class="kicker">Lineage</p>
+  </div>
+  <div class="lineage reveal">
+    <div class="ln">
+      <div class="yr">2007.11</div>
+      <h4>小说出版</h4>
+      <p>伊坂幸太郎写下的第五部长篇之一，由新潮社出版。全书分五部，第四部「事件」占了最大篇幅——<b>他把绝大部分笔墨，给了一个人跑的那两天。</b></p>
+    </div>
+    <div class="ln">
+      <div class="yr">2008.04</div>
+      <h4>两个奖，同一本书</h4>
+      <p>第 5 回本屋大賞第 1 位（书店店员投票），第 21 回山本周五郎賞。同一年，「这本推理小说了不起！」2009 年版也把它排在第 1 位。</p>
+    </div>
+    <div class="ln">
+      <div class="yr">2009.05</div>
+      <h4>全仙台开拍</h4>
+      <p>伊坂的故事几乎都发生在仙台，但这是第一次整部电影都在那里拍。仙台电影委员会、宫城县警、当地电视台都参与了协助，7 月杀青。</p>
+    </div>
+    <div class="ln">
+      <div class="yr">2009.12</div>
+      <h4>先出一部手机剧</h4>
+      <p>开播前一个月，au 的 LISMO 频道先放了一部五集的配信剧：把电影里的事件，从「看电视的人」的角度重讲一遍。</p>
+    </div>
+    <div class="ln now">
+      <div class="yr">2010.01.30</div>
+      <h4>公映</h4>
+      <p>東宝发行，139 分钟。同日上映的还有几部大手片，它没有抢到最好的场次，靠口碑慢慢往上走。</p>
+    </div>
+    <div class="ln">
+      <div class="yr">2010.08</div>
+      <h4>碟与文库</h4>
+      <p>DVD／Blu-ray 发行，花絮里收了柏林电影节的现场与仙台凯旋游行；同年 11 月，小说文库化。<b>电影的第二轮，是碟和书一起跑的。</b></p>
+    </div>
+    <div class="ln">
+      <div class="yr">2011.03</div>
+      <h4>一次停播</h4>
+      <p>富士电视台原定 3 月 12 日做地上波首播。前一天，东北大地震。片子拍的就是仙台，播出被撤下，改到 10 月 1 日。</p>
+    </div>
+    <div class="ln">
+      <div class="yr">2016.11</div>
+      <h4>舞台化</h4>
+      <p>剧团 Caramelbox 把它改成舞台剧，神户与东京各演一季。一个关于「跑」的故事，被搬进了不能跑的剧场。</p>
+    </div>
+    <div class="ln">
+      <div class="yr">2018.02</div>
+      <h4>韩国翻拍</h4>
+      <p>韩版《Golden Slumber》公映，把舞台挪到首尔光化门，主角换成被指为刺杀总统候选人的快递员。<b>同一年，日本还有另一部伊坂作品被韩国翻拍。</b></p>
+    </div>
+    <div class="ln">
+      <div class="yr">2026</div>
+      <h4>现在</h4>
+      <p>十六年过去，仙台的下水道参观会还在发印着片名的井盖卡，电影里那家百货店门口，仍是本地人约见面的默认地点。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap">
+  <div class="sec-head reveal">
+    <span class="no">08</span>
+    <h2>荣誉，与它的归属</h2>
+    <p class="kicker">Awards</p>
+  </div>
+  <div class="awards reveal">
+    <div class="award gold">
+      <div class="yr">2008</div>
+      <div>
+        <h4>本屋大賞 · 第 1 位</h4>
+        <p>第 5 回。由全国书店店员投票产生，是日本最能带动销量的民间文学奖之一。<b>这是原著小说的奖。</b></p>
+      </div>
+    </div>
+    <div class="award gold">
+      <div class="yr">2008</div>
+      <div>
+        <h4>山本周五郎賞 · 受賞</h4>
+        <p>第 21 回，新潮社主办，看的是「讲故事的能力」。同一年它和本屋大賞撞在一起，很少见。<b>也是原著的奖。</b></p>
+      </div>
+    </div>
+    <div class="award cold">
+      <div class="yr">2009</div>
+      <div>
+        <h4>「这本推理小说了不起！」· 第 1 位</h4>
+        <p>2009 年版国内榜。一本不是本格推理的小说，被推理圈的榜单放在了第一。</p>
+      </div>
+    </div>
+    <div class="award cold">
+      <div class="yr">2010</div>
+      <div>
+        <h4>仙台シネマ認定作品 · 第 2 回</h4>
+        <p>仙台市为在本地拍摄的作品设的认定制度。这一条的含金量不在奖，在于它承认了<b>「这部电影属于这座城」</b>。</p>
+      </div>
+    </div>
+    <div class="award cold">
+      <div class="yr">2010</div>
+      <div>
+        <h4>兴行 11.5 亿日元</h4>
+        <p>不是奖，是一个成绩。对一部 139 分钟、没有大场面的悬疑片来说，这个数字说明它靠口碑撑住了第二周。</p>
+      </div>
+    </div>
+    <div class="award cold">
+      <div class="yr">2011</div>
+      <div>
+        <h4>地上波首播 · 因地震停播</h4>
+        <p>原定 3 月 12 日，前一天东北大地震。改到 10 月 1 日播出。<b>一部拍仙台的电影，被仙台的事拦了一次。</b></p>
+      </div>
+    </div>
+    <div class="award wide">
+      <div class="yr">口径</div>
+      <div>
+        <h4>这些奖，一个都不是电影拿的</h4>
+        <p>本屋大賞、山本周五郎賞、「这本推理小说了不起」——三样都是原著小说在 2008 年拿的。电影这一侧，第 34 回日本电影学院奖的名单里没有它：不是输给谁，是没进那张名单（那一年最优秀作品是《告白》）。所以本页不写「获奖影片」，只写两件事：<b>一本被很多书店店员喜欢的小说，和一部没拿到奖、但被人记住了十六年的电影。</b>这两件事并不矛盾，只是不常被写在同一行里。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap">
+  <div class="sec-head reveal">
+    <span class="no">09</span>
+    <h2>六处细节</h2>
+    <p class="kicker">Six Details</p>
+  </div>
+  <div class="grid6 reveal">
+    <div class="g6">
+      <div class="n">01</div>
+      <h4>全篇在仙台</h4>
+      <p>不是「取景于」，是整部片子都在那儿拍。游街那场戏封了定禅寺通，群众演员就是本地人。<b>这条街的宽度，是按真实路口算的。</b></p>
+    </div>
+    <div class="g6">
+      <div class="n">02</div>
+      <h4>一条砖砌下水道</h4>
+      <p>西公园底下有一段明治年间的砖拱下水道，片子里他从那里穿过。拍完之后，那里成了参观路线，参加的人能领到一张印着片名的井盖卡。</p>
+    </div>
+    <div class="g6">
+      <div class="n">03</div>
+      <h4>一首披头士</h4>
+      <p>片名来自 Abbey Road 的最后一首。斉藤和義 一个人写完了全片配乐，还翻唱了那首歌——<b>他没有把它改成日式，就照着原曲唱的。</b></p>
+    </div>
+    <div class="g6">
+      <div class="n">04</div>
+      <h4>三千个摄像头</h4>
+      <p>故事设定里，两年前的连续刺伤案之后，仙台铺开了名为「セキュリティポッド」的监控网。<em>不是科幻，是剧本对现实的一次推演——而它推得挺准。</em></p>
+    </div>
+    <div class="g6">
+      <div class="n">05</div>
+      <h4>一张娃娃脸</h4>
+      <p>佐々木的造型被写成「让人想起保罗·麦卡特尼」。这不是闲笔：整部片到处是披头士的梗，连片名都是。<b>追他的人，本身就是个引用。</b></p>
+    </div>
+    <div class="g6">
+      <div class="n">06</div>
+      <h4>一个名字：オズワルド</h4>
+      <p>1963 年被指为刺杀肯尼迪凶手的那个人。他在被审判之前，就已经被所有人当成了凶手。<em>森田那句话，是一句判决书，不是一句提醒。</em></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap">
+  <div class="sec-head reveal">
+    <span class="no">10</span>
+    <h2>为什么值得看</h2>
+    <p class="kicker">Why</p>
+  </div>
+  <div class="why reveal">
+    <article>
+      <h3>因为它讲的不是阴谋，是流程</h3>
+      <p>大多数「被冤枉」的故事，最后都会给你一个坏人：一个贪官、一个财阀、一个藏在幕后的疯子。这部片子不给。它给你的是一套正常运转的东西——电视台要收视率，警察要结案率，公众要一个能说得下去的解释。这三件事单独看都不邪恶，凑在一起，就足够碾掉一个人。</p>
+      <p>这也是它比同类题材更让人不安的地方：<strong>你没有办法恨它。</strong>你甚至能理解每一个环节上的人为什么那么做。青柳越是解释，越像一个在解释的人；他越跑，越像在逃。</p>
+      <p>而片子最锋利的一刀，落在「出名」这件事上。他几年前救过一个女孩，上了本地新闻，从那以后街坊都认得他。<strong>让他成为一个好人的那件事，正好让他成为一个最合适的嫌疑人。</strong>名声是一笔存款，也是一个把柄——你没法只要前半句。</p>
+    </article>
+    <article>
+      <h3>因为它的英雄主义很便宜</h3>
+      <p>这部片子里没有一个人有能力翻案。他们能做的最大的事，是「记住这个人不是那样的」，然后在某个时刻，替他说一句话、递一把伞、把车借给他。<em>所有的帮助都是小动作，而且都要冒一点险。</em></p>
+      <p>这比「一个人对抗整个体制」的口号要动人得多，因为它可复制——你我也做得到。</p>
+    </article>
+    <article>
+      <h3>因为它相信「认识你的人」</h3>
+      <p>它把整部电影的赌注押在一件很旧的事上：一个人活了三十几年，总会留下一些只有熟人知道的小事。这些小事没法当证据，也没法上电视，但它们是真的。<strong>最后能证明你不是那个人的，往往不是证据，是有人记得你笑起来什么样。</strong></p>
+      <p>所以它其实是一部很温柔的电影，只是温柔的部分来得晚。你要忍过前一小时那个「这到底在讲什么」的阶段。</p>
+    </article>
+  </div>
+</section>
+
+<section class="sec wrap">
+  <div class="sec-head reveal">
+    <span class="no">11</span>
+    <h2>观影提示</h2>
+    <p class="kicker">Before You Watch</p>
+  </div>
+  <div class="tips reveal">
+    <div class="tip">
+      <div class="k">01 剧透</div>
+      <h4>别先看简介</h4>
+      <p>这部片子的乐趣，一半在「原来那个人是……」。任何一份写全了人物关系的简介，都会把它拆掉。</p>
+    </div>
+    <div class="tip">
+      <div class="k">02 人物</div>
+      <h4>先记住三张脸</h4>
+      <p>前二十分钟人很多，名字也密。记住森田、晴子、カズ就够了，其余的人会在需要的时候自己回来。</p>
+    </div>
+    <div class="tip">
+      <div class="k">03 类型</div>
+      <h4>它不是推理片</h4>
+      <p>别抱着「找出真凶」的心情看。它要问的不是谁干的，是「你认识的人，能不能救你」。</p>
+    </div>
+    <div class="tip">
+      <div class="k">04 时长</div>
+      <h4>139 分钟，中段会累</h4>
+      <p>那种累是设计的一部分：他就是这么累的。撑过去，后半段会把前面所有松掉的线收回来。</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<section class="verdict wrap">
+  <div class="tag reveal">A Line for This Page · 非片中台词</div>
+  <p class="q reveal"><span>他没有做那件事。</span><span>但这座城市记得，在电视上看见他做了。</span></p>
+  <p class="src reveal">本句为本页所写，不是片中台词，也不是原著里的句子。片子里没有人把这句话说出来——它拍的就是这种「说不清」的处境：你无法证明自己没做过一件所有人都看见你做了的事。</p>
+  <div class="stamp">
+    <div>
+      <span>JAPANESE CINEMA</span>
+      <b>第四十五期</b>
+      <span>2010 · GOLDEN SLUMBER</span>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap">
+  <p>日本电影专题 · 第 45 期 · 《金色梦乡》（ゴールデンスランバー，2010，中村义洋）。<br>
+  数据来源：豆瓣条目 3660428、IMDb tt1413529、Rotten Tomatoes 条目页、日文维基「ゴールデンスランバー」（电影与小说两侧的制作经过、受赏、兴行）、第 34 回日本电影学院奖受赏名单。<br>
+  剧情只写到第一幕的转折：他下了车，车在他身后炸了，当晚他的脸出现在所有频道上。此后发生的事——包括他去了哪里、以及最后那一段——本页一个字都不写。</p>
+</footer>
+
+<div id="hud">
+  <b data-t="s0"><i></i>楔子</b>
+  <b data-t="s1"><i></i>海报</b>
+  <b data-t="s2"><i></i>档案</b>
+  <b data-t="s3"><i></i>口碑</b>
+  <b data-t="s4"><i></i>人物</b>
+  <b data-t="s5"><i></i>冲突</b>
+  <b data-t="s6"><i></i>年表</b>
+  <b data-t="s7"><i></i>荣誉</b>
+  <b data-t="s8"><i></i>细节</b>
+  <b data-t="s9"><i></i>理由</b>
+  <b data-t="s10"><i></i>提示</b>
+</div>
+
+<script>
+(function(){
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  var hud=document.getElementById('hud');
+  var marks=[];
+  var secs=document.querySelectorAll('section.sec');
+  secs.forEach(function(s,i){
+    if(i<hud.children.length) marks.push({el:s,node:hud.children[i]});
+  });
+  function onScroll(){
+    var y=window.scrollY+window.innerHeight*.55;
+    if(window.scrollY>window.innerHeight*.5) hud.classList.add('on');
+    else hud.classList.remove('on');
+    marks.forEach(function(m){
+      var r=m.el.getBoundingClientRect();
+      var top=r.top+window.scrollY, bot=top+r.height;
+      if(y>=top&&y<bot) m.node.classList.add('on'); else m.node.classList.remove('on');
+    });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+})();
+</script>
+
+</body>
+</html>
