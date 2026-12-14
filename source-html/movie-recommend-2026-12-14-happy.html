@@ -285,10 +285,10 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
   #hud{display:none}
 }
 @media (max-width:760px){
-  .hero-svg{transform:translate(calc(-16.1vh),23vh)}
+  .hero-svg{transform:translateY(23vh)}
   .hero-scrim{background:
-    linear-gradient(to right,rgba(4,6,11,.6) 0%,rgba(4,6,11,.42) 56%,rgba(4,6,11,.14) 86%,rgba(4,6,11,0) 100%),
-    linear-gradient(to bottom,rgba(4,6,11,.92) 0%,rgba(4,6,11,.9) 26%,rgba(4,6,11,.84) 42%,rgba(4,6,11,.7) 52%,rgba(4,6,11,.46) 60%,rgba(4,6,11,.2) 68%,rgba(4,6,11,.05) 76%,rgba(4,6,11,0) 84%,rgba(4,6,11,.16) 92%,rgba(4,6,11,.4) 100%)}
+    linear-gradient(to right,rgba(4,6,11,.56) 0%,rgba(4,6,11,.34) 58%,rgba(4,6,11,.07) 88%,rgba(4,6,11,0) 100%),
+    linear-gradient(to bottom,rgba(4,6,11,.92) 0%,rgba(4,6,11,.9) 26%,rgba(4,6,11,.84) 42%,rgba(4,6,11,.68) 52%,rgba(4,6,11,.36) 62%,rgba(4,6,11,.12) 70%,rgba(4,6,11,.02) 78%,rgba(4,6,11,0) 84%,rgba(4,6,11,.18) 92%,rgba(4,6,11,.46) 100%)}
   body{font-size:15px;line-height:1.9}
   .wrap,.hero-in{width:calc(100% - 40px)}
   .hero{min-height:max(100vh,740px)}
@@ -371,9 +371,11 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
 <filter id="f47b22" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="22"/></filter>
 <filter id="f47b34" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="34"/></filter>
 </defs>
+<style>@media (max-width:760px){#h47pan{transform:translate(-200px,0)}}</style>
 <rect width="1440" height="900" fill="url(#g47wall)"/>
 <g><path d="M60,0 L60,900" stroke="#241f1b" stroke-width="1.2" opacity=".35"/><path d="M188,0 L188,900" stroke="#241f1b" stroke-width="1.2" opacity=".35"/><path d="M316,0 L316,900" stroke="#241f1b" stroke-width="1.2" opacity=".35"/><path d="M444,0 L444,900" stroke="#241f1b" stroke-width="1.2" opacity=".35"/><path d="M572,0 L572,900" stroke="#241f1b" stroke-width="1.2" opacity=".35"/><path d="M700,0 L700,900" stroke="#241f1b" stroke-width="1.2" opacity=".35"/><path d="M828,0 L828,900" stroke="#241f1b" stroke-width="1.2" opacity=".35"/><path d="M956,0 L956,900" stroke="#241f1b" stroke-width="1.2" opacity=".35"/><path d="M1084,0 L1084,900" stroke="#241f1b" stroke-width="1.2" opacity=".35"/><path d="M1212,0 L1212,900" stroke="#241f1b" stroke-width="1.2" opacity=".35"/><path d="M1340,0 L1340,900" stroke="#241f1b" stroke-width="1.2" opacity=".35"/></g>
 <ellipse cx="1020" cy="690" rx="700" ry="230" fill="#3a2412" opacity=".18" filter="url(#f47b34)"/>
+<g id="h47pan">
 <rect x="682" y="296" width="738" height="398" fill="url(#g47room)"/>
 <ellipse cx="940" cy="392" rx="340" ry="245" fill="url(#g47lamp)" opacity=".9"/>
 <path d="M940,296 L940,306" stroke="#150d07" stroke-width="2.6"/>
@@ -428,6 +430,7 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
 <rect x="596" y="712" width="852" height="26" fill="#0b0907"/>
 <path d="M596,712 L1448,712" stroke="#c9a074" stroke-width="1.6" opacity=".34"/>
 <rect x="596" y="738" width="852" height="14" fill="#000" opacity=".5" filter="url(#f47b4)"/>
+</g>
 </g>
 <path d="M0,742 L1440,742 L1440,900 L0,900 Z" fill="url(#g47street)"/>
 <ellipse id="h47spill" cx="1010" cy="784" rx="470" ry="86" fill="#c98a4e" opacity=".20" filter="url(#f47b34)"/>
