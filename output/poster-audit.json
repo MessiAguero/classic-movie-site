@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T02:29:11.238Z",
+  "generatedAt": "2026-12-14T02:37:33.209Z",
   "thresholds": {
     "minPortraitRatio": 1.2,
     "maxPortraitRatio": 2.2,
@@ -8,13 +8,13 @@
     "warnWidth": 500,
     "minBytes": 8192
   },
-  "total": 183,
+  "total": 184,
   "ok": 94,
-  "warn": 87,
+  "warn": 88,
   "error": 2,
   "ocr": {
     "available": true,
-    "checked": 166,
+    "checked": 167,
     "skippedVerified": 17,
     "error": null
   },
@@ -4142,6 +4142,57 @@
           "code": "visual_title_unverified",
           "severity": "warn",
           "detail": "图片能读到文字，但最大文字“NOIGとEA”没有对上片名，建议核对"
+        }
+      ]
+    },
+    {
+      "id": "20261214-wuho",
+      "zhTitle": "无法松的一生",
+      "sourceTitle": "watch 无法松的一生 (1958) full movie online - plex",
+      "year": "1958",
+      "source": "本地",
+      "imageUrl": "posters/20261214-wuho.jpg",
+      "host": "images.plex.tv",
+      "tier": "unknown",
+      "size": "83KB",
+      "dims": "960×1440",
+      "ratio": 1.5,
+      "identityKind": "name",
+      "identityHits": [
+        "片名中文",
+        "年份"
+      ],
+      "evidence": {
+        "level": "strong",
+        "reasons": [
+          "片名命中「无法松的一生」",
+          "年份命中 1958"
+        ],
+        "conflicts": []
+      },
+      "imageEvidence": {
+        "available": true,
+        "titleHit": null,
+        "yearMatch": false,
+        "years": [],
+        "dominantText": "RICKSHAW MIAN",
+        "reasons": [
+          "图片最大文字为“RICKSHAW MIAN”，未能与片名直接对应"
+        ],
+        "conflicts": []
+      },
+      "verified": false,
+      "status": "warn",
+      "issues": [
+        {
+          "code": "untrusted_host",
+          "severity": "warn",
+          "detail": "图源不在可信白名单（images.plex.tv）"
+        },
+        {
+          "code": "visual_title_unverified",
+          "severity": "warn",
+          "detail": "图片能读到文字，但最大文字“RICKSHAW MIAN”没有对上片名，建议核对"
         }
       ]
     },
