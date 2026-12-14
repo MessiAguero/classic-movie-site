@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T05:11:37.740Z",
+  "generatedAt": "2026-12-14T05:23:33.263Z",
   "thresholds": {
     "minPortraitRatio": 1.2,
     "maxPortraitRatio": 2.2,
@@ -8,13 +8,13 @@
     "warnWidth": 500,
     "minBytes": 8192
   },
-  "total": 184,
+  "total": 185,
   "ok": 94,
-  "warn": 88,
+  "warn": 89,
   "error": 2,
   "ocr": {
     "available": true,
-    "checked": 167,
+    "checked": 168,
     "skippedVerified": 17,
     "error": null
   },
@@ -4142,6 +4142,49 @@
           "code": "visual_title_unverified",
           "severity": "warn",
           "detail": "图片能读到文字，但最大文字“NOIGとEA”没有对上片名，建议核对"
+        }
+      ]
+    },
+    {
+      "id": "20261214-happy",
+      "zhTitle": "欢乐时光",
+      "sourceTitle": "《欢乐时光》海报",
+      "year": "2015",
+      "source": "本地",
+      "imageUrl": "posters/20261214-happy.png",
+      "host": "imagecloud.thepaper.cn",
+      "tier": "unknown",
+      "size": "834KB",
+      "dims": "572×953",
+      "ratio": 1.67,
+      "identityKind": "name",
+      "identityHits": [
+        "片名中文"
+      ],
+      "evidence": {
+        "level": "strong",
+        "reasons": [
+          "片名命中「欢乐时光」",
+          "书名号片名命中「欢乐时光」"
+        ],
+        "conflicts": []
+      },
+      "imageEvidence": {
+        "available": true,
+        "titleHit": null,
+        "yearMatch": false,
+        "years": [],
+        "dominantText": "",
+        "reasons": [],
+        "conflicts": []
+      },
+      "verified": false,
+      "status": "warn",
+      "issues": [
+        {
+          "code": "untrusted_host",
+          "severity": "warn",
+          "detail": "图源不在可信白名单（imagecloud.thepaper.cn）"
         }
       ]
     },
