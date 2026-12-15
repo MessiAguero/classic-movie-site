@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T05:33:31.092Z",
+  "generatedAt": "2026-12-15T05:53:35.548Z",
   "thresholds": {
     "minPortraitRatio": 1.2,
     "maxPortraitRatio": 2.2,
@@ -8,13 +8,13 @@
     "warnWidth": 500,
     "minBytes": 8192
   },
-  "total": 185,
+  "total": 186,
   "ok": 94,
-  "warn": 89,
+  "warn": 90,
   "error": 2,
   "ocr": {
     "available": true,
-    "checked": 168,
+    "checked": 169,
     "skippedVerified": 17,
     "error": null
   },
@@ -4236,6 +4236,54 @@
           "code": "visual_title_unverified",
           "severity": "warn",
           "detail": "图片能读到文字，但最大文字“RICKSHAW MIAN”没有对上片名，建议核对"
+        }
+      ]
+    },
+    {
+      "id": "20261215-manhunt",
+      "zhTitle": "追捕",
+      "sourceTitle": "《追捕》不只是一部电影,还是那个时代的风景线",
+      "year": "1976",
+      "source": "本地",
+      "imageUrl": "posters/20261215-manhunt.jpg",
+      "host": "pic.rmb.bdstatic.com",
+      "tier": "unknown",
+      "size": "326KB",
+      "dims": "1080×1440",
+      "ratio": 1.33,
+      "identityKind": "name",
+      "identityHits": [
+        "片名中文"
+      ],
+      "evidence": {
+        "level": "strong",
+        "reasons": [
+          "片名命中「追捕」",
+          "书名号片名命中「追捕」"
+        ],
+        "conflicts": []
+      },
+      "imageEvidence": {
+        "available": true,
+        "titleHit": "追捕",
+        "yearMatch": true,
+        "years": [
+          "1976"
+        ],
+        "dominantText": "追捕",
+        "reasons": [
+          "图片文字命中片名「追捕」",
+          "图片文字命中上映年份 1976"
+        ],
+        "conflicts": []
+      },
+      "verified": false,
+      "status": "warn",
+      "issues": [
+        {
+          "code": "untrusted_host",
+          "severity": "warn",
+          "detail": "图源不在可信白名单（pic.rmb.bdstatic.com）"
         }
       ]
     },
