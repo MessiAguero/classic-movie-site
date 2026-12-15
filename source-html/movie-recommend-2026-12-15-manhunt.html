@@ -1,0 +1,1388 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>追捕 · 日本电影专题 第 48 期</title>
+<meta name="description" content="佐藤纯弥《追捕》（君よ憤怒の河を渉れ，1976，高仓健）：一部在日本反响平平、在中国成为一代人记忆的逃亡片。剧情梗概、人物冲突、六处细节与观看理由，全程不剧透。">
+<style>
+:root{
+  --bg:#07080b; --bg2:#0b0e13; --panel:#11151a;
+  --ink:#ece8dd; --dim:#a6a49d; --dim2:#6e6d68;
+  --line:rgba(236,232,221,.13); --line2:rgba(236,232,221,.055);
+  --ac:#c9563a; --ac2:#ec9273;
+  --sea:#4d6f86; --sea2:#a9c8da;
+  --glow:#5b7f96; --glow2:#a9c8da;
+  --sand:#8a6a44; --sand2:#d0ac7a;
+  --seal:#a33b2a; --seal2:#e8826a;
+  --serif:"Songti SC","Source Han Serif SC","Noto Serif SC",serif;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --latin:"Didot","Optima","Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+  font-size:16px;line-height:1.95;letter-spacing:.012em;-webkit-font-smoothing:antialiased}
+::selection{background:rgba(201,86,58,.32);color:#fff}
+a{color:inherit}
+body::before{content:"";position:fixed;inset:0;z-index:2;pointer-events:none;opacity:.038;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E")}
+.wrap{width:min(1160px,calc(100% - 96px));margin:0 auto}
+
+.hero{position:relative;min-height:max(100vh,880px);overflow:hidden;background:#05060b;
+  border-bottom:1px solid rgba(201,86,58,.18)}
+.hero-svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero-scrim{position:absolute;inset:0;
+  background:
+    linear-gradient(to right,rgba(5,7,9,.94) 0%,rgba(5,7,9,.92) 18%,rgba(5,7,9,.82) 32%,rgba(5,7,9,.5) 44%,rgba(5,7,9,.16) 55%,rgba(5,7,9,0) 64%),
+    linear-gradient(to bottom,rgba(5,7,9,.62) 0%,rgba(5,7,9,.3) 12%,rgba(5,7,9,.04) 26%,rgba(5,7,9,0) 46%,rgba(5,7,9,.04) 64%,rgba(5,7,9,.3) 86%,rgba(5,7,9,.62) 100%)}
+.notice{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;font-size:11px;
+  letter-spacing:.14em;color:rgba(236,232,221,.76);border:1px solid rgba(236,232,221,.2);
+  border-radius:999px;padding:7px 16px;margin-bottom:34px;background:rgba(5,7,9,.55);backdrop-filter:blur(4px)}
+.notice .dot{width:5px;height:5px;border-radius:50%;background:var(--glow2);box-shadow:0 0 9px rgba(169,200,218,.9)}
+.hero-in{position:relative;z-index:3;width:min(1160px,calc(100% - 96px));margin:0 auto;
+  min-height:max(100vh,880px);display:flex;flex-direction:column;justify-content:flex-start;
+  padding-top:10.5vh;padding-bottom:64px}
+.eyebrow{display:flex;align-items:center;gap:14px;font-family:var(--latin);font-size:11px;
+  letter-spacing:.34em;color:var(--sea2);text-transform:uppercase;opacity:.88;white-space:nowrap}
+.eyebrow i{display:block;width:52px;height:1px;background:var(--sea2);opacity:.45}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(64px,9vw,132px);line-height:1.08;
+  letter-spacing:.16em;margin:26px 0 0;color:#f6f3ea;white-space:nowrap}
+.latin{margin:22px 0 0;font-family:var(--latin);font-size:13px;letter-spacing:.3em;
+  color:rgba(236,232,221,.62)}
+.latin + .latin{margin-top:7px;font-size:10.5px;letter-spacing:.22em;color:rgba(236,232,221,.56)}
+.hero-sub{margin:28px 0 0;max-width:23.5em;font-size:16px;line-height:2.05;color:rgba(236,232,221,.9);text-wrap:pretty}
+.hero-sub em{display:block;margin-top:14px;padding-left:14px;font-style:normal;color:#fbf8ef;
+  border-left:2px solid rgba(201,86,58,.95);letter-spacing:.02em}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:36px;max-width:880px}
+.chip{font-size:11.5px;letter-spacing:.06em;color:rgba(243,240,232,.92);border:1px solid rgba(243,240,232,.18);
+  border-radius:999px;padding:6px 14px;background:rgba(5,7,9,.72);backdrop-filter:blur(7px)}
+.chip b{color:#fff;font-weight:500}
+.scroll-hint{position:absolute;left:auto;right:28px;bottom:44px;z-index:4;
+  font-family:var(--latin);font-size:9.5px;letter-spacing:.42em;color:rgba(236,232,221,.4);
+  display:flex;flex-direction:column;align-items:center;gap:9px}
+.scroll-hint span{display:block;width:1px;height:32px;background:linear-gradient(to bottom,rgba(236,232,221,.5),transparent)}
+
+.sec{padding:112px 0;border-top:1px solid var(--line2)}
+.sec-head{display:flex;align-items:baseline;gap:20px;flex-wrap:wrap;margin-bottom:52px}
+.sec-head .no{font-family:var(--latin);font-size:11px;letter-spacing:.3em;color:var(--sea2);opacity:.9}
+.sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3.1vw,36px);
+  letter-spacing:.05em;margin:0;color:#f6f3ea;flex:1 1 auto}
+.sec-head .kicker{font-family:var(--latin);font-size:10.5px;letter-spacing:.3em;
+  color:var(--dim2);text-transform:uppercase;margin:0}
+.note{font-size:13px;color:var(--dim);line-height:1.9}
+.ednote{max-width:56em;margin:0 0 56px;padding:26px 28px;border-left:1px solid rgba(201,86,58,.62);
+  background:linear-gradient(100deg,rgba(201,86,58,.09),rgba(7,8,10,0) 72%)}
+.ednote .k{font-family:var(--latin);font-size:9.5px;letter-spacing:.3em;color:var(--ac2);opacity:.9;
+  margin-bottom:10px}
+.ednote p{margin:0;font-size:13.6px;line-height:1.95;color:var(--dim)}
+.ednote p + p{margin-top:12px}
+.ednote p b{color:#e9e7df;font-weight:500}
+
+.intro{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:64px;align-items:start}
+.lede{font-family:var(--serif);font-size:17.5px;line-height:2.22;color:#cecac1}
+.lede p{margin:0 0 22px;text-wrap:pretty}
+.lede p:first-child::first-letter{float:left;font-size:5.1em;line-height:.82;padding:.06em .14em 0 0;
+  color:#f6f3ea;font-weight:400}
+.lede strong{font-weight:500;color:#f6f3ea}
+.lede .stop{font-family:var(--sans);font-size:12.5px;color:var(--dim2);letter-spacing:.06em}
+.glance{border:1px solid var(--line);background:linear-gradient(160deg,rgba(15,19,26,.95),rgba(7,9,14,.95));
+  padding:30px 28px}
+.glance h3{font-family:var(--latin);font-size:10px;letter-spacing:.34em;color:var(--sea2);
+  margin:0 0 22px;font-weight:400;text-transform:uppercase;opacity:.9}
+.glance dl{margin:0;display:grid;gap:13px}
+.glance div{display:grid;grid-template-columns:62px 1fr;gap:12px;padding-bottom:13px;border-bottom:1px solid var(--line2)}
+.glance div:last-child{border-bottom:0;padding-bottom:0}
+.glance dt{font-size:11.5px;color:var(--dim2);letter-spacing:.1em}
+.glance dd{margin:0;font-size:13.5px;color:#c7c3bb;line-height:1.7}
+.glance dd b{color:#f6f3ea;font-weight:500}
+.glance dd small{display:block;font-size:11px;color:var(--dim2);margin-top:3px}
+.acts{margin-top:74px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;
+  background:var(--line2);border:1px solid var(--line2)}
+.act{background:var(--bg);padding:34px 30px}
+.act .t{font-family:var(--latin);font-size:10px;letter-spacing:.28em;color:var(--sea2);
+  opacity:.9;margin-bottom:14px}
+.act h4{margin:0 0 12px;font-family:var(--serif);font-weight:400;font-size:18px;color:#f6f3ea;letter-spacing:.04em}
+.act p{margin:0;font-size:13.5px;line-height:1.95;color:var(--dim)}
+
+.poster-grid{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1fr);gap:70px;align-items:start}
+.poster-frame{border:1px solid var(--line);padding:14px;background:#070a0f;
+  box-shadow:0 40px 90px -50px #000, inset 0 0 0 1px rgba(0,0,0,.6)}
+.poster-svg{display:block;width:100%;height:auto}
+.pcap{margin:16px 2px 0;font-family:var(--latin);font-size:9.5px;letter-spacing:.24em;color:var(--dim2)}
+.pnotes{display:grid;gap:28px}
+.pnote{border-left:1px solid var(--line);padding:2px 0 2px 24px}
+.pnote .n{font-family:var(--latin);font-size:10px;letter-spacing:.26em;color:var(--ac2);opacity:.86}
+.pnote h4{margin:8px 0 10px;font-family:var(--serif);font-weight:400;font-size:17px;color:#f6f3ea}
+.pnote p{margin:0;font-size:13.5px;line-height:1.95;color:var(--dim)}
+.pnote p b{color:#e9e7df;font-weight:500}
+.pnote p em{font-style:normal;color:var(--ac2)}
+
+.spec{margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;
+  background:var(--line2);border:1px solid var(--line2)}
+.spec div{background:var(--bg);padding:22px 20px;min-height:92px}
+.spec dt{font-size:10.5px;letter-spacing:.14em;color:var(--dim2);margin-bottom:8px}
+.spec dd{margin:0;font-size:13.5px;color:#c8c4bc;line-height:1.65}
+.spec dd small{display:block;font-size:11px;color:var(--dim2);margin-top:4px;letter-spacing:.02em}
+.spec .wide{grid-column:1/-1;min-height:0;background:linear-gradient(120deg,rgba(201,86,58,.15),rgba(7,8,10,0) 62%)}
+.spec .wide dd{font-family:var(--serif);font-size:17px;color:#f6f3ea;letter-spacing:.05em}
+
+.scores{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.sc{background:var(--bg);padding:32px 30px}
+.sc .src{font-family:var(--latin);font-size:10px;letter-spacing:.28em;color:var(--dim2);text-transform:uppercase}
+.sc .val{font-family:var(--latin);font-size:52px;line-height:1;margin:16px 0 8px;color:#f6f3ea}
+.sc .val small{font-size:15px;color:var(--dim);letter-spacing:.04em;margin-left:6px}
+.sc .meta{font-size:12.5px;color:var(--dim);line-height:1.8}
+.sc .meta b{color:#e4e0d7;font-weight:500}
+.sc.hi .val{color:var(--ac2)}
+.sc.dim .val{color:var(--dim2);font-size:31px;letter-spacing:.05em}
+.bars{display:grid;gap:9px;margin-top:18px}
+.bar{display:grid;grid-template-columns:34px 1fr 46px;gap:10px;align-items:center;font-size:11px;color:var(--dim2)}
+.bar i{display:block;height:4px;background:rgba(236,232,221,.2);position:relative}
+.bar i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--w);background:var(--ac);opacity:.9;
+  transform-origin:left;transform:scaleX(0);transition:transform 1.1s cubic-bezier(.22,.61,.36,1) .2s}
+.reveal.in .bar i::after{transform:scaleX(1)}
+.caliber{margin:52px 0 0;padding:0;list-style:none;display:grid;gap:0;border-top:1px solid var(--line);max-width:1000px}
+.caliber li{display:grid;grid-template-columns:40px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line2);
+  font-size:13.5px;line-height:1.9;color:var(--dim)}
+.caliber li b{color:#e9e7df;font-weight:500}
+.caliber li i{font-family:var(--latin);font-style:normal;font-size:10.5px;letter-spacing:.2em;color:var(--sea2);opacity:.8;padding-top:4px}
+
+.people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.person{background:var(--bg);padding:30px 28px}
+.person .role{font-family:var(--latin);font-size:9.5px;letter-spacing:.26em;color:var(--ac2);opacity:.82}
+.person h4{margin:12px 0 4px;font-family:var(--serif);font-weight:400;font-size:20px;color:#f6f3ea;letter-spacing:.04em}
+.person h4 small{font-size:11.5px;color:var(--dim2);letter-spacing:.08em;margin-left:4px}
+.person .actor{font-size:11.5px;color:var(--dim2);letter-spacing:.08em;margin-bottom:18px}
+.person p{margin:0;font-size:13px;line-height:1.95;color:var(--dim)}
+.person p span{display:block;margin-top:9px;color:#c8c4bc}
+.person p span b{color:var(--ac2);font-weight:400;font-size:12.5px}
+
+.cf-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:64px;margin-top:8px}
+.cf{padding:30px 0 32px;border-bottom:1px solid var(--line2)}
+.cf h4{margin:0 0 12px;font-family:var(--serif);font-weight:400;font-size:17px;color:#f6f3ea;letter-spacing:.04em;line-height:1.6}
+.cf h4 i{display:block;font-family:var(--latin);font-style:normal;font-size:9.5px;letter-spacing:.26em;
+  color:var(--ac2);opacity:.82;margin-bottom:8px}
+.cf p{margin:0;font-size:13.8px;line-height:2;color:var(--dim)}
+.cf p em{font-style:normal;color:#e9e7df}
+
+.awards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.award{background:var(--bg);padding:28px 26px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start}
+.award .yr{font-family:var(--latin);font-size:11px;letter-spacing:.14em;color:var(--dim2);padding-top:3px}
+.award h4{margin:0 0 6px;font-size:14.5px;font-weight:500;color:#f4f1e8;letter-spacing:.02em;line-height:1.6}
+.award p{margin:0;font-size:12.5px;color:var(--dim);line-height:1.78}
+.award.gold{background:linear-gradient(120deg,rgba(201,86,58,.26),rgba(7,8,10,0) 74%);border-left:3px solid rgba(201,86,58,.9)}
+.award.gold h4{color:#f0dcbe}
+.award.gold .yr{color:rgba(236,146,115,.92)}
+.award.cold{background:linear-gradient(120deg,rgba(91,127,150,.16),rgba(7,8,10,0) 72%);border-left:2px solid rgba(91,127,150,.6)}
+.award.cold h4{color:#cfe3de}
+.award.wide{grid-column:1/-1}
+
+.lineage{position:relative;display:grid;gap:0;border-top:1px solid var(--line)}
+.ln{display:grid;grid-template-columns:132px minmax(0,1fr);column-gap:36px;
+  padding:26px 0;border-bottom:1px solid var(--line2)}
+.ln .yr{grid-column:1;grid-row:1;font-family:var(--latin);font-size:11px;letter-spacing:.2em;
+  color:#b9b2a4;padding-top:5px}
+.ln h4{grid-column:2;grid-row:1;margin:0 0 9px;font-family:var(--serif);font-weight:400;font-size:17.5px;
+  color:#f6f3ea;letter-spacing:.03em}
+.ln p{grid-column:2;grid-row:2;margin:0;font-size:13.2px;color:var(--dim);line-height:1.9;max-width:52em}
+.ln p b{color:#e6e2d9;font-weight:500}
+.ln.now .yr{color:var(--ac2)}
+.ln.now h4{color:#fbf8ef}
+.ln.now h4::after{content:"";display:inline-block;width:6px;height:6px;margin-left:12px;
+  border-radius:50%;background:rgba(236,146,115,.95);vertical-align:middle}
+
+.grid6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.g6{background:var(--bg);padding:32px 28px;min-height:210px}
+.g6 .n{font-family:var(--latin);font-size:9.5px;letter-spacing:.24em;color:var(--ac2);opacity:.86}
+.g6 h4{margin:14px 0 10px;font-family:var(--serif);font-weight:400;font-size:18px;color:#f6f3ea;letter-spacing:.03em;line-height:1.6}
+.g6 p{margin:0;font-size:13px;line-height:1.95;color:var(--dim)}
+.g6 p b{color:#e9e7df;font-weight:500}
+
+.why{display:grid;grid-template-columns:1.04fr .96fr;column-gap:30px;row-gap:30px;align-items:start}
+.why article{padding:0 0 0}
+.why article:first-child{grid-column:1;grid-row:1 / span 2;border-right:1px solid var(--line2);padding-right:30px}
+.why article:nth-child(2){grid-column:2;grid-row:1}
+.why article:nth-child(3){grid-column:2;grid-row:2}
+.why h3{margin:0 0 14px;font-family:var(--serif);font-weight:400;font-size:21px;color:#fbf8ef;letter-spacing:.04em}
+.why p{margin:0;font-size:14.5px;line-height:2.05;color:#bdb9b0}
+.why p + p{margin-top:14px}
+.why article:first-child p{max-width:none}
+.why strong,.why b{color:#f6f3ea;font-weight:500}
+.why em{font-style:normal;color:var(--ac2)}
+
+.tips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line2);
+  border:1px solid var(--line2)}
+.tip{background:var(--bg);padding:30px 24px}
+.tip .k{font-family:var(--latin);font-size:9.5px;letter-spacing:.26em;color:var(--ac2);opacity:.86}
+.tip h4{margin:12px 0 10px;font-size:15.5px;font-weight:500;color:#f4f1e8}
+.tip p{margin:0;font-size:12.8px;line-height:1.95;color:var(--dim)}
+
+.verdict{padding:150px 0 120px;border-top:1px solid var(--line2);position:relative;overflow:hidden}
+.verdict .tag{font-family:var(--latin);font-size:9.5px;letter-spacing:.32em;color:var(--dim2);margin-bottom:34px}
+.verdict .q{font-family:var(--serif);font-size:clamp(22px,3vw,35px);line-height:1.8;letter-spacing:.06em;
+  color:#fbf8ef;margin:0;max-width:24em}
+.verdict .q span{display:block}
+.verdict .src{margin-top:36px;font-size:12px;color:var(--dim2);letter-spacing:.04em;line-height:1.9}
+.stamp{position:absolute;right:200px;bottom:92px;width:152px;height:152px;border:1px solid rgba(163,59,42,.85);
+  border-radius:50%;display:grid;place-items:center;color:rgba(232,130,106,1);text-align:center;
+  transform:rotate(-7deg);box-shadow:inset 0 0 0 4px rgba(163,59,42,.14)}
+.stamp div{display:grid;gap:7px;justify-items:center}
+.stamp span{font-family:var(--latin);font-size:7.4px;letter-spacing:.07em;opacity:.95;line-height:1.2}
+.stamp b{font-family:var(--serif);font-size:12.5px;letter-spacing:.01em;font-weight:400;line-height:1.2;
+  padding:6px 4px;border-top:1px solid rgba(163,59,42,.55);border-bottom:1px solid rgba(163,59,42,.55)}
+@media (min-width:761px){
+  .verdict{display:grid;grid-template-columns:minmax(0,1fr) 152px;column-gap:56px;align-items:start}
+  .verdict>*{grid-column:1}
+  .verdict .stamp{grid-column:2;grid-row:1 / span 4;position:static;align-self:end;justify-self:end}
+}
+
+footer{padding:70px 0 180px;border-top:1px solid var(--line2)}
+footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-height:2}
+
+#hud{position:fixed;right:14px;top:50%;transform:translateY(-50%);z-index:20;display:grid;gap:16px;
+  opacity:0;transition:opacity .7s ease;pointer-events:none}
+#hud.on{opacity:1}
+#hud b{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:400;font-size:13px;
+  color:var(--dim2);letter-spacing:.1em;transition:color .5s}
+#hud b i{display:block;width:16px;height:1px;background:var(--dim2);transition:all .5s}
+#hud b.on{color:#fbf8ef}
+#hud b.on i{width:30px;background:var(--ac2)}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.22,.61,.36,1),transform .9s cubic-bezier(.22,.61,.36,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1380px){
+  #hud{display:none}
+}
+@media (min-width:1001px) and (max-width:1380px){
+  .hero-svg{transform:translateY(0)}
+}
+@media (min-width:761px) and (max-width:1000px){
+  .scroll-hint{display:none}
+  .hero-svg{transform:translateY(4vh)}
+  .chips{gap:8px}
+  .chip{font-size:11px;padding:6px 12px;letter-spacing:.04em}
+  .hero-sub{max-width:26em}
+  .hero-scrim{background:
+    linear-gradient(to right,rgba(5,7,9,.96) 0%,rgba(5,7,9,.94) 36%,rgba(5,7,9,.86) 56%,rgba(5,7,9,.7) 70%,rgba(5,7,9,.42) 82%,rgba(5,7,9,.16) 92%,rgba(5,7,9,.05) 100%),
+    linear-gradient(to bottom,rgba(5,7,9,.88) 0%,rgba(5,7,9,.8) 22%,rgba(5,7,9,.62) 38%,rgba(5,7,9,.4) 48%,rgba(5,7,9,.2) 56%,rgba(5,7,9,.06) 64%,rgba(5,7,9,0) 74%,rgba(5,7,9,.08) 88%,rgba(5,7,9,.3) 100%)}
+}
+@media (max-width:1000px){
+  .intro{grid-template-columns:1fr;gap:48px}
+  .poster-grid{grid-template-columns:1fr;gap:46px}
+  .poster-frame{max-width:500px}
+  .scores,.awards{grid-template-columns:1fr}
+  .spec{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .people{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid6{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tips{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .acts{grid-template-columns:1fr}
+  #hud{display:none}
+}
+@media (max-width:760px){
+  .hero-svg{transform:translateY(23vh)}
+  .hero-scrim{background:
+    linear-gradient(to right,rgba(5,7,9,.52) 0%,rgba(5,7,9,.30) 58%,rgba(5,7,9,0) 88%,rgba(5,7,9,0) 100%),
+    linear-gradient(to bottom,rgba(5,7,9,.92) 0%,rgba(5,7,9,.9) 26%,rgba(5,7,9,.84) 42%,rgba(5,7,9,.66) 52%,rgba(5,7,9,.30) 62%,rgba(5,7,9,.08) 70%,rgba(5,7,9,0) 78%,rgba(5,7,9,0) 86%,rgba(5,7,9,.14) 93%,rgba(5,7,9,.38) 100%)}
+  body{font-size:15px;line-height:1.9}
+  .wrap,.hero-in{width:calc(100% - 40px)}
+  .hero{min-height:max(100vh,740px)}
+  .hero-in{min-height:max(100vh,740px);padding-top:8vh;padding-bottom:96px}
+  h1{font-size:clamp(52px,14vw,84px);letter-spacing:.14em}
+  .hero-sub{font-size:14.5px;line-height:1.95;max-width:27em}
+  .eyebrow{font-size:9.6px;letter-spacing:.18em;gap:9px}
+  .eyebrow i{width:26px}
+  .notice{font-size:10.4px;letter-spacing:.06em;padding:6px 13px}
+  .sec{padding:76px 0}
+  .sec-head{margin-bottom:36px;gap:12px}
+  .ednote{margin-bottom:40px;padding:22px 20px}
+  .spec{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .spec dd{font-size:12.4px}
+  .spec dd small{font-size:10.4px}
+  .people,.grid6,.tips{grid-template-columns:1fr}
+  .cf-list{grid-template-columns:1fr}
+  .ln{grid-template-columns:1fr;row-gap:6px;padding:22px 0}
+  .ln .yr{grid-column:1;grid-row:1;padding-top:0}
+  .ln h4{grid-column:1;grid-row:2;margin-bottom:8px}
+  .ln p{grid-column:1;grid-row:3}
+  .why{grid-template-columns:1fr;row-gap:32px}
+  .why article:first-child{grid-column:1;grid-row:auto;border-right:none;padding-right:0;border-bottom:1px solid var(--line2);padding-bottom:28px}
+  .why article:nth-child(2),.why article:nth-child(3){grid-column:1;grid-row:auto}
+  .lede{font-size:16px;line-height:2.05}
+  .lede p:first-child::first-letter{font-size:3.9em;line-height:.88;padding:.04em .1em 0 0}
+  .sc .val{font-size:44px}
+  .verdict{padding:96px 0 88px}
+  .stamp{position:static;margin-top:48px;transform:rotate(-4deg)}
+  .chips{max-width:100%;padding-top:0;margin-top:26px}
+  footer{padding-bottom:120px}
+  .scroll-hint{display:none}
+  .chip{font-size:11px;padding:5px 11px;letter-spacing:.03em}
+}
+@media (min-width:1001px) and (max-height:860px){
+  .hero,.hero-in{min-height:max(100vh,760px)}
+  .scroll-hint{left:auto;right:22px;transform:none}
+}
+@media (max-width:420px){
+  .lede p:first-child::first-letter{font-size:3.4em}
+  .notice{margin-bottom:22px;font-size:10.5px;padding:6px 13px}
+  h1{font-size:clamp(48px,13vw,64px);margin-top:20px;letter-spacing:.12em}
+  .latin{margin-top:14px;font-size:11px;letter-spacing:.2em}
+  .latin + .latin{font-size:9.5px;letter-spacing:.14em}
+  .hero-sub{margin-top:22px;font-size:13.8px}
+}
+@media (max-width:380px){
+  .wrap,.hero-in{width:calc(100% - 32px)}
+  .chip{font-size:10.5px;padding:5px 11px}
+  .glance{padding:24px 20px}
+  h1{font-size:clamp(44px,12vw,56px)}
+}
+@media (max-width:760px) and (max-height:700px){
+  .hero{min-height:100vh}
+  .hero-in{min-height:100vh;padding-top:6vh}
+  .hero-svg{transform:translateY(4vh)}
+  .notice{margin-bottom:16px;font-size:10px;padding:5px 12px}
+  h1{margin-top:14px;font-size:clamp(40px,11vw,56px)}
+  .latin{margin-top:12px;font-size:10.5px}
+  .latin + .latin{font-size:9px;margin-top:5px}
+  .hero-sub{margin-top:16px;font-size:13.2px;line-height:1.82}
+  .chips{margin-top:20px}
+}
+</style>
+</head>
+
+<body>
+<header class="hero">
+<svg id="h48" class="hero-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<linearGradient id="g48sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04080e"/><stop offset=".28" stop-color="#0a1926"/><stop offset=".5" stop-color="#16303e"/><stop offset=".68" stop-color="#2d4652"/><stop offset=".82" stop-color="#6f5949"/><stop offset=".93" stop-color="#a9734f"/><stop offset="1" stop-color="#b67b52"/></linearGradient>
+<radialGradient id="g48dusk" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#e3a064" stop-opacity=".42"/><stop offset=".45" stop-color="#b8734a" stop-opacity=".16"/><stop offset="1" stop-color="#5a3a28" stop-opacity="0"/></radialGradient>
+<linearGradient id="g48snow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7e97a8"/><stop offset=".16" stop-color="#b3c6d1"/><stop offset=".42" stop-color="#93a9b7"/><stop offset=".74" stop-color="#6d8494"/><stop offset="1" stop-color="#475c6b"/></linearGradient>
+<linearGradient id="g48hillside" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a131b"/><stop offset="1" stop-color="#16242f"/></linearGradient>
+<linearGradient id="g48roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef4f6"/><stop offset=".5" stop-color="#c3d3db"/><stop offset="1" stop-color="#7e96a4"/></linearGradient>
+<linearGradient id="g48horse" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a2c22"/><stop offset=".55" stop-color="#241c17"/><stop offset="1" stop-color="#120e0b"/></linearGradient>
+<radialGradient id="g48warm" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd69b" stop-opacity=".55"/><stop offset=".4" stop-color="#e0a05e" stop-opacity=".22"/><stop offset="1" stop-color="#8a5a2e" stop-opacity="0"/></radialGradient>
+<filter id="b1" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="1.2"/></filter>
+<filter id="b4" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="4"/></filter>
+<filter id="b8" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="b14" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="b22" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="22"/></filter>
+<filter id="b34" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="34"/></filter>
+</defs>
+<style>@media (max-width:760px){#h48pan{transform:translate(-230px,0)}#h48plane,#h48moon{display:none}}</style>
+<rect width="1440" height="640" fill="url(#g48sky)"/>
+<circle cx="975" cy="132" r="0.8" fill="#dce9f0" opacity="0.37"/>
+<circle cx="644" cy="183" r="1.0" fill="#dce9f0" opacity="0.42"/>
+<circle cx="1338" cy="176" r="0.6" fill="#dce9f0" opacity="0.26"/>
+<circle cx="338" cy="146" r="1.0" fill="#dce9f0" opacity="0.53"/>
+<circle cx="906" cy="131" r="1.0" fill="#dce9f0" opacity="0.26"/>
+<circle cx="35" cy="76" r="0.8" fill="#dce9f0" opacity="0.14"/>
+<circle cx="655" cy="167" r="0.6" fill="#dce9f0" opacity="0.47"/>
+<circle cx="502" cy="66" r="0.8" fill="#dce9f0" opacity="0.17"/>
+<circle cx="813" cy="139" r="1.0" fill="#dce9f0" opacity="0.39"/>
+<circle cx="1078" cy="257" r="0.8" fill="#dce9f0" opacity="0.53"/>
+<circle cx="1308" cy="64" r="1.0" fill="#dce9f0" opacity="0.13"/>
+<circle cx="251" cy="201" r="0.8" fill="#dce9f0" opacity="0.27"/>
+<circle cx="640" cy="7" r="0.7" fill="#dce9f0" opacity="0.31"/>
+<circle cx="981" cy="245" r="1.0" fill="#dce9f0" opacity="0.21"/>
+<circle cx="1241" cy="158" r="1.0" fill="#dce9f0" opacity="0.55"/>
+<circle cx="348" cy="241" r="0.7" fill="#dce9f0" opacity="0.34"/>
+<circle cx="1141" cy="109" r="0.7" fill="#dce9f0" opacity="0.3"/>
+<circle cx="146" cy="230" r="0.6" fill="#dce9f0" opacity="0.35"/>
+<circle cx="107" cy="45" r="0.7" fill="#dce9f0" opacity="0.37"/>
+<circle cx="799" cy="126" r="1.0" fill="#dce9f0" opacity="0.38"/>
+<circle cx="1012" cy="158" r="0.8" fill="#dce9f0" opacity="0.52"/>
+<circle cx="455" cy="289" r="0.8" fill="#dce9f0" opacity="0.49"/>
+<circle cx="956" cy="83" r="0.8" fill="#dce9f0" opacity="0.18"/>
+<circle cx="655" cy="151" r="1.0" fill="#dce9f0" opacity="0.54"/>
+<circle cx="196" cy="282" r="0.6" fill="#dce9f0" opacity="0.43"/>
+<circle cx="885" cy="254" r="1.0" fill="#dce9f0" opacity="0.16"/>
+<circle cx="898" cy="178" r="0.8" fill="#dce9f0" opacity="0.18"/>
+<circle cx="1407" cy="231" r="1.0" fill="#dce9f0" opacity="0.26"/>
+<circle cx="255" cy="211" r="0.8" fill="#dce9f0" opacity="0.52"/>
+<circle cx="877" cy="215" r="0.8" fill="#dce9f0" opacity="0.32"/>
+<circle cx="199" cy="188" r="0.7" fill="#dce9f0" opacity="0.43"/>
+<circle cx="621" cy="164" r="0.8" fill="#dce9f0" opacity="0.5"/>
+<circle cx="1286" cy="193" r="0.6" fill="#dce9f0" opacity="0.19"/>
+<circle cx="846" cy="212" r="0.8" fill="#dce9f0" opacity="0.43"/>
+<circle cx="939" cy="162" r="0.7" fill="#dce9f0" opacity="0.4"/>
+<circle cx="998" cy="8" r="0.7" fill="#dce9f0" opacity="0.27"/>
+<circle cx="1160" cy="116" r="0.6" fill="#dce9f0" opacity="0.26"/>
+<circle cx="593" cy="163" r="0.7" fill="#dce9f0" opacity="0.53"/>
+<circle cx="977" cy="28" r="1.0" fill="#dce9f0" opacity="0.39"/>
+<circle cx="125" cy="239" r="0.7" fill="#dce9f0" opacity="0.15"/>
+<circle cx="1303" cy="56" r="0.8" fill="#dce9f0" opacity="0.22"/>
+<circle cx="900" cy="65" r="0.8" fill="#dce9f0" opacity="0.26"/>
+<circle cx="817" cy="255" r="1.0" fill="#dce9f0" opacity="0.47"/>
+<circle cx="162" cy="188" r="0.8" fill="#dce9f0" opacity="0.2"/>
+<circle cx="229" cy="57" r="0.6" fill="#dce9f0" opacity="0.22"/>
+<circle cx="850" cy="54" r="0.7" fill="#dce9f0" opacity="0.2"/>
+<g id="h48moon" opacity=".55"><circle cx="700" cy="132" r="25" fill="#dbe7ec" opacity=".20" filter="url(#b8)"/><path d="M712,112 A25,25 0 1 0 712,156 A20,20 0 1 1 712,112 Z" fill="#dbe7ec" opacity=".55"/></g>
+<ellipse cx="1130" cy="598" rx="430" ry="150" fill="url(#g48dusk)"/>
+<path d="M0,612 L0,540 L70,520 L140,538 L215,498 L275,524 L350,486 L420,522 L505,505 L575,540 L645,516 L706,544 L760,528 L820,552 L880,535 L940,556 L1000,532 L1060,552 L1120,520 L1180,548 L1250,522 L1320,548 L1380,512 L1440,536 L1440,650 L0,650 Z" fill="#152633" opacity=".92"/>
+<g fill="#8fa9b8" opacity=".30"><path d="M350,486 L328,512 L346,506 L356,516 L368,504 L378,512 Z"/><path d="M215,498 L198,518 L214,512 L222,520 L236,510 Z"/><path d="M1120,520 L1104,540 L1120,534 L1130,542 L1142,532 Z"/><path d="M1380,512 L1362,532 L1380,526 L1390,534 L1402,524 Z"/><path d="M760,528 L744,546 L760,540 L770,548 L782,538 Z"/></g>
+<path d="M0,640 L0,568 L90,548 L180,572 L270,552 L370,582 L460,566 L560,596 L660,580 L760,604 L880,592 L1010,610 L1140,600 L1280,612 L1440,600 L1440,680 L0,680 Z" fill="#0c1822" opacity=".95"/>
+<path d="M0,628 C240,614 470,610 720,614 C980,618 1200,606 1440,600 L1440,900 L0,900 Z" fill="url(#g48snow)"/>
+<path d="M0,668 C260,652 470,664 700,674 C960,686 1200,668 1440,660 L1440,700 C1180,712 920,716 700,706 C460,696 220,692 0,706 Z" fill="#3e5566" opacity=".30" filter="url(#b14)"/>
+<path d="M340,760 C620,742 900,744 1160,760 C1300,768 1400,760 1440,756 L1440,820 C1200,806 900,800 640,808 C500,812 420,806 340,796 Z" fill="#2c4354" opacity=".26" filter="url(#b22)"/>
+<g id="h48house">
+<rect x="1090" y="572" width="126" height="68" fill="#1c242b"/>
+<rect x="1192" y="540" width="13" height="40" fill="#2b2520"/>
+<rect x="1188" y="534" width="21" height="9" fill="#d7e3e9"/>
+<path d="M1054,578 L1140,518 L1228,578 L1215,588 L1140,537 L1067,588 Z" fill="url(#g48roof)"/>
+<path d="M1067,588 L1215,588 L1212,595 L1070,595 Z" fill="#0a1015" opacity=".8"/>
+<path d="M1054,578 L1140,518 L1228,578" fill="none" stroke="#eef4f6" stroke-width="1.6" opacity=".55"/>
+<rect x="1122" y="588" width="32" height="38" fill="#0e1418"/>
+<rect x="1125" y="591" width="12" height="15" fill="#f3c37b"/>
+<rect x="1139" y="591" width="12" height="15" fill="#f3c37b"/>
+<rect x="1125" y="608" width="12" height="15" fill="#e2a860"/>
+<rect x="1139" y="608" width="12" height="15" fill="#e2a860"/>
+<path d="M1138,591 L1138,623 M1125,604 L1151,604" stroke="#2a1d12" stroke-width="2"/>
+<rect x="1166" y="598" width="24" height="30" fill="#12181d"/>
+<path d="M1166,598 L1190,598" stroke="#5a4a3a" stroke-width="2"/>
+<circle cx="1172" cy="613" r="1.4" fill="#d8b37a" opacity=".8"/>
+<rect x="1084" y="630" width="138" height="12" fill="#d6e2e8" opacity=".55" filter="url(#b1)"/>
+</g>
+<ellipse cx="1138" cy="606" rx="64" ry="54" fill="url(#g48warm)" opacity=".85"/>
+<ellipse cx="1152" cy="668" rx="170" ry="46" fill="#e7a768" opacity=".26" filter="url(#b22)"/>
+<g opacity=".22" filter="url(#b8)"><ellipse cx="1198" cy="512" rx="11" ry="8" fill="#c7d4da"/><ellipse cx="1210" cy="490" rx="16" ry="10" fill="#b9c8d0"/><ellipse cx="1204" cy="464" rx="22" ry="12" fill="#aebec7"/></g>
+<g id="h48horse" transform="translate(846,752) scale(1.3)">
+<ellipse cx="60" cy="6" rx="92" ry="12" fill="#0a1016" opacity=".42" filter="url(#b8)"/>
+<path d="M-2,-30 L-12,6 L-3,8 L10,-30 Z M24,-28 L22,6 L31,6 L38,-28 Z" fill="#17110d"/>
+<path d="M88,-30 L96,6 L105,6 L106,-30 Z M112,-32 L126,4 L135,4 L128,-32 Z" fill="#17110d"/>
+<path d="M-6,-116 C2,-132 30,-138 62,-136 C92,-134 116,-126 128,-108 C138,-92 138,-70 132,-52 C126,-32 112,-20 96,-16 L14,-18 C0,-32 -8,-62 -10,-86 Z" fill="url(#g48horse)"/>
+<path d="M130,-108 C148,-100 156,-72 154,-44 C153,-28 148,-14 140,-6 C145,-28 144,-56 138,-76 C134,-90 126,-100 120,-104 Z" fill="#17110d"/>
+<path d="M-4,-118 C-18,-138 -34,-166 -44,-196 L-18,-206 C-4,-180 16,-152 36,-132 Z" fill="url(#g48horse)"/>
+<path d="M-44,-198 C-56,-206 -72,-204 -86,-194 C-94,-188 -98,-178 -90,-172 C-80,-166 -62,-166 -46,-174 C-38,-178 -34,-186 -34,-194 Z" fill="#2b211a"/>
+<path d="M-46,-203 L-48,-220 L-36,-207 Z M-34,-205 L-30,-222 L-21,-206 Z" fill="#2b211a"/>
+<path d="M-42,-204 C-26,-188 -6,-162 10,-135 L-2,-131 C-18,-156 -36,-182 -50,-196 Z" fill="#120d0a"/>
+<path d="M-6,-112 C2,-130 30,-137 62,-136 C92,-135 116,-126 127,-108" fill="none" stroke="#d7e5ec" stroke-width="2.1" opacity=".36"/>
+<path d="M-2,-122 C-16,-142 -32,-168 -42,-196" fill="none" stroke="#d7e5ec" stroke-width="1.7" opacity=".28"/>
+<path d="M-44,-199 C-56,-206 -71,-204 -85,-195" fill="none" stroke="#e6d2b4" stroke-width="1.4" opacity=".26"/>
+<circle cx="-58" cy="-193" r="1.6" fill="#e8c98e" opacity=".75"/>
+<ellipse cx="-104" cy="-176" rx="15" ry="8" fill="#e3eef3" opacity=".15" filter="url(#b4)"/>
+<path d="M70,-136 C86,-136 104,-130 118,-120" fill="none" stroke="#eef4f6" stroke-width="3.2" opacity=".42" filter="url(#b1)"/>
+</g>
+<g id="h48fence">
+<path d="M683,741.16 L684,637.16 L696,637.16 L697,741.16 Z" fill="#231f1b"/><path d="M683,641.16 L697,641.16" stroke="#c7d6de" stroke-width="7" opacity=".85"/><path d="M684,637.16 L684,741.16" stroke="#dbe7ec" stroke-width="1.6" opacity=".35"/><ellipse cx="690" cy="745.16" rx="16" ry="4" fill="#0b1116" opacity=".35" filter="url(#b4)"/>
+<path d="M758,739.06 L759,635.06 L771,635.06 L772,739.06 Z" fill="#231f1b"/><path d="M758,639.06 L772,639.06" stroke="#c7d6de" stroke-width="7" opacity=".85"/><path d="M759,635.06 L759,739.06" stroke="#dbe7ec" stroke-width="1.6" opacity=".35"/><ellipse cx="765" cy="743.06" rx="16" ry="4" fill="#0b1116" opacity=".35" filter="url(#b4)"/>
+<path d="M833,736.96 L834,632.96 L846,632.96 L847,736.96 Z" fill="#231f1b"/><path d="M833,636.96 L847,636.96" stroke="#c7d6de" stroke-width="7" opacity=".85"/><path d="M834,632.96 L834,736.96" stroke="#dbe7ec" stroke-width="1.6" opacity=".35"/><ellipse cx="840" cy="740.96" rx="16" ry="4" fill="#0b1116" opacity=".35" filter="url(#b4)"/>
+<path d="M908,734.86 L909,630.86 L921,630.86 L922,734.86 Z" fill="#231f1b"/><path d="M908,634.86 L922,634.86" stroke="#c7d6de" stroke-width="7" opacity=".85"/><path d="M909,630.86 L909,734.86" stroke="#dbe7ec" stroke-width="1.6" opacity=".35"/><ellipse cx="915" cy="738.86" rx="16" ry="4" fill="#0b1116" opacity=".35" filter="url(#b4)"/>
+<path d="M983,732.76 L984,628.76 L996,628.76 L997,732.76 Z" fill="#231f1b"/><path d="M983,632.76 L997,632.76" stroke="#c7d6de" stroke-width="7" opacity=".85"/><path d="M984,628.76 L984,732.76" stroke="#dbe7ec" stroke-width="1.6" opacity=".35"/><ellipse cx="990" cy="736.76" rx="16" ry="4" fill="#0b1116" opacity=".35" filter="url(#b4)"/>
+<path d="M1058,730.66 L1059,626.66 L1071,626.66 L1072,730.66 Z" fill="#231f1b"/><path d="M1058,630.66 L1072,630.66" stroke="#c7d6de" stroke-width="7" opacity=".85"/><path d="M1059,626.66 L1059,730.66" stroke="#dbe7ec" stroke-width="1.6" opacity=".35"/><ellipse cx="1065" cy="734.66" rx="16" ry="4" fill="#0b1116" opacity=".35" filter="url(#b4)"/>
+<path d="M1133,728.56 L1134,624.56 L1146,624.56 L1147,728.56 Z" fill="#231f1b"/><path d="M1133,628.56 L1147,628.56" stroke="#c7d6de" stroke-width="7" opacity=".85"/><path d="M1134,624.56 L1134,728.56" stroke="#dbe7ec" stroke-width="1.6" opacity=".35"/><ellipse cx="1140" cy="732.56" rx="16" ry="4" fill="#0b1116" opacity=".35" filter="url(#b4)"/>
+<path d="M1208,726.46 L1209,622.46 L1221,622.46 L1222,726.46 Z" fill="#231f1b"/><path d="M1208,626.46 L1222,626.46" stroke="#c7d6de" stroke-width="7" opacity=".85"/><path d="M1209,622.46 L1209,726.46" stroke="#dbe7ec" stroke-width="1.6" opacity=".35"/><ellipse cx="1215" cy="730.46" rx="16" ry="4" fill="#0b1116" opacity=".35" filter="url(#b4)"/>
+<path d="M1283,724.36 L1284,620.36 L1296,620.36 L1297,724.36 Z" fill="#231f1b"/><path d="M1283,624.36 L1297,624.36" stroke="#c7d6de" stroke-width="7" opacity=".85"/><path d="M1284,620.36 L1284,724.36" stroke="#dbe7ec" stroke-width="1.6" opacity=".35"/><ellipse cx="1290" cy="728.36" rx="16" ry="4" fill="#0b1116" opacity=".35" filter="url(#b4)"/>
+<path d="M1358,722.26 L1359,618.26 L1371,618.26 L1372,722.26 Z" fill="#231f1b"/><path d="M1358,622.26 L1372,622.26" stroke="#c7d6de" stroke-width="7" opacity=".85"/><path d="M1359,618.26 L1359,722.26" stroke="#dbe7ec" stroke-width="1.6" opacity=".35"/><ellipse cx="1365" cy="726.26" rx="16" ry="4" fill="#0b1116" opacity=".35" filter="url(#b4)"/>
+<path d="M1433,720.16 L1434,616.16 L1446,616.16 L1447,720.16 Z" fill="#231f1b"/><path d="M1433,620.16 L1447,620.16" stroke="#c7d6de" stroke-width="7" opacity=".85"/><path d="M1434,616.16 L1434,720.16" stroke="#dbe7ec" stroke-width="1.6" opacity=".35"/><ellipse cx="1440" cy="724.16" rx="16" ry="4" fill="#0b1116" opacity=".35" filter="url(#b4)"/>
+<path d="M690,668 L1440,648" stroke="#231f1b" stroke-width="11"/>
+<path d="M690,668 L1440,648" stroke="#c7d6de" stroke-width="4.6" opacity=".62" />
+<path d="M690,712 L1440,690" stroke="#231f1b" stroke-width="11"/>
+<path d="M690,712 L1440,690" stroke="#c7d6de" stroke-width="4.2" opacity=".52" />
+<path d="M700,662 L820,659 M980,654 L1090,651 M1210,648 L1330,645" stroke="#eef5f8" stroke-width="2.4" opacity=".42"/>
+</g>
+<path d="M660,748 C800,738 980,744 1120,738 C1260,732 1370,734 1440,730 L1440,760 C1280,764 1080,762 900,766 C800,768 720,764 660,758 Z" fill="#cfdde5" opacity=".30" filter="url(#b8)"/>
+<g id="h48plane" transform="translate(1204,284) rotate(-6)" opacity=".78">
+<path d="M-42,4 L20,2 L36,-2 L50,-2 L52,2 L24,10 L-30,10 Z" fill="#c8d6dd"/>
+<path d="M-10,-1 L8,-1 L4,-30 L-4,-30 Z" fill="#b6c7d0"/>
+<path d="M-2,-28 L2,-28 L2,-40 L-2,-40 Z" fill="#c8d6dd"/>
+<path d="M-36,4 L-48,-12 L-41,-14 L-28,4 Z" fill="#aebfc9"/>
+<path d="M-2,3 L22,3 L20,7 L-4,7 Z" fill="#8fa5b2" opacity=".7"/>
+<path d="M8,2 L16,2 L16,-2 L8,-2 Z" fill="#0e1a22" opacity=".8"/>
+<circle cx="50" cy="1" r="1.9" fill="#e8826a"/>
+<path d="M-56,5 L-180,18" stroke="#dce9f0" stroke-width="2.2" opacity=".10" filter="url(#b4)"/>
+</g>
+<g id="h48pines" fill="#040a0f">
+<path d="M54,742 L40,660 L10,664 L36,618 L16,620 L44,566 L34,566 L62,512 L90,566 L80,566 L108,620 L88,618 L114,664 L84,660 L70,742 Z"/>
+<path d="M170,732 L158,668 L132,670 L156,632 L140,632 L168,584 L196,632 L180,632 L204,670 L178,668 L166,732 Z" opacity=".92"/>
+<path d="M-10,720 L-20,640 L-46,644 L-22,600 L-36,600 L-8,548 L20,600 L6,600 L32,644 L6,640 L-4,720 Z" opacity=".85"/>
+</g>
+<g stroke="#c9d8e0" stroke-width="3" opacity=".38" fill="none"><path d="M46,572 L62,540 L78,572"/><path d="M28,622 L44,598 L60,622"/><path d="M160,612 L168,594 L176,612"/></g>
+<g>
+<circle cx="334" cy="156" r="0.8" fill="#eaf3f7" opacity="0.39"/>
+<circle cx="451" cy="83" r="1.2" fill="#eaf3f7" opacity="0.39"/>
+<circle cx="1071" cy="379" r="1.2" fill="#eaf3f7" opacity="0.07"/>
+<circle cx="606" cy="443" r="0.8" fill="#eaf3f7" opacity="0.12"/>
+<circle cx="764" cy="640" r="1.9" fill="#eaf3f7" opacity="0.27"/>
+<circle cx="359" cy="346" r="1.5" fill="#eaf3f7" opacity="0.3"/>
+<circle cx="1264" cy="621" r="2.4" fill="#eaf3f7" opacity="0.23"/>
+<circle cx="1120" cy="1" r="1.5" fill="#eaf3f7" opacity="0.36"/>
+<circle cx="117" cy="782" r="1.2" fill="#eaf3f7" opacity="0.24"/>
+<circle cx="419" cy="704" r="2.4" fill="#eaf3f7" opacity="0.27"/>
+<circle cx="1102" cy="111" r="1.9" fill="#eaf3f7" opacity="0.13"/>
+<circle cx="209" cy="480" r="1.2" fill="#eaf3f7" opacity="0.15"/>
+<circle cx="1139" cy="236" r="1.9" fill="#eaf3f7" opacity="0.13"/>
+<circle cx="344" cy="515" r="1" fill="#eaf3f7" opacity="0.18"/>
+<circle cx="204" cy="83" r="2.4" fill="#eaf3f7" opacity="0.28"/>
+<circle cx="623" cy="465" r="0.8" fill="#eaf3f7" opacity="0.35"/>
+<circle cx="1215" cy="308" r="2.4" fill="#eaf3f7" opacity="0.12"/>
+<circle cx="260" cy="799" r="1.5" fill="#eaf3f7" opacity="0.24"/>
+<circle cx="40" cy="240" r="0.8" fill="#eaf3f7" opacity="0.17"/>
+<circle cx="560" cy="132" r="1" fill="#eaf3f7" opacity="0.21"/>
+<circle cx="1063" cy="376" r="1" fill="#eaf3f7" opacity="0.24"/>
+<circle cx="565" cy="509" r="2.4" fill="#eaf3f7" opacity="0.13"/>
+<circle cx="491" cy="872" r="1" fill="#eaf3f7" opacity="0.16"/>
+<circle cx="305" cy="724" r="0.8" fill="#eaf3f7" opacity="0.22"/>
+<circle cx="1003" cy="821" r="1.5" fill="#eaf3f7" opacity="0.27"/>
+<circle cx="790" cy="867" r="1" fill="#eaf3f7" opacity="0.19"/>
+<circle cx="363" cy="112" r="1.2" fill="#eaf3f7" opacity="0.19"/>
+<circle cx="293" cy="274" r="0.8" fill="#eaf3f7" opacity="0.25"/>
+<circle cx="362" cy="132" r="1" fill="#eaf3f7" opacity="0.26"/>
+<circle cx="713" cy="447" r="2.4" fill="#eaf3f7" opacity="0.25"/>
+<circle cx="837" cy="188" r="1.5" fill="#eaf3f7" opacity="0.19"/>
+<circle cx="1012" cy="758" r="1.2" fill="#eaf3f7" opacity="0.25"/>
+<circle cx="1248" cy="211" r="1.2" fill="#eaf3f7" opacity="0.29"/>
+<circle cx="1103" cy="622" r="1.5" fill="#eaf3f7" opacity="0.13"/>
+<circle cx="212" cy="220" r="1.5" fill="#eaf3f7" opacity="0.38"/>
+<circle cx="155" cy="715" r="2.4" fill="#eaf3f7" opacity="0.27"/>
+<circle cx="216" cy="785" r="1" fill="#eaf3f7" opacity="0.36"/>
+<circle cx="913" cy="717" r="1.2" fill="#eaf3f7" opacity="0.15"/>
+<circle cx="795" cy="547" r="1.2" fill="#eaf3f7" opacity="0.27"/>
+<circle cx="767" cy="671" r="0.8" fill="#eaf3f7" opacity="0.08"/>
+<circle cx="1380" cy="351" r="1.2" fill="#eaf3f7" opacity="0.11"/>
+<circle cx="1048" cy="39" r="0.8" fill="#eaf3f7" opacity="0.08"/>
+<circle cx="815" cy="615" r="2.4" fill="#eaf3f7" opacity="0.21"/>
+<circle cx="1318" cy="429" r="1.5" fill="#eaf3f7" opacity="0.12"/>
+<circle cx="39" cy="697" r="1" fill="#eaf3f7" opacity="0.17"/>
+<circle cx="1385" cy="1" r="2.4" fill="#eaf3f7" opacity="0.31"/>
+<circle cx="898" cy="67" r="2.4" fill="#eaf3f7" opacity="0.12"/>
+<circle cx="598" cy="179" r="1.9" fill="#eaf3f7" opacity="0.22"/>
+<circle cx="699" cy="490" r="0.8" fill="#eaf3f7" opacity="0.23"/>
+<circle cx="1284" cy="363" r="1.9" fill="#eaf3f7" opacity="0.09"/>
+<circle cx="1061" cy="695" r="0.8" fill="#eaf3f7" opacity="0.18"/>
+<circle cx="948" cy="458" r="2.4" fill="#eaf3f7" opacity="0.25"/>
+<circle cx="39" cy="766" r="1.2" fill="#eaf3f7" opacity="0.11"/>
+<circle cx="1364" cy="512" r="1" fill="#eaf3f7" opacity="0.34"/>
+<circle cx="991" cy="145" r="0.8" fill="#eaf3f7" opacity="0.26"/>
+<circle cx="564" cy="186" r="1.5" fill="#eaf3f7" opacity="0.08"/>
+<circle cx="649" cy="866" r="1.9" fill="#eaf3f7" opacity="0.19"/>
+<circle cx="437" cy="528" r="1" fill="#eaf3f7" opacity="0.3"/>
+<circle cx="761" cy="14" r="0.8" fill="#eaf3f7" opacity="0.36"/>
+<circle cx="235" cy="752" r="2.4" fill="#eaf3f7" opacity="0.31"/>
+<circle cx="989" cy="203" r="1" fill="#eaf3f7" opacity="0.25"/>
+<circle cx="1203" cy="414" r="1.5" fill="#eaf3f7" opacity="0.34"/>
+<circle cx="1080" cy="687" r="0.8" fill="#eaf3f7" opacity="0.23"/>
+<circle cx="465" cy="163" r="1.2" fill="#eaf3f7" opacity="0.23"/>
+<circle cx="787" cy="253" r="0.8" fill="#eaf3f7" opacity="0.16"/>
+<circle cx="652" cy="25" r="1.2" fill="#eaf3f7" opacity="0.34"/>
+<circle cx="466" cy="615" r="1.5" fill="#eaf3f7" opacity="0.19"/>
+<circle cx="456" cy="839" r="1.5" fill="#eaf3f7" opacity="0.25"/>
+<circle cx="977" cy="197" r="1.2" fill="#eaf3f7" opacity="0.22"/>
+<circle cx="253" cy="691" r="0.8" fill="#eaf3f7" opacity="0.33"/>
+</g>
+<circle cx="1322" cy="173" r="7" fill="#eef5f8" opacity=".10" filter="url(#b4)"/>
+<circle cx="1427" cy="328" r="6" fill="#eef5f8" opacity=".10" filter="url(#b4)"/>
+<circle cx="883" cy="125" r="5" fill="#eef5f8" opacity=".10" filter="url(#b4)"/>
+<circle cx="1178" cy="290" r="7" fill="#eef5f8" opacity=".10" filter="url(#b4)"/>
+<circle cx="704" cy="506" r="6" fill="#eef5f8" opacity=".10" filter="url(#b4)"/>
+<circle cx="1203" cy="246" r="4" fill="#eef5f8" opacity=".10" filter="url(#b4)"/>
+<circle cx="1307" cy="318" r="6" fill="#eef5f8" opacity=".10" filter="url(#b4)"/>
+<circle cx="1208" cy="383" r="7" fill="#eef5f8" opacity=".10" filter="url(#b4)"/>
+<circle cx="730" cy="231" r="5" fill="#eef5f8" opacity=".10" filter="url(#b4)"/>
+<ellipse cx="40" cy="900" rx="480" ry="150" fill="#03070b" opacity=".72" filter="url(#b34)"/>
+<ellipse cx="1420" cy="900" rx="300" ry="120" fill="#03070b" opacity=".55" filter="url(#b34)"/>
+</svg>
+<div class="hero-scrim"></div>
+
+<div class="hero-in">
+  <span class="notice"><span class="dot"></span>本篇不含结局与最后一幕 · 剧情只写到中段的转折</span>
+  <div class="eyebrow"><i></i>Japanese Cinema · No.48</div>
+  <h1>追捕</h1>
+  <p class="latin">君よ憤怒の河を渉れ</p>
+  <p class="latin">MANHUNT · 151 MIN · 1976</p>
+  <p class="hero-sub">东京地方检察厅。一个办别人案子的检察官，某天发现卷宗上被告那一栏，换成了自己的名字：盗窃、抢劫、强奸。两个证人，一份口供，还有在他家里「找到」的物证。
+    <em>他跑了。从那一刻起，整个日本列岛都是他的现场——而追他的人，是警察。</em></p>
+  <div class="chips">
+    <span class="chip"><b>1976</b> · 151 分钟</span>
+    <span class="chip">佐藤纯弥</span>
+    <span class="chip">高仓健・中野良子・原田芳雄</span>
+    <span class="chip">豆瓣 <b>8.2</b></span>
+    <span class="chip">旬报年度 <b>第 18 位</b></span>
+    <span class="chip">日本配给 <b>2.4 亿日元</b></span>
+  </div>
+</div>
+<div class="scroll-hint">SCROLL<span></span></div>
+</header>
+
+<main>
+
+<section class="sec wrap">
+  <div class="sec-head reveal">
+    <span class="no">01</span>
+    <h2>先说清楚</h2>
+    <p class="kicker">Before Anything</p>
+  </div>
+  <div class="ednote reveal">
+    <div class="k">EDITOR'S NOTE</div>
+    <p>这是这个专题的第四十八期。前四十七期里，主角有入殓师、车夫、拳手、教师、女佣、四个坐在同一张桌子上的女人——但还没有一个<strong>被通缉的人</strong>。这一期第一次把镜头交给一个逃犯；而且是一个本来负责抓人的逃犯。</p>
+    <p>选它的第一个理由，是同一部电影在三个地方有三种完全不同的命。日本：1976 年 2 月上映，配给收入约 2.4 亿日元，常见资料所列制作费却是 5 亿；《电影旬报》年度日本电影第 18 位，影片本体没有拿到主要奖项。豆瓣：8.2，33,280 人。IMDb：6.7，721 票。三个分母、三个分数、三种记忆。</p>
+    <p>第二个理由，是它在中国。1978 年 10 月 26 日，第一届日本电影周在北京开幕，北京、上海等七城（另有八城口径）展映了《追捕》《望乡》《狐狸的故事》三部。上译厂的国语配音版，让「杜丘」「真由美」「矢村」成了整整一代人嘴边的名字。此后四十多年，关于它在中国到底有多少人次看过，说法从 1 亿到 9 亿——没有一个是官方统计，本页不挑一个当答案。</p>
+    <p>数字摆在这里：豆瓣 8.2（33,280 人，四星以上 81.7%），IMDb 6.7（721 票），烂番茄与 Metacritic 均未收录该片的影评人汇总。也提前说一句：本页写到杜丘飞回本州为止，不写结局，不写最后一幕。</p>
+  </div>
+
+  <div class="intro">
+    <div class="lede reveal">
+      <p>东京，地检。杜丘冬人（高仓健）是这里的检察官。</p>
+      <p>他最近放不下一件已经结了的案子：议员朝仓从一家高层酒店的窗口掉下去，警方的结论是自杀。杜丘去过现场，也读过笔录。他不信。可不信归不信，案子没有被重开。</p>
+      <p>然后是那天早上。一个女人来到警局，说自己被一个男人偷了东西、抢了钱、强暴了。她叫水泽惠子。另一个男人出面作证，说自己看见过。他叫寺田俊明。两个人指认的是同一个名字：杜丘冬人。</p>
+      <p>更麻烦的是——据指控，被抢走的东西，后来在杜丘家里被找到了。一个检察官，被两个陌生人指认，物证齐了。他的上级、检察长伊藤守（池部良）签了字；警视厅搜查一科的矢村警部（原田芳雄）带人来找他。</p>
+      <p>杜丘没有穿上外套跟他们走。他从窗口翻了出去，跑了。</p>
+      <p>两条线同时开始：矢村带着通缉令，一路追；杜丘顺着水泽惠子留下的住址，去了石川县。</p>
+      <p>他到的时候晚了一步。她死在屋里，身体还是温的。邻居只看见一个陌生男人从她家门口离开——于是通缉令上又多了一条：杀人嫌疑。</p>
+      <p>杜丘在她的遗物里翻到一张照片。照片上，她和一个男人站在一起。那个男人，就是指认他的寺田俊明。</p>
+      <p>线索指向北海道日高。一个牧场连着一条泥路的小镇，寺田——真名横路敬二（田中邦卫）——的老家。警察先到了，在屋子四周埋伏好，等他推门。</p>
+      <p>他从后窗出去，钻进了林子。</p>
+      <p>林子里，他先拆掉一根连着猎枪的绊线，又用那根绊线，赶走了一头正扒着树干的熊——树上躲着一个姑娘。熊回头追他，把他逼下崖，他摔进了河里。</p>
+      <p>再睁眼，是在牧场主远波善纪（大泷秀治）的家里。那个姑娘叫远波真由美（中野良子），是这家的女儿。她给他换了衣服，端来热汤，没有问名字。问了，他也没有说。</p>
+      <p>后来，矢村也追到了这一带。他在林子里被同一头熊抓伤，杜丘用一根烧着的树枝替他烧合了伤口。两个人坐在破棚屋里烤火：一个是要抓人的警察，一个是要跑的人。矢村说，伤好了还是铐你。</p>
+      <p>真由美的父亲没有把女儿交出去。他给了杜丘一架塞斯纳 172，和一条往南的路。</p>
+      <p>杜丘驾着那架小飞机，飞过津轻海峡，回到本州。</p>
+      <p class="stop">剧情写到这里为止。他回东京以后查到了什么、朝仓议员那个晚上为什么会从窗口掉下去、两个指认他的人后来怎样——本页一个字都不写。</p>
+    </div>
+
+    <aside class="glance reveal">
+      <h3>At a Glance</h3>
+      <dl>
+        <div><dt>片长</dt><dd><b>151 分钟</b><small>2 小时 31 分 · 彩色 · CinemaScope</small></dd></div>
+        <div><dt>监督</dt><dd>佐藤纯弥<small>1932–2019 · 东京</small></dd></div>
+        <div><dt>原作</dt><dd>西村寿行<small>《君よ憤怒の河を渉れ》1974 · 德间书店</small></dd></div>
+        <div><dt>脚本</dt><dd>田坂启<small>与佐藤纯弥共同执笔</small></dd></div>
+        <div><dt>主演</dt><dd>高仓健・中野良子<small>原田芳雄・西村晃・田中邦卫</small></dd></div>
+        <div><dt>评分</dt><dd>豆瓣 <b>8.2</b> / IMDb 6.7<small>33,280 人 比 721 票</small></dd></div>
+      </dl>
+    </aside>
+  </div>
+
+  <div class="acts reveal">
+    <div class="act">
+      <div class="t">First</div>
+      <h4>一张通缉令</h4>
+      <p>一个检察官，两个证人，一份在他家里「找到」的物证。没有喊冤，也没有等开庭——他从窗口翻出去，直接开始了逃亡。<b>在这里，逃跑本身就是一种回答。</b></p>
+    </div>
+    <div class="act">
+      <div class="t">Second</div>
+      <h4>北海道</h4>
+      <p>石川的晚一步，日高的埋伏，林子里的熊，和一个把他捡回家的姑娘。这一段最像冒险小说：逃亡、救人、被救、烧伤口、一架小飞机。<b>它把追他的人，和被他救过的人，放进了同一间棚屋。</b></p>
+    </div>
+    <div class="act">
+      <div class="t">Third</div>
+      <h4>回到东京</h4>
+      <p>飞机越过津轻海峡，不是结束，是把问题带回去：石川那个女人为什么会死，日高那个名字为什么会出现在证词里。东京的街越挤，能帮他的人越少；<b>后半程，他只能自己走进去。</b></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap">
+  <div class="sec-head reveal">
+    <span class="no">02</span>
+    <h2>一张空衣架</h2>
+    <p class="kicker">Concept Poster</p>
+  </div>
+  <div class="poster-grid">
+    <div class="reveal">
+      <div class="poster-frame">
+<svg class="poster-svg" viewBox="0 0 640 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="概念海报：一件立领卡其色风衣挂在空衣架上，腰带上挂着一副手铐，衣服里没有人">
+<defs>
+<linearGradient id="p48wall" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#15120d"/><stop offset=".45" stop-color="#0c0c0c"/><stop offset="1" stop-color="#060708"/></linearGradient>
+<radialGradient id="p48pool" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f2c98f" stop-opacity=".20"/><stop offset=".42" stop-color="#a97d4d" stop-opacity=".09"/><stop offset="1" stop-color="#4a3520" stop-opacity="0"/></radialGradient>
+<linearGradient id="p48coat" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#cdae7b"/><stop offset=".15" stop-color="#ae8f60"/><stop offset=".44" stop-color="#7d6540"/><stop offset=".76" stop-color="#4b3b26"/><stop offset="1" stop-color="#231b12"/></linearGradient>
+<linearGradient id="p48coatv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0cf" stop-opacity=".13"/><stop offset=".32" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".30"/></linearGradient>
+<linearGradient id="p48sleeve" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#bfa06e"/><stop offset=".45" stop-color="#8a7048"/><stop offset="1" stop-color="#3a2c1c"/></linearGradient>
+<linearGradient id="p48sleeveR" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7b643f"/><stop offset=".5" stop-color="#4e3d27"/><stop offset="1" stop-color="#241b11"/></linearGradient>
+<linearGradient id="p48steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f8f9"/><stop offset=".3" stop-color="#c3d0d4"/><stop offset=".62" stop-color="#7b8a90"/><stop offset=".85" stop-color="#5b6a70"/><stop offset="1" stop-color="#d3dde0"/></linearGradient>
+<linearGradient id="p48brass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6c48c"/><stop offset=".5" stop-color="#a37d4c"/><stop offset="1" stop-color="#5c4327"/></linearGradient>
+<filter id="p48b2" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="2"/></filter>
+<filter id="p48b4" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="4"/></filter>
+<filter id="p48b8" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="p48b22" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="22"/></filter>
+<filter id="p48b34" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="34"/></filter>
+</defs>
+<rect width="640" height="800" fill="#07080a"/>
+<rect width="640" height="800" fill="url(#p48wall)"/>
+<path d="M0,42 Q160,40 320,44 T640,44" stroke="#2a241c" stroke-width="1.1" opacity="0.14" fill="none"/>
+<path d="M0,106 Q160,104 320,107 T640,104" stroke="#2a241c" stroke-width="0.7" opacity="0.18" fill="none"/>
+<path d="M0,151 Q160,151 320,150 T640,149" stroke="#2a241c" stroke-width="1.1" opacity="0.18" fill="none"/>
+<path d="M0,222 Q160,220 320,223 T640,220" stroke="#2a241c" stroke-width="0.7" opacity="0.1" fill="none"/>
+<path d="M0,277 Q160,274 320,276 T640,277" stroke="#2a241c" stroke-width="1.1" opacity="0.1" fill="none"/>
+<path d="M0,326 Q160,323 320,328 T640,325" stroke="#2a241c" stroke-width="0.9" opacity="0.18" fill="none"/>
+<path d="M0,390 Q160,387 320,389 T640,389" stroke="#2a241c" stroke-width="0.9" opacity="0.18" fill="none"/>
+<path d="M0,438 Q160,439 320,438 T640,440" stroke="#2a241c" stroke-width="0.7" opacity="0.14" fill="none"/>
+<path d="M0,509 Q160,507 320,508 T640,509" stroke="#2a241c" stroke-width="1.1" opacity="0.14" fill="none"/>
+<path d="M0,554 Q160,553 320,552 T640,553" stroke="#2a241c" stroke-width="1.1" opacity="0.14" fill="none"/>
+<path d="M0,627 Q160,629 320,625 T640,630" stroke="#2a241c" stroke-width="0.7" opacity="0.1" fill="none"/>
+<path d="M0,674 Q160,673 320,675 T640,675" stroke="#2a241c" stroke-width="1.1" opacity="0.14" fill="none"/>
+<ellipse cx="366" cy="360" rx="330" ry="410" fill="url(#p48pool)"/>
+<ellipse cx="345" cy="330" rx="140" ry="180" fill="#e9b878" opacity=".055" filter="url(#p48b34)"/>
+<path d="M0,706 L640,704" stroke="#2c2419" stroke-width="1.6" opacity=".6"/>
+<rect x="0" y="706" width="640" height="94" fill="#050607" opacity=".72"/>
+<ellipse cx="368" cy="700" rx="190" ry="20" fill="#000" opacity=".6" filter="url(#p48b22)"/>
+<ellipse cx="20" cy="770" rx="300" ry="190" fill="#030405" opacity=".7" filter="url(#p48b34)"/>
+<ellipse cx="628" cy="40" rx="260" ry="180" fill="#030405" opacity=".62" filter="url(#p48b34)"/>
+<g id="p48hanger">
+<path d="M374,56 C374,40 396,40 396,56 C396,68 384,72 374,84" fill="none" stroke="#b08c5c" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M374,56 C374,44 388,42 393,50" fill="none" stroke="#f0d6a8" stroke-width="1.1" opacity=".55"/>
+<circle cx="374" cy="88" r="4.4" fill="#8c6b45"/>
+<path d="M374,96 C338,106 292,120 256,140 L260,150 L482,150 L486,140 C450,120 410,106 374,96 Z" fill="#5a4126"/>
+<path d="M374,96 C338,106 292,120 256,140" fill="none" stroke="#c9a26e" stroke-width="1.5" opacity=".5"/>
+<rect x="262" y="146" width="218" height="8" rx="3" fill="#352617"/>
+<path d="M270,147 L472,147" stroke="#a5825a" stroke-width="1" opacity=".35"/>
+</g>
+<path d="M292,150 C312,140 336,136 366,136 C402,136 430,140 452,152 L478,170 L492,340 L488,640 C454,652 414,656 372,656 C330,656 292,650 258,638 L246,336 L262,170 Z" fill="#000" opacity=".5" filter="url(#p48b8)" transform="translate(22,14)"/>
+<g id="p48sleeves">
+<path d="M280,168 C262,182 248,214 242,262 L222,514 C219,534 228,546 246,548 L276,550 C288,534 294,496 300,452 L310,296 C308,244 296,200 280,168 Z" fill="url(#p48sleeve)"/>
+<path d="M458,168 C476,182 490,214 496,262 L516,514 C519,534 510,546 492,548 L462,550 C450,534 444,496 438,452 L428,296 C430,244 442,200 458,168 Z" fill="url(#p48sleeveR)"/>
+<path d="M221,492 L298,494 L297,510 L219,508 Z" fill="#4b3a24"/>
+<path d="M222,494 L296,496" stroke="#d2b07d" stroke-width="1.2" opacity=".4"/>
+<rect x="272" y="492" width="17" height="20" rx="2.5" fill="none" stroke="url(#p48brass)" stroke-width="2.6"/>
+<path d="M280,494 L280,510" stroke="#e6c48c" stroke-width="1.2" opacity=".6"/>
+<path d="M517,492 L440,494 L441,510 L519,508 Z" fill="#392b1b"/>
+<path d="M516,494 L442,496" stroke="#a98b5e" stroke-width="1.2" opacity=".28"/>
+<rect x="450" y="492" width="17" height="20" rx="2.5" fill="none" stroke="url(#p48brass)" stroke-width="2.6"/>
+<path d="M280,168 C262,182 248,214 242,262 L222,512" fill="none" stroke="#f2d6a6" stroke-width="2.6" opacity=".5"/>
+<path d="M268,250 C258,320 250,410 246,500" fill="none" stroke="#3d2f1d" stroke-width="1.4" opacity=".4"/>
+<path d="M474,250 C484,320 492,410 496,500" fill="none" stroke="#14100a" stroke-width="1.6" opacity=".5"/>
+</g>
+<path d="M300,176 C308,220 310,268 310,300 L300,462 L292,620" fill="none" stroke="#191209" stroke-width="9" opacity=".85" filter="url(#p48b2)"/>
+<path d="M440,176 C432,220 430,268 430,300 L440,462 L448,620" fill="none" stroke="#0c0803" stroke-width="9" opacity=".85" filter="url(#p48b2)"/>
+<g id="p48torso">
+<path d="M292,156 C314,142 340,136 374,136 C408,136 432,142 452,156 L472,330 L472,624 C442,640 408,646 374,646 C340,646 306,640 274,624 L276,330 Z" fill="url(#p48coat)"/>
+<path d="M292,156 C314,142 340,136 374,136 C408,136 432,142 452,156 L472,330 L472,624 C442,640 408,646 374,646 C340,646 306,640 274,624 L276,330 Z" fill="url(#p48coatv)"/>
+<path d="M380,138 C410,139 434,145 452,156 L472,330 L472,624 C448,636 424,642 398,645 L398,330 Z" fill="#000" opacity=".18"/>
+<path d="M292,160 C288,280 286,470 290,622" fill="none" stroke="#3a2d1c" stroke-width="1.2" opacity=".4"/>
+<path d="M456,160 C460,280 462,470 458,622" fill="none" stroke="#1b140d" stroke-width="1.4" opacity=".5"/>
+<path d="M366,170 C356,310 356,480 366,640" fill="none" stroke="#2b2014" stroke-width="2" opacity=".6"/>
+<path d="M368,170 C358,310 358,480 368,640" fill="none" stroke="#e2c18d" stroke-width=".9" opacity=".2"/>
+<path d="M274,626 C306,640 340,646 374,646 C408,646 442,640 472,626" fill="none" stroke="#1b140d" stroke-width="2.4" opacity=".6"/>
+<path d="M280,634 C310,646 342,651 374,651 C406,651 438,646 468,634" fill="none" stroke="#000" stroke-width="4" opacity=".5" filter="url(#p48b2)"/>
+<path d="M292,500 L346,496 L346,514 L294,518 Z" fill="#46361f"/>
+<path d="M292,500 L346,496" stroke="#d6b887" stroke-width="1.1" opacity=".35"/>
+<path d="M293,518 L347,514" stroke="#1d150c" stroke-width="1.4" opacity=".55"/>
+<path d="M456,500 L402,496 L402,514 L454,518 Z" fill="#30251a"/>
+<path d="M456,500 L402,496" stroke="#a88a5e" stroke-width="1" opacity=".24"/>
+<path d="M455,518 L401,514" stroke="#0f0b07" stroke-width="1.4" opacity=".55"/>
+<path d="M318,158 C330,150 342,146 352,144 L360,180 L330,226 L306,180 Z" fill="#9c8056"/>
+<path d="M430,158 C418,150 406,146 396,144 L388,180 L418,226 L442,180 Z" fill="#6a5638"/>
+<path d="M352,144 L360,180 L330,226" fill="none" stroke="#dcbd8b" stroke-width="1.3" opacity=".36"/>
+<path d="M396,144 L388,180 L418,226" fill="none" stroke="#33261a" stroke-width="1.3" opacity=".55"/>
+<path d="M334,150 C334,118 344,100 368,96 L378,96 L392,96 C406,100 414,118 414,150 C400,164 380,170 374,170 C360,170 344,164 334,150 Z" fill="#060606"/>
+<path d="M340,120 C348,104 360,98 376,96 L390,96 C402,100 410,112 412,128 C400,118 386,112 372,112 C360,112 348,115 340,120 Z" fill="#000" opacity=".7"/>
+<path d="M334,152 C326,132 322,112 322,96 L352,94 C356,112 362,132 368,152 C356,158 344,158 334,152 Z" fill="#b69766"/>
+<path d="M414,152 C422,132 426,112 426,96 L396,94 C392,112 386,132 380,152 C392,158 404,158 414,152 Z" fill="#7d6644"/>
+<path d="M322,96 L352,94 C356,112 362,132 368,152" fill="none" stroke="#f4d9ab" stroke-width="1.8" opacity=".55"/>
+<path d="M426,96 L396,94 C392,112 386,132 380,152" fill="none" stroke="#2e2216" stroke-width="1.5" opacity=".6"/>
+<path d="M326,100 C326,118 330,136 336,150" fill="none" stroke="#e6c795" stroke-width="1" opacity=".35"/>
+<path d="M422,100 C422,118 418,136 412,150" fill="none" stroke="#1a130c" stroke-width="1.2" opacity=".5"/>
+<path d="M334,152 C346,162 360,168 374,169 C388,168 402,162 414,152" fill="none" stroke="#2a2014" stroke-width="2" opacity=".7"/>
+<circle cx="330" cy="238" r="8.4" fill="#1c150e"/>
+<circle cx="330" cy="238" r="8.4" fill="none" stroke="#b19263" stroke-width="1.3" opacity=".6"/>
+<path d="M325,233 A7,7 0 0 1 333,231.5" fill="none" stroke="#f0d4a4" stroke-width="1" opacity=".35"/>
+<circle cx="330" cy="238" r="2.3" fill="#070504"/>
+<circle cx="330" cy="238" r="1" fill="#b99868" opacity=".5"/>
+<circle cx="330" cy="290" r="8.4" fill="#1c150e"/>
+<circle cx="330" cy="290" r="8.4" fill="none" stroke="#b19263" stroke-width="1.3" opacity=".6"/>
+<path d="M325,285 A7,7 0 0 1 333,283.5" fill="none" stroke="#f0d4a4" stroke-width="1" opacity=".35"/>
+<circle cx="330" cy="290" r="2.3" fill="#070504"/>
+<circle cx="330" cy="290" r="1" fill="#b99868" opacity=".5"/>
+<circle cx="330" cy="452" r="8.4" fill="#1c150e"/>
+<circle cx="330" cy="452" r="8.4" fill="none" stroke="#b19263" stroke-width="1.3" opacity=".6"/>
+<path d="M325,447 A7,7 0 0 1 333,445.5" fill="none" stroke="#f0d4a4" stroke-width="1" opacity=".35"/>
+<circle cx="330" cy="452" r="2.3" fill="#070504"/>
+<circle cx="330" cy="452" r="1" fill="#b99868" opacity=".5"/>
+<circle cx="330" cy="504" r="8.4" fill="#1c150e"/>
+<circle cx="330" cy="504" r="8.4" fill="none" stroke="#b19263" stroke-width="1.3" opacity=".6"/>
+<path d="M325,499 A7,7 0 0 1 333,497.5" fill="none" stroke="#f0d4a4" stroke-width="1" opacity=".35"/>
+<circle cx="330" cy="504" r="2.3" fill="#070504"/>
+<circle cx="330" cy="504" r="1" fill="#b99868" opacity=".5"/>
+<circle cx="330" cy="556" r="8.4" fill="#1c150e"/>
+<circle cx="330" cy="556" r="8.4" fill="none" stroke="#b19263" stroke-width="1.3" opacity=".6"/>
+<path d="M325,551 A7,7 0 0 1 333,549.5" fill="none" stroke="#f0d4a4" stroke-width="1" opacity=".35"/>
+<circle cx="330" cy="556" r="2.3" fill="#070504"/>
+<circle cx="330" cy="556" r="1" fill="#b99868" opacity=".5"/>
+<circle cx="424" cy="238" r="8.4" fill="#1c150e"/>
+<circle cx="424" cy="238" r="8.4" fill="none" stroke="#b19263" stroke-width="1.3" opacity=".6"/>
+<path d="M419,233 A7,7 0 0 1 427,231.5" fill="none" stroke="#f0d4a4" stroke-width="1" opacity=".35"/>
+<circle cx="424" cy="238" r="2.3" fill="#070504"/>
+<circle cx="424" cy="238" r="1" fill="#b99868" opacity=".5"/>
+<circle cx="424" cy="290" r="8.4" fill="#1c150e"/>
+<circle cx="424" cy="290" r="8.4" fill="none" stroke="#b19263" stroke-width="1.3" opacity=".6"/>
+<path d="M419,285 A7,7 0 0 1 427,283.5" fill="none" stroke="#f0d4a4" stroke-width="1" opacity=".35"/>
+<circle cx="424" cy="290" r="2.3" fill="#070504"/>
+<circle cx="424" cy="290" r="1" fill="#b99868" opacity=".5"/>
+<circle cx="424" cy="452" r="8.4" fill="#1c150e"/>
+<circle cx="424" cy="452" r="8.4" fill="none" stroke="#b19263" stroke-width="1.3" opacity=".6"/>
+<path d="M419,447 A7,7 0 0 1 427,445.5" fill="none" stroke="#f0d4a4" stroke-width="1" opacity=".35"/>
+<circle cx="424" cy="452" r="2.3" fill="#070504"/>
+<circle cx="424" cy="452" r="1" fill="#b99868" opacity=".5"/>
+<circle cx="424" cy="504" r="8.4" fill="#1c150e"/>
+<circle cx="424" cy="504" r="8.4" fill="none" stroke="#b19263" stroke-width="1.3" opacity=".6"/>
+<path d="M419,499 A7,7 0 0 1 427,497.5" fill="none" stroke="#f0d4a4" stroke-width="1" opacity=".35"/>
+<circle cx="424" cy="504" r="2.3" fill="#070504"/>
+<circle cx="424" cy="504" r="1" fill="#b99868" opacity=".5"/>
+<circle cx="424" cy="556" r="8.4" fill="#1c150e"/>
+<circle cx="424" cy="556" r="8.4" fill="none" stroke="#b19263" stroke-width="1.3" opacity=".6"/>
+<path d="M419,551 A7,7 0 0 1 427,549.5" fill="none" stroke="#f0d4a4" stroke-width="1" opacity=".35"/>
+<circle cx="424" cy="556" r="2.3" fill="#070504"/>
+<circle cx="424" cy="556" r="1" fill="#b99868" opacity=".5"/>
+<rect x="276" y="344" width="212" height="38" fill="#46351f"/>
+<path d="M276,346 L488,346" stroke="#e7c996" stroke-width="1.2" opacity=".30"/>
+<path d="M276,381 L488,381" stroke="#1a1209" stroke-width="1.6" opacity=".7"/>
+<path d="M276,360 L488,360" stroke="#c9a978" stroke-width=".9" opacity=".18"/>
+<rect x="298" y="339" width="11" height="48" fill="#6a5335"/>
+<path d="M300,340 L300,385" stroke="#d8b57e" stroke-width="1" opacity=".3"/>
+<rect x="452" y="339" width="11" height="48" fill="#6a5335"/>
+<path d="M454,340 L454,385" stroke="#d8b57e" stroke-width="1" opacity=".3"/>
+<rect x="356" y="344" width="44" height="38" rx="6" fill="none" stroke="url(#p48brass)" stroke-width="4.6"/>
+<rect x="359" y="347" width="38" height="32" rx="4" fill="none" stroke="#f0d5a5" stroke-width=".9" opacity=".4"/>
+<path d="M378,346 L378,380" stroke="#d8b57e" stroke-width="3.2"/>
+<path d="M378,363 L394,363" stroke="#e6c48e" stroke-width="2.6"/>
+<path d="M390,366 L424,498 L398,506 L378,370 Z" fill="#4e3b24"/>
+<path d="M390,366 L424,498" stroke="#e0bc88" stroke-width="1.2" opacity=".34"/>
+<path d="M398,506 L380,372" stroke="#17100a" stroke-width="1.4" opacity=".6"/>
+<circle cx="408" cy="462" r="2.8" fill="#17100a"/>
+<circle cx="398" cy="426" r="2.8" fill="#17100a"/>
+<circle cx="393" cy="400" r="2.8" fill="#17100a"/>
+<path d="M420,490 L404,504" stroke="#a37d4c" stroke-width="2.4" opacity=".7"/>
+<path d="M420,490 L404,504" stroke="#f0d5a5" stroke-width=".8" opacity=".4" transform="translate(-.6,-.6)"/>
+</g>
+<g id="p48cuffs">
+<rect x="455" y="340" width="12" height="46" rx="2" fill="#241a10"/>
+<rect x="456" y="338" width="10" height="42" rx="2" fill="none" stroke="#8a6c45" stroke-width="1.6" opacity=".8"/>
+<circle cx="461" cy="380" r="4.2" fill="url(#p48brass)"/>
+<ellipse cx="461" cy="392" rx="5.4" ry="8.6" fill="none" stroke="url(#p48steel)" stroke-width="3" transform="rotate(12 461 392)"/>
+<ellipse cx="461" cy="392" rx="5.4" ry="8.6" fill="none" stroke="#ffffff" stroke-width=".7" opacity=".45" transform="rotate(12 461 392)"/>
+<ellipse cx="459" cy="406" rx="5.4" ry="8.6" fill="none" stroke="url(#p48steel)" stroke-width="3" transform="rotate(-18 459 406)"/>
+<ellipse cx="459" cy="406" rx="5.4" ry="8.6" fill="none" stroke="#ffffff" stroke-width=".7" opacity=".45" transform="rotate(-18 459 406)"/>
+<ellipse cx="461" cy="420" rx="5.4" ry="8.6" fill="none" stroke="url(#p48steel)" stroke-width="3" transform="rotate(10 461 420)"/>
+<ellipse cx="461" cy="420" rx="5.4" ry="8.6" fill="none" stroke="#ffffff" stroke-width=".7" opacity=".45" transform="rotate(10 461 420)"/>
+<g transform="translate(452,458) rotate(-16)"><rect x="-26" y="-29" width="52" height="58" rx="19" fill="#000" opacity=".45" filter="url(#p48b4)" transform="translate(4,5)"/><rect x="-24" y="-27" width="48" height="54" rx="18" fill="#0a0c0d" opacity=".72"/><rect x="-24" y="-27" width="48" height="54" rx="18" fill="none" stroke="url(#p48steel)" stroke-width="7.5"/><rect x="-20.6" y="-23.6" width="41.2" height="47.2" rx="15" fill="none" stroke="#2b3437" stroke-width="1.3" opacity=".75"/><path d="M-16,-22 C-8,-25 6,-25 14,-22" fill="none" stroke="#ffffff" stroke-width="1.8" opacity=".55"/><path d="M-21,-14 C-22,-4 -22,4 -21,12" fill="none" stroke="#f4f8f9" stroke-width="1.5" opacity=".4"/><path d="M14,-22 C20,-14 22,2 18,14 C16,18 12,20 8,19" fill="none" stroke="#c9d6da" stroke-width="2.2" opacity=".55"/><path d="M11,-10 L17,-8.6" stroke="#95a5ab" stroke-width="1.6" opacity=".55"/><path d="M11,-3 L17,-1.6" stroke="#95a5ab" stroke-width="1.6" opacity=".55"/><path d="M11,4 L17,5.4" stroke="#95a5ab" stroke-width="1.6" opacity=".55"/><path d="M11,11 L17,12.4" stroke="#95a5ab" stroke-width="1.6" opacity=".55"/><rect x="-30" y="-7" width="9" height="14" rx="4.5" fill="url(#p48steel)" stroke="#2b3437" stroke-width="1"/><path d="M-28,-4 L-28,4" stroke="#ffffff" stroke-width=".9" opacity=".5"/><circle cx="0" cy="18" r="4.4" fill="url(#p48brass)" stroke="#3a2b18" stroke-width="1"/><circle cx="0" cy="18" r="1.6" fill="#1a1208"/><circle cx="-1.4" cy="16.6" r=".9" fill="#fbe6bd" opacity=".7"/></g>
+<g transform="translate(486,506) rotate(20)"><rect x="-26" y="-29" width="52" height="58" rx="19" fill="#000" opacity=".45" filter="url(#p48b4)" transform="translate(4,5)"/><rect x="-24" y="-27" width="48" height="54" rx="18" fill="#0a0c0d" opacity=".72"/><rect x="-24" y="-27" width="48" height="54" rx="18" fill="none" stroke="url(#p48steel)" stroke-width="7.5"/><rect x="-20.6" y="-23.6" width="41.2" height="47.2" rx="15" fill="none" stroke="#2b3437" stroke-width="1.3" opacity=".75"/><path d="M-16,-22 C-8,-25 6,-25 14,-22" fill="none" stroke="#ffffff" stroke-width="1.8" opacity=".55"/><path d="M-21,-14 C-22,-4 -22,4 -21,12" fill="none" stroke="#f4f8f9" stroke-width="1.5" opacity=".4"/><path d="M14,-22 C20,-14 22,2 18,14 C16,18 12,20 8,19" fill="none" stroke="#c9d6da" stroke-width="2.2" opacity=".55"/><path d="M11,-10 L17,-8.6" stroke="#95a5ab" stroke-width="1.6" opacity=".55"/><path d="M11,-3 L17,-1.6" stroke="#95a5ab" stroke-width="1.6" opacity=".55"/><path d="M11,4 L17,5.4" stroke="#95a5ab" stroke-width="1.6" opacity=".55"/><path d="M11,11 L17,12.4" stroke="#95a5ab" stroke-width="1.6" opacity=".55"/><rect x="-30" y="-7" width="9" height="14" rx="4.5" fill="url(#p48steel)" stroke="#2b3437" stroke-width="1"/><path d="M-28,-4 L-28,4" stroke="#ffffff" stroke-width=".9" opacity=".5"/><circle cx="0" cy="18" r="4.4" fill="url(#p48brass)" stroke="#3a2b18" stroke-width="1"/><circle cx="0" cy="18" r="1.6" fill="#1a1208"/><circle cx="-1.4" cy="16.6" r=".9" fill="#fbe6bd" opacity=".7"/></g>
+<ellipse cx="468" cy="481" rx="6" ry="9" fill="none" stroke="url(#p48steel)" stroke-width="3.2" transform="rotate(-38 468 481)"/>
+<ellipse cx="468" cy="481" rx="6" ry="9" fill="none" stroke="#ffffff" stroke-width=".7" opacity=".4" transform="rotate(-38 468 481)"/>
+</g>
+<path d="M292,156 C314,142 340,136 374,136" fill="none" stroke="#f5dcb2" stroke-width="1.8" opacity=".35"/>
+<circle cx="480" cy="143" r="0.8" fill="#f0e2c8" opacity="0.29"/>
+<circle cx="472" cy="459" r="1.2" fill="#f0e2c8" opacity="0.1"/>
+<circle cx="455" cy="511" r="1.6" fill="#f0e2c8" opacity="0.25"/>
+<circle cx="198" cy="407" r="1" fill="#f0e2c8" opacity="0.21"/>
+<circle cx="268" cy="678" r="1" fill="#f0e2c8" opacity="0.15"/>
+<circle cx="202" cy="313" r="1.6" fill="#f0e2c8" opacity="0.24"/>
+<circle cx="441" cy="620" r="1.6" fill="#f0e2c8" opacity="0.28"/>
+<circle cx="52" cy="495" r="1.2" fill="#f0e2c8" opacity="0.11"/>
+<circle cx="136" cy="57" r="0.8" fill="#f0e2c8" opacity="0.28"/>
+<circle cx="383" cy="406" r="0.8" fill="#f0e2c8" opacity="0.26"/>
+<circle cx="499" cy="552" r="1.6" fill="#f0e2c8" opacity="0.12"/>
+<circle cx="501" cy="628" r="0.8" fill="#f0e2c8" opacity="0.22"/>
+<circle cx="261" cy="103" r="1" fill="#f0e2c8" opacity="0.3"/>
+<circle cx="401" cy="62" r="1.6" fill="#f0e2c8" opacity="0.34"/>
+<circle cx="475" cy="67" r="1.2" fill="#f0e2c8" opacity="0.25"/>
+<circle cx="361" cy="436" r="1.6" fill="#f0e2c8" opacity="0.12"/>
+<circle cx="276" cy="505" r="1.2" fill="#f0e2c8" opacity="0.31"/>
+<circle cx="167" cy="697" r="0.8" fill="#f0e2c8" opacity="0.12"/>
+<g id="p48title">
+<text x="62" y="176" font-family="Songti SC, Noto Serif SC, serif" font-size="78" fill="#f2ede1" letter-spacing="4">追</text>
+<text x="62" y="270" font-family="Songti SC, Noto Serif SC, serif" font-size="78" fill="#f2ede1" letter-spacing="4">捕</text>
+<path d="M66,296 L112,296" stroke="#c9563a" stroke-width="1.6" opacity=".8"/>
+<text x="64" y="326" font-family="Didot, Optima, serif" font-size="11.5" fill="#c7b8a0" letter-spacing="3.4">MANHUNT</text>
+<text x="64" y="350" font-family="Didot, Optima, serif" font-size="8.6" fill="#8b8172" letter-spacing="2.2">1976 · 151 MIN</text>
+<text x="180" y="136" font-family="Songti SC, Noto Serif SC, serif" font-size="11" fill="#77736a" opacity=".9">君</text>
+<text x="180" y="155" font-family="Songti SC, Noto Serif SC, serif" font-size="11" fill="#77736a" opacity=".9">よ</text>
+<text x="180" y="174" font-family="Songti SC, Noto Serif SC, serif" font-size="11" fill="#77736a" opacity=".9">憤</text>
+<text x="180" y="193" font-family="Songti SC, Noto Serif SC, serif" font-size="11" fill="#77736a" opacity=".9">怒</text>
+<text x="180" y="212" font-family="Songti SC, Noto Serif SC, serif" font-size="11" fill="#77736a" opacity=".9">の</text>
+<text x="180" y="231" font-family="Songti SC, Noto Serif SC, serif" font-size="11" fill="#77736a" opacity=".9">河</text>
+<text x="180" y="250" font-family="Songti SC, Noto Serif SC, serif" font-size="11" fill="#77736a" opacity=".9">を</text>
+<text x="180" y="269" font-family="Songti SC, Noto Serif SC, serif" font-size="11" fill="#77736a" opacity=".9">渉</text>
+<text x="180" y="288" font-family="Songti SC, Noto Serif SC, serif" font-size="11" fill="#77736a" opacity=".9">れ</text>
+<path d="M186,300 L186,370" stroke="#5a5145" stroke-width=".8" opacity=".7"/>
+<text x="60" y="744" font-family="Songti SC, Noto Serif SC, serif" font-size="8.8" fill="#857b6c" letter-spacing="1.7">監督　佐藤純弥</text>
+<text x="60" y="766" font-family="Songti SC, Noto Serif SC, serif" font-size="8.8" fill="#6f6659" letter-spacing="1.4">高倉健　中野良子</text>
+</g>
+<g id="p48stamp" transform="rotate(-7 552 700)"><circle cx="552" cy="700" r="42" fill="none" stroke="#a8402f" stroke-width="1.7" opacity=".86"/><circle cx="552" cy="700" r="35.5" fill="none" stroke="#a8402f" stroke-width=".8" opacity=".5"/><text x="552" y="694" text-anchor="middle" font-family="Songti SC, serif" font-size="17" fill="#cf7259" letter-spacing="2">四八</text><text x="552" y="714" text-anchor="middle" font-family="Didot, serif" font-size="6.4" fill="#cf7259" letter-spacing="1.2">NO.48</text></g>
+</svg>
+      </div>
+      <p class="pcap">CONCEPT POSTER · 本页所绘，非官方海报</p>
+    </div>
+    <div class="pnotes reveal">
+      <div class="pnote">
+        <div class="n">01</div>
+        <h4>衣服还在，里面没有人</h4>
+        <p>杜丘最先是「检察官」，然后是「嫌犯」，再然后是「在逃」。标签换得越快，衣服里那个人就越说不清是谁。这部片子从头到尾在拍的，就是这件事：<b>当所有人都认定你是谁，你还能拿什么证明你不是。</b></p>
+      </div>
+      <div class="pnote">
+        <div class="n">02</div>
+        <h4>立领</h4>
+        <p>1978 年之后，中国街上的立领风衣、蛤蟆镜、真由美的发型，都从这部电影里走出来。一件衣服能比它的剧情先到一个国家，这大概是电影史上不多见的事。<em>衣服先到了，故事随后才到。</em></p>
+      </div>
+      <div class="pnote">
+        <div class="n">03</div>
+        <h4>腰带上的那副铐子，没有铐人</h4>
+        <p>铐子挂在腰带一侧，链子垂着，两只铐环都空着。它本来该是抓人的那位检察官随身带的东西；现在它跟着一件没有人的衣服。<b>一个本来负责铐别人的人，最后被一副看不见的铐子，铐在了整个日本。</b></p>
+      </div>
+      <div class="pnote">
+        <div class="n">04</div>
+        <h4>右下角那枚印：四八</h4>
+        <p>那枚印属于这个专题，不属于 1976 年的日本。本页画的是一张概念海报，不是官方海报；它想说的是：这部电影的纪念，一半在东京的片场，一半在 1978 年 10 月之后的上海译制棚里。</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sec wrap">
+  <div class="sec-head reveal">
+    <span class="no">03</span>
+    <h2>影片档案</h2>
+    <p class="kicker">Credits</p>
+  </div>
+  <dl class="spec reveal">
+    <div><dt>原名</dt><dd>君よ憤怒の河を渉れ</dd></div>
+    <div><dt>英文</dt><dd>Manhunt<small>Hot Pursuit · Big Pursuit in Hokkaido</small></dd></div>
+    <div><dt>中文别名</dt><dd>越过愤怒的河<small>又译 你一定要趟过愤怒的河</small></dd></div>
+    <div><dt>年份</dt><dd>1976</dd></div>
+    <div><dt>片长</dt><dd><b>151 分钟</b><small>2 小时 31 分 · 彩色 · CinemaScope</small></dd></div>
+    <div><dt>日本上映</dt><dd>1976-02-11<small>松竹系封切</small></dd></div>
+    <div><dt>中国公映</dt><dd>1978-10-26<small>第一届日本电影周 · 上译厂国语版</small></dd></div>
+    <div><dt>国别</dt><dd>日本<small>语言 日语</small></dd></div>
+    <div><dt>类型</dt><dd>剧情 / 动作 / 犯罪</dd></div>
+    <div><dt>监督</dt><dd>佐藤纯弥<small>1932–2019 · 东京</small></dd></div>
+    <div><dt>脚本</dt><dd>田坂启<small>原作 西村寿行《君よ憤怒の河を渉れ》</small></dd></div>
+    <div><dt>音乐</dt><dd>青山八郎</dd></div>
+    <div><dt>摄影</dt><dd>小林节雄</dd></div>
+    <div><dt>製作</dt><dd>大映・永田プロ<small>製片 永田雅一 · 协力 德间康快</small></dd></div>
+    <div><dt>配给</dt><dd>松竹<small>1976-02-11 松竹系封切</small></dd></div>
+    <div><dt>舞台</dt><dd>东京・北海道・石川<small>新宿 · 能登半岛 · 日高 · 浦河</small></dd></div>
+    <div><dt>主演</dt><dd>高仓健<small>中野良子 · 原田芳雄</small></dd></div>
+    <div><dt>共演</dt><dd>西村晃・田中邦卫・池部良<small>大泷秀治・冈田英次・倍赏美津子</small></dd></div>
+    <div><dt>条目</dt><dd>豆瓣 1291863<small>IMDb tt0327002</small></dd></div>
+    <div><dt>总分</dt><dd>豆瓣 <b>8.2</b> / IMDb 6.7<small>33,280 人 比 721 票</small></dd></div>
+    <div class="wide"><dt>发行侧写</dt><dd>1976 年 2 月松竹系上映，日本配给收入约 2.4 亿日元（发行方租金口径），常见资料所列制作费 5 亿日元（另有 2 亿、3.5 亿口径）；《电影旬报》年度日本电影第 18 位，影片本体没有拿到主要奖项。同一部片，1977 年 8 月在苏联上映，售出约 3370 万张票；1978 年 10 月 26 日，作为第一届日本电影周的三部影片之一在北京等地放映，上译厂的国语版让它成了整个 1980 年代中国街头的流行符号。</dd></div>
+  </dl>
+</section>
+
+<section class="sec wrap">
+  <div class="sec-head reveal">
+    <span class="no">04</span>
+    <h2>口碑与口径</h2>
+    <p class="kicker">Scores &amp; Sources</p>
+  </div>
+  <div class="scores reveal">
+    <div class="sc hi">
+      <div class="src">Douban</div>
+      <div class="val">8.2<small>／33,280 人</small></div>
+      <div class="meta">五星 <b>32.5%</b> · 四星 49.2% · 三星 16.7% · 二星 1.3% · 一星 0.3%<br>未进入豆瓣 Top250 · 豆瓣「日本犯罪片榜」第 11 位</div>
+      <div class="bars">
+        <div class="bar"><span>5★</span><i style="--w:32.5%"></i><span>32.5%</span></div>
+        <div class="bar"><span>4★</span><i style="--w:49.2%"></i><span>49.2%</span></div>
+        <div class="bar"><span>3★</span><i style="--w:16.7%"></i><span>16.7%</span></div>
+        <div class="bar"><span>2★</span><i style="--w:1.3%"></i><span>1.3%</span></div>
+        <div class="bar"><span>1★</span><i style="--w:0.3%"></i><span>0.3%</span></div>
+      </div>
+    </div>
+    <div class="sc dim">
+      <div class="src">IMDb</div>
+      <div class="val">6.7<small>／721 票</small></div>
+      <div class="meta">与豆瓣相差 <b>1.5 分</b>，是系列里最大的分歧之一。721 票只有豆瓣的约 1/46 分之一。<br><b>这个分数更像是一小撮看过 1970 年代日本动作片的观众打的，而不是英语世界的普遍判断。</b></div>
+      <div class="bars">
+        <div class="bar"><span>豆瓣</span><i style="--w:82%"></i><span>8.2</span></div>
+        <div class="bar"><span>IMDb</span><i style="--w:67%"></i><span>6.7</span></div>
+      </div>
+    </div>
+    <div class="sc dim">
+      <div class="src">Rotten Tomatoes / Metacritic</div>
+      <div class="val">—<small>未收录</small></div>
+      <div class="meta">烂番茄与 Metacritic 都没有该片的影评人汇总页。<b>不是「差评」，是没有被系统收录</b>——1976 年的一部日本商业类型片，在英语世界从未进入影评体系。<br>本页不写任何百分比，也不拿「外媒一致」当形容词。</div>
+    </div>
+    <div class="sc">
+      <div class="src">In This Series</div>
+      <div class="val">151<small>分钟</small></div>
+      <div class="meta">本专题四十八期里<b>落在中段</b>：最长的是第 47 期《欢乐时光》317 分钟，最短的是第 43 期《秒速5厘米》63 分钟。<em>151 不到最长的一半，是最短的 2.4 倍——一个能在一晚上看完的长度。</em></div>
+    </div>
+  </div>
+  <ul class="caliber reveal">
+    <li><i>01</i><span><b>抓取时间。</b>豆瓣数据抓取于 2026-12-15：8.2 分，33,280 人评价，分布如上；未进 Top250；豆瓣「日本犯罪片榜」第 11 位。</span></li>
+    <li><i>02</i><span><b>四星以上 81.7%（五星 32.5% + 四星 49.2%），三星 16.7%。</b>这是「好看」的分布，不是「封神」的分布：进不了 9 分档，也绝不属于「过誉」。8.2 是豆瓣「值得看」的区间；对一个 1976 年的类型片来说，这个位置很诚实。</span></li>
+    <li><i>03</i><span><b>豆瓣 8.2 对 IMDb 6.7：差 1.5 分，分母差 46 倍。</b>别写成「中外审美差异」——721 票的基数，一张满分就能挪动小数点后两位。这里只写数字，不替两边下结论。</span></li>
+    <li><i>04</i><span><b>烂番茄、Metacritic 未收录：没有百分比可写。</b>日本本土：旬报年度第 18 位；报知映画赏最佳男配角给的大泷秀治是三片合计，不是单凭本片；影片本体没有拿到主要奖项。</span></li>
+    <li><i>05</i><span><b>中国这边的数字都要带「估计」。</b>1979 年文化部优秀译制片奖是给上译厂译制版的（《人民日报》1980-04-30 公布时写作「翻译片优秀配音奖」）；观看人次从 1 亿到 9 亿的说法都有，没有官方统计；第一届日本电影周 1978-10-26 起在北京等七城（另有八城口径）举行。</span></li>
+  </ul>
+</section>
+
+<section class="sec wrap">
+  <div class="sec-head reveal">
+    <span class="no">05</span>
+    <h2>六个人</h2>
+    <p class="kicker">Six Faces</p>
+  </div>
+  <div class="people reveal">
+    <div class="person">
+      <div class="role">THE PROSECUTOR</div>
+      <h4>杜丘冬人<small>FUYUTO</small></h4>
+      <div class="actor">高仓健</div>
+      <p>东京地方检察厅检察官。在东京地检，他办的是别人的人生；同事说他不好相处，因为他只认材料，材料上写什么，他就问什么。轮到他坐进那张椅子，材料上写着别人的故事，名字却是他。
+        <span><b>他不是被冤枉之后才开始跑的；他是先跑了，才轮到我们弄清他是不是被冤枉的。</b>全片最冷静的人，也是全片最没有退路的人。</span></p>
+    </div>
+    <div class="person">
+      <div class="role">THE DAUGHTER</div>
+      <h4>远波真由美<small>MAYUMI</small></h4>
+      <div class="actor">中野良子</div>
+      <p>北海道日高，远波家牧场。会骑马，说话直，不绕弯。她在树上遇到一头熊，下来之后，遇到一个不肯说名字的男人。她把这个人带回了家。
+        <span><b>「我是你的同谋。」</b>这句台词之所以被记了四十年，不是因为它浪漫，是因为它是在认账：我知道我在帮一个通缉犯，我认。</span></p>
+    </div>
+    <div class="person">
+      <div class="role">THE INSPECTOR</div>
+      <h4>矢村警部<small>YAMURA</small></h4>
+      <div class="actor">原田芳雄</div>
+      <p>警视厅搜查一科。全片唯一一个从头到尾没被冤枉、也没被收买的人。他按证据办案：证据说杜丘有罪，他就追；证据开始出现毛边，他就自己往里查。
+        <span><b>他不是反派，他是这部片子真正的对手——一个相信程序、而且比谁都认真的警察。</b>他追得越狠，越显得这案子荒唐：认真办了，也可以办错。</span></p>
+    </div>
+    <div class="person">
+      <div class="role">THE WITNESS</div>
+      <h4>横路敬二<small>KEIJI</small></h4>
+      <div class="actor">田中邦卫</div>
+      <p>化名「寺田俊明」的证人。出现在卷宗第一页，作证说自己亲眼看见杜丘作案。警察去他日高的老家，邻居说他很久没回来；他这个人，也像从没在这条街上住过。
+        <span><b>一个普通人、一句话，就能改写另一个人的一生。</b>至于他为什么说——这部片子要走到很后面才回答。</span></p>
+    </div>
+    <div class="person">
+      <div class="role">THE RANCHER</div>
+      <h4>远波善纪<small>YOSHINORI</small></h4>
+      <div class="actor">大泷秀治</div>
+      <p>日高大牧场的场主，真由美的父亲。这个家里闯进一个全国通缉犯，他比谁都先认出了墙上那张脸。他有自己的体面、自己的前程，还有一架停在草地上的小飞机。
+        <span><b>一个父亲要在女儿和前程之间做选择。</b>他选了女儿，代价一个人付。</span></p>
+    </div>
+    <div class="person">
+      <div class="role">THE CHIEF</div>
+      <h4>伊藤守<small>ITO</small></h4>
+      <div class="actor">池部良</div>
+      <p>检察长，杜丘的上级。平时话不多，签字很快。命令是他签的，通缉令是他批的；不忙的时候，他未必没有想过杜丘是不是那种人。
+        <span><b>在这部片子里，制度不是被坏人操纵的；它只是照自己的规矩运转，而规矩没有为「万一错了」留位置。</b></span></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap">
+  <div class="sec-head reveal">
+    <span class="no">06</span>
+    <h2>四组冲突</h2>
+    <p class="kicker">Four Frictions</p>
+  </div>
+  <div class="cf-list reveal">
+    <div class="cf">
+      <h4><i>ONE</i>一个抓人的人，忽然成了被通缉的人</h4>
+      <p>杜丘办过不少案子，知道卷宗怎么写：证人、物证、口供，几个签名，就能把一个人从街上带走。轮到自己，他发现这套流程没有坏——它照常运转，照常认真，只是<b>它抓错了人</b>。他没有能力「自证」，因为对面给的从来不是「不同意」，是一整套已经确认好的东西。</p>
+    </div>
+    <div class="cf">
+      <h4><i>TWO</i>一个信程序的警察，追一个不信程序的人</h4>
+      <p>矢村追杜丘，不是因为他恨他，是因为通缉令上写着该追。他拦车、查店、布置埋伏，每一步都合规。也正因为他每一步都合规，才越追越发现不对：物证太齐了，齐得像有人提前摆好。<em>一个警察开始怀疑自己手里的通缉令，这份怀疑本身需要胆量。</em></p>
+    </div>
+    <div class="cf">
+      <h4><i>THREE</i>东京的案子，和北海道的一家人</h4>
+      <p>一个通缉犯走进牧场，这一对父女忽然要决定：交出去，还是留下来。交出去最省事，也是对的；留下来是错的，但他们是人。真由美骑马追出去的时候，她很清楚自己在做什么。现实、前程和他的安全都被押上了。</p>
+    </div>
+    <div class="cf">
+      <h4><i>FOUR</i>一个已经结案的结论，和一个不肯签字的人</h4>
+      <p>朝仓议员的案子，警方写的是自杀，结论已经归档。杜丘不信——不是手上有证据，是闭上眼也觉得不对。整个故事最早的裂缝就在这里：<b>一个体系最骄傲的是它每件事都有结论；这部片子想问的是，结论之后，还有没有人肯再问一句。</b></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap">
+  <div class="sec-head reveal">
+    <span class="no">07</span>
+    <h2>它怎么来的</h2>
+    <p class="kicker">Lineage</p>
+  </div>
+  <div class="lineage reveal">
+    <div class="ln">
+      <div class="yr">1974</div>
+      <h4>先有一本畅销小说</h4>
+      <p>西村寿行在德间书店出版《君よ憤怒の河を渉れ》。硬派犯罪小说，卖点是速度、暴力，和一个被整个体制追着跑的男人。<b>书先卖出了成绩，才有了后来的立项。</b></p>
+    </div>
+    <div class="ln">
+      <div class="yr">1975</div>
+      <h4>大映破产之后，永田雅一又回来拍片</h4>
+      <p>大映 1971 年破产，创始人永田雅一没有退场。他以「永田プロ」的名义重启制作，背后是德间书店的德间康快出资协力——原作小说本来也是德间出版的书。<em>一家出版社，把自己的畅销小说送上了银幕。</em></p>
+    </div>
+    <div class="ln">
+      <div class="yr">1975</div>
+      <h4>高仓健离开东映</h4>
+      <p>在体制里待了快二十年的高仓健，这一年前后离开东映。《追捕》是他离开东映之后的第一部电影。前作《神户国际ギャング》里受的伤还没好利索，本片开机一推再推。</p>
+    </div>
+    <div class="ln">
+      <div class="yr">1975</div>
+      <h4>佐藤纯弥把推理线砍掉一半</h4>
+      <p>佐藤纯弥与编剧田坂启大幅简化了原作的诡计与推理，把重心压到「追」与「逃」上，用 CinemaScope 宽银幕拍。原作里那套复杂的毒杀设计几乎没进电影。<b>它要的不是谁猜得对，是你能不能被追得上气不接下气。</b></p>
+    </div>
+    <div class="ln">
+      <div class="yr">1975.10.10</div>
+      <h4>新宿站西口，十六匹马</h4>
+      <p>深夜封路实拍。16 匹马、400 名机动队员与群众演员，冲刺距离约 500 米，一次拍成，花了约 1000 万日元；向新宿署申请封路许可，前后跑了一个月。<b>这场戏只有一条，没有第二条。</b></p>
+    </div>
+    <div class="ln">
+      <div class="yr">1975</div>
+      <h4>北海道，浦河，桶川</h4>
+      <p>牧场与山林的外景在北海道日高、浦河町一带，牧场用的是オンワード牧場；中野良子为骑马戏训练时落马，住院两周；飞机戏在埼玉县桶川的本田飞行场拍。真由美在片中骑的那匹马，是这部片子最诚实的一件道具。</p>
+    </div>
+    <div class="ln">
+      <div class="yr">1976.02.11</div>
+      <h4>松竹系上映：一部普通的本土片</h4>
+      <p>151 分钟，CinemaScope 彩色。日本本土成绩：配给收入约 2.4 亿日元，制作费常见口径 5 亿；《旬报》年度日本电影第 18 位；报知映画赏最佳男配角给了演远波善纪的大泷秀治（三部作品合计）。<b>这一年它在日本，只是「不错」。</b></p>
+    </div>
+    <div class="ln">
+      <div class="yr">1977.08</div>
+      <h4>苏联，3370 万张票</h4>
+      <p>上映之后售出约 3370 万张票。这部在日本没收回成本的电影，在冷战的另一边成了现象级作品，后来常被算作「按售票数计最卖座的日本电影」。<em>同一张胶片，换一个国家，重量完全不一样。</em></p>
+    </div>
+    <div class="ln now">
+      <div class="yr">1978.10.26</div>
+      <h4>北京：第一届日本电影周</h4>
+      <p>《中日和平友好条约》签订、邓小平访日之后，第一届日本电影周在北京开幕，北京、上海等七城（另有八城口径）展映《追捕》《望乡》《狐狸的故事》。上译厂 1978 年 10 月译制：毕克配杜丘、丁建华配真由美、杨成纯配矢村、邱岳峰配堂塔、尚华配长冈；公映版约 90 分钟，比原版短了 30–40 分钟。1979 年，文化部把优秀译制片奖（《人民日报》写作「翻译片优秀配音奖」）给了它。</p>
+    </div>
+    <div class="ln">
+      <div class="yr">1979–2014</div>
+      <h4>变成记忆</h4>
+      <p>立领风衣、蛤蟆镜、真由美的发型；「寻找男子汉」的讨论；相声《下棋》里成段引用它的台词和「啦呀啦」。1999 年 NHK 放送文化研究所调查，约 80% 的中国受访者说看过它。2014 年 11 月 10 日高仓健在东京去世（83 岁）；11 月 18 日外交部例行记者会答问：「高仓健先生是中国人民熟悉的日本艺术家，为促进中日文化交流作出过重要的积极贡献。我们对他的逝世表示哀悼。」</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap">
+  <div class="sec-head reveal">
+    <span class="no">08</span>
+    <h2>荣誉与重量</h2>
+    <p class="kicker">Awards</p>
+  </div>
+  <div class="awards reveal">
+    <div class="award gold">
+      <div class="yr">1976</div>
+      <div>
+        <h4>第 1 届报知映画赏 · 最佳男配角：大泷秀治</h4>
+        <p>以当年三部作品合计获奖，其中一部是《追捕》。<b>这是本片在日本拿到的唯一一项电影奖，落在「远波善纪」这个角色身上，而且不是单片奖。</b>要把这句话整句说完：是大泷秀治的 1976 年得奖，不是《追捕》的表演奖。</p>
+      </div>
+    </div>
+    <div class="award gold">
+      <div class="yr">1979</div>
+      <div>
+        <h4>中国文化部 · 优秀译制片奖</h4>
+        <p>授予上海电影译制厂译制组（译制导演胡庆汉、乔榛）。<b>这个奖颁给的是「译制」，不是「影片」</b>——它承认的是另一群创作者，把一部日本电影变成了中国话。《人民日报》1980-04-30 公布时写作「翻译片优秀配音奖」。</p>
+      </div>
+    </div>
+    <div class="award cold">
+      <div class="yr">1976</div>
+      <div>
+        <h4>《电影旬报》· 年度日本电影第 18 位</h4>
+        <p>影评人票选的年度榜，不是奖，只是排名。第 18 的意思是：那一年它算好，但远远不算最受推崇的一档。<b>本页照实写第 18，不写「前列」。</b></p>
+      </div>
+    </div>
+    <div class="award cold">
+      <div class="yr">1977</div>
+      <div>
+        <h4>苏联上映 · 约 3370 万张票</h4>
+        <p>1977 年 8 月上映。这个数字比日本本土的观众大了一百倍量级。<b>一部在本国没收回成本的电影，在另一个阵营里卖到了日本影史少见的高度。</b></p>
+      </div>
+    </div>
+    <div class="award cold">
+      <div class="yr">1978</div>
+      <div>
+        <h4>第一届日本电影周 · 北京等七城</h4>
+        <p>1978 年 10 月 26 日开幕，与《望乡》《狐狸的故事》一同展映（另有八城口径）。它不是一部自己走进中国的电影，是国与国交往中的文化项目之一。<b>历史给它的窗口不大，它却从这个窗口里成了那个年代的集体记忆。</b></p>
+      </div>
+    </div>
+    <div class="award cold">
+      <div class="yr">1999 / 2014</div>
+      <div>
+        <h4>被记住的两种方式</h4>
+        <p>1999 年 NHK 放送文化研究所调查，约 80% 的中国受访者说看过它；2014 年 11 月 18 日，外交部例行记者会答问提到「高仓健先生是中国人民熟悉的日本艺术家」。<b>一部电影的荣誉，最后落到了一个演员身上，又落进了一句外交辞令里。</b></p>
+      </div>
+    </div>
+    <div class="award wide">
+      <div class="yr">口径</div>
+      <div>
+        <h4>「本土没拿主要影片奖，账面上也不好看」——这两句要整句写</h4>
+        <p>影片本体没有日本电影学院奖、没有蓝丝带最佳影片；报知男配是大泷秀治三片合计。1976 年的配给收入约 2.4 亿日元（发行方租金口径），制作费常见口径 5 亿（也有 2 亿、3.5 亿的说法）——两种口径并列着，本页不替它下「赚了 / 赔了」的结论，只写它在本土没有被当成一线作品。同一年，同一部片，在苏联卖了 3370 万张票；两年多后，在中国成了一代人的共同记忆。<b>奖杯解释不了它，账本也解释不了它。</b>它的位置，是被不同地方的人一次次重新看出来的。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap">
+  <div class="sec-head reveal">
+    <span class="no">09</span>
+    <h2>六处细节</h2>
+    <p class="kicker">Six Details</p>
+  </div>
+  <div class="grid6 reveal">
+    <div class="g6">
+      <div class="n">01</div>
+      <h4>151 分钟，剪成 90 分钟</h4>
+      <p>中国公映版约 90 分钟，比原版短了 30–40 分钟；上译版又按当时国情做了删剪。<b>被剪掉的段落里，有相当一部分是交代人物关系与动机的地方</b>——所以很多中国观众第一次记住的是脸、风衣、马和「啦呀啦」，而不是完整的推理线。</p>
+    </div>
+    <div class="g6">
+      <div class="n">02</div>
+      <h4>一条过的新宿马群</h4>
+      <p>1975 年 10 月 10 日深夜，新宿站西口。16 匹马、400 名机动队员与群众演员，冲刺约 500 米，一次拍成，花费约 1000 万日元；封路许可跑了一个月。<em>东京都心的马路上真跑，没有绿幕，也没有第二条。</em></p>
+    </div>
+    <div class="g6">
+      <div class="n">03</div>
+      <h4>四十四岁的转型作</h4>
+      <p>《追捕》是高仓健 1975 年离开东映之后的第一部电影。此前二十年，他几乎被东映的任侠片定型；离开之后，他先演了这个被通缉的检察官。前作留下的伤让本片开机延期——<b>他等得起，这部片子也等来了他。</b></p>
+    </div>
+    <div class="g6">
+      <div class="n">04</div>
+      <h4>中野良子的两周</h4>
+      <p>为真由美的骑马戏训练时，中野良子从马上摔下，住了两周医院。牧场戏在北海道浦河町的オンワード牧場取景，飞机戏在埼玉县桶川的本田飞行场拍摄。<b>片子里她骑马冲出来的样子，是真的会骑。</b></p>
+    </div>
+    <div class="g6">
+      <div class="n">05</div>
+      <h4>1978 年 10 月的上海棚里</h4>
+      <p>上译厂译制：毕克配杜丘、丁建华配真由美、杨成纯配矢村、邱岳峰配堂塔、尚华配长冈、于鼎配伊藤。<b>这些声音替这部电影在中国又活了一次。</b>1986 年高仓健访沪见到毕克，向他鞠了一躬——这一躬，中国观众记了很多年。</p>
+    </div>
+    <div class="g6">
+      <div class="n">06</div>
+      <h4>一件风衣，一句答问</h4>
+      <p>1978 年之后，杜丘的立领风衣、墨镜与真由美的发型成了街上的流行；「寻找男子汉」成了社会讨论的话题。2014 年 11 月 18 日，外交部例行记者会引述：「高仓健先生是中国人民熟悉的日本艺术家」。<em>一部电影能走到这一步，早已不是电影的事。</em></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap">
+  <div class="sec-head reveal">
+    <span class="no">10</span>
+    <h2>为什么值得看</h2>
+    <p class="kicker">Why</p>
+  </div>
+  <div class="why reveal">
+    <article>
+      <h3>因为它拍的是一个人如何被写成另一个人</h3>
+      <p>全片最让人发凉的不是追车，也不是马群，是一个过程：所有材料都对得上——证人、物证、地址、时间，一个检察官眼睁睁看着自己的名字被填进表格，每一格下面都有对应的东西。它拍出了现代制度最冷的一面：<strong>一个人的身份，可以被他完全没见过的文件重新写一遍。</strong></p>
+      <p>所以杜丘的逃亡不只是自保。他要去问的是那张表格背后的事：谁在写，谁在盖章，谁让所有人都相信。而这条路只能从外面走——在制度内部，他是被写好的那一个；只有走到制度外面，他才重新有机会做一个提问的人。</p>
+      <p>也正因为它把这个道理讲得这么具体，它才必须拍那么长：石川、日高、山林、河、牧场、东京的街。每换一个地方，他就离「档案里的杜丘」远一点，离「自己是谁」近一点。<em>这不是一部关于逃跑的电影，是一部关于把名字拿回来的电影。</em></p>
+    </article>
+    <article>
+      <h3>因为它的动作戏都是真的</h3>
+      <p>新宿街头的马群、北海道的山林、破棚屋里的火、津轻海峡上空的一架螺旋桨小飞机——1976 年的日本电影没有数字合成，能做到这些只有两样东西：钱，和时间。那场马群一共拍了一次。<strong>看的时候你能感觉到重量：马会喘，人会被撞倒，风衣下摆是真的湿的。</strong></p>
+      <p>四十多年过去，这些镜头一点没变慢；变慢的是今天和它对比的那部分——现在的大片更快、更干净，也更轻。</p>
+    </article>
+    <article>
+      <h3>因为它在两个国家，是两部电影</h3>
+      <p>在日本，它是一部评价普通的商业类型片：配给收入 2.4 亿、旬报第 18、没有主要影片奖。在中国，它是 1978 年解冻之后第一批进来的外国片之一，是一代人第一次在银幕上看到那样一种硬汉：话少，背直，被所有人认定有罪也不喊冤。<strong>同一条胶片，隔着海看，重量完全不一样。</strong></p>
+      <p>它的经典地位，一半是电影给的，另一半是 1978 年那个特定的秋天给的。两半都值得看清楚：既不因为它在中国红就把它抬成世界名作，也不因为它在日本不红就假装它不重要。</p>
+    </article>
+  </div>
+</section>
+
+<section class="sec wrap">
+  <div class="sec-head reveal">
+    <span class="no">11</span>
+    <h2>观看之前</h2>
+    <p class="kicker">Before You Watch</p>
+  </div>
+  <div class="tips reveal">
+    <div class="tip">
+      <div class="k">01 版本</div>
+      <h4>尽量看 151 分钟原版</h4>
+      <p>中国 1978 年公映的国语版约 90 分钟，短了 30–40 分钟，剪掉的段落里有不少人物关系与动机。第一次看原版；第二次可以听一遍上译配音——那是另一件作品。</p>
+    </div>
+    <div class="tip">
+      <div class="k">02 剧透</div>
+      <h4>别先看人物关系表</h4>
+      <p>这部片子后半程的劲，全在「谁在写那张表」上。提前知道谁和谁是一伙的，悬疑就卸掉一半。本页写到哪里，你就看到哪里。</p>
+    </div>
+    <div class="tip">
+      <div class="k">03 声音</div>
+      <h4>戴耳机，听一遍「啦呀啦」</h4>
+      <p>青山八郎的电子合成器配乐在 1976 年是新鲜东西；主题旋律后来填上「啦呀啦」的唱法，在中国比很多电影歌曲都红。建议戴耳机看一遍原声。</p>
+    </div>
+    <div class="tip">
+      <div class="k">04 节奏</div>
+      <h4>前四十分钟给它一点耐心</h4>
+      <p>1976 年的动作片和今天不一样：前面靠查、问、走，几乎没有大场面。从新宿的马群开始，它会跑起来；在那之前，看的是一个人的脸怎样一点点绷住。</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<section class="verdict wrap">
+  <div class="tag reveal">A Line for This Page · 非片中台词</div>
+  <p class="q reveal"><span>他们只写了两个名字，</span><span>就把一个人写成了逃犯。</span><span>他把整条河走过去，</span><span>只是想把名字拿回来。</span></p>
+  <p class="src reveal">本句为本页所写，不是片中台词，也不是导演说过的话。片名直译大概是「你啊，趟过愤怒的河」；本页把这句译成一个人和自己名字的关系——电影里杜丘没有说过这样的话，他只是从河这边走到了河那边。</p>
+  <div class="stamp">
+    <div>
+      <span>JAPANESE CINEMA</span>
+      <b>第四十八期</b>
+      <span>1976 · MANHUNT</span>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap">
+  <p>日本电影专题 · 第 48 期 · 《追捕》（君よ憤怒の河を渉れ，1976，佐藤纯弥）。<br>
+  数据来源：豆瓣条目 1291863、IMDb tt0327002、日文与中文维基「追捕 (电影)」、电影旬报年度榜（1976）、报知映画赏历届名单、上译厂译制资料、《人民日报》1980-04-30、NHK 放送文化研究所 1999 年调查、2014-11-18 外交部例行记者会答问。<br>
+  剧情只写到中段的转折：杜丘驾着远波家的小飞机越过津轻海峡，回到本州。他回东京以后查到了什么、朝仓议员那个晚上为什么会从窗口掉下去、两个指认他的人后来怎样——本页一个字都不写。</p>
+</footer>
+
+<div id="hud">
+  <b data-t="s0"><i></i>楔子</b>
+  <b data-t="s1"><i></i>海报</b>
+  <b data-t="s2"><i></i>档案</b>
+  <b data-t="s3"><i></i>口碑</b>
+  <b data-t="s4"><i></i>人物</b>
+  <b data-t="s5"><i></i>冲突</b>
+  <b data-t="s6"><i></i>来历</b>
+  <b data-t="s7"><i></i>荣誉</b>
+  <b data-t="s8"><i></i>细节</b>
+  <b data-t="s9"><i></i>理由</b>
+  <b data-t="s10"><i></i>提示</b>
+</div>
+
+<script>
+(function(){
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  var hud=document.getElementById('hud');
+  var marks=[];
+  var secs=document.querySelectorAll('section.sec');
+  secs.forEach(function(s,i){
+    if(i<hud.children.length) marks.push({el:s,node:hud.children[i]});
+  });
+  function onScroll(){
+    var y=window.scrollY+window.innerHeight*.55;
+    if(window.scrollY>window.innerHeight*.5) hud.classList.add('on');
+    else hud.classList.remove('on');
+    marks.forEach(function(m){
+      var r=m.el.getBoundingClientRect();
+      var top=r.top+window.scrollY, bot=top+r.height;
+      if(y>=top&&y<bot) m.node.classList.add('on'); else m.node.classList.remove('on');
+    });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+
+  // 窄屏：把场景主体（马）的顶边对到 chips 底边 +14
+  var hsvg=document.querySelector('.hero-svg'), hsec=document.querySelector('.hero'), hsub=document.getElementById('h48horse');
+  if(hsvg&&hsec&&hsub){
+    var fitHero=function(){
+      if(window.innerWidth>760){ hsvg.style.transform=''; return; }
+      hsvg.style.transform='translateY(0)';
+      var sb=hsub.getBoundingClientRect(), hb=hsec.getBoundingClientRect();
+      var cs=[].slice.call(document.querySelectorAll('.hero-in .chips > .chip')).filter(function(e){return e.offsetParent!==null;});
+      if(!cs.length||!sb.height) return;
+      var cb=Math.max.apply(null, cs.map(function(e){return e.getBoundingClientRect().bottom;}));
+      var d=Math.round((cb - hb.top) + 14 - (sb.top - hb.top));
+      hsvg.style.transform='translateY('+d+'px)';
+    };
+    fitHero();
+    var rt=null;
+    window.addEventListener('resize',function(){ clearTimeout(rt); rt=setTimeout(fitHero,80); },{passive:true});
+    if(document.fonts&&document.fonts.ready) document.fonts.ready.then(fitHero);
+  }
+})();
+</script>
+
+</body>
+</html>
