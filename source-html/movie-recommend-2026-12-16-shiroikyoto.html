@@ -267,7 +267,7 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
   .chip{font-size:11px;padding:6px 12px;letter-spacing:.04em}
   .hero-sub{max-width:25em}
   .hero-scrim{background:
-    linear-gradient(to right,rgba(3,8,7,.97) 0%,rgba(3,8,7,.95) 46%,rgba(3,8,7,.88) 57%,rgba(3,8,7,.66) 63%,rgba(3,8,7,.36) 70%,rgba(3,8,7,.12) 78%,rgba(3,8,7,.02) 86%,rgba(3,8,7,0) 100%),
+    linear-gradient(to right,rgba(3,8,7,.97) 0px,rgba(3,8,7,.96) 396px,rgba(3,8,7,.90) 446px,rgba(3,8,7,.58) 474px,rgba(3,8,7,.22) 512px,rgba(3,8,7,.05) 560px,rgba(3,8,7,0) 610px,rgba(3,8,7,0) 100%),
     linear-gradient(to bottom,rgba(3,8,7,.92) 0%,rgba(3,8,7,.84) 20%,rgba(3,8,7,.62) 36%,rgba(3,8,7,.38) 48%,rgba(3,8,7,.16) 58%,rgba(3,8,7,.04) 68%,rgba(3,8,7,0) 78%,rgba(3,8,7,.1) 90%,rgba(3,8,7,.34) 100%)}
 }
 @media (max-width:1000px){
@@ -374,7 +374,7 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
 <filter id="f48b22" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="22"/></filter>
 <filter id="f48b34" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="34"/></filter>
 </defs>
-<style>@media (max-width:1000px){#h48trolley{display:none}}@media (max-width:1060px){#h48clock{display:none}}</style>
+<style>@media (max-width:1000px){#h48trolley{display:none}}@media (max-width:1060px){#h48clock{display:none}}@media (min-width:761px) and (max-width:1000px){#h48iv{display:none}}</style>
 <rect width="1440" height="900" fill="#030a09"/>
 <rect width="1440" height="760" fill="url(#g48wall)"/>
 <rect width="1440" height="760" fill="url(#tile48)"/>
@@ -1337,7 +1337,17 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
   function fitHero(){
     if(!heroSvg) return;
     if(window.innerWidth>1000){ heroSvg.style.transform=''; heroSvg.setAttribute('viewBox','0 0 1440 900'); return; }
-    if(window.innerWidth>760){ heroSvg.style.transform=''; heroSvg.setAttribute('viewBox','-70 0 1440 900'); return; }
+    if(window.innerWidth>760){
+      // 761–1000：文字块右侧没有足够余量，用 viewBox 把灯体整体推到文字右侧（不挪 svg 元素）
+      heroSvg.style.transform='';
+      var W=window.innerWidth, k=heroSvg.getBoundingClientRect().height/900;
+      var subR=document.querySelector('.hero-sub').getBoundingClientRect().right;
+      var lampW=256*k, leftPx=Math.min(subR+20, W-lampW-8);
+      if(leftPx<8) leftPx=8;
+      var u0=740-leftPx/k, minx=u0-720+W/(2*k);
+      heroSvg.setAttribute('viewBox',minx.toFixed(1)+' 0 1440 900');
+      return;
+    }
     var chips=document.querySelector('.chips').getBoundingClientRect();
     var lamp=document.getElementById('h48lamp');
     if(!lamp) return;
