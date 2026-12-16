@@ -54,6 +54,7 @@ h1{font-family:var(--serif);font-weight:400;font-size:clamp(40px,6.4vw,94px);lin
 .hero-sub{margin:28px 0 0;max-width:24em;font-size:16px;line-height:2.05;color:rgba(233,243,236,.9);text-wrap:pretty}
 .hero-sub em{display:block;margin-top:14px;padding-left:14px;font-style:normal;color:#f8fcf8;
   border-left:2px solid rgba(143,199,182,.95);letter-spacing:.02em}
+.hs-short{display:none}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:36px;max-width:880px}
 .chip{font-size:11.5px;letter-spacing:.06em;color:rgba(240,247,242,.92);border:1px solid rgba(240,247,242,.18);
   border-radius:999px;padding:6px 14px;background:rgba(4,11,9,.74);backdrop-filter:blur(7px)}
@@ -292,6 +293,7 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
   .hero-in{min-height:max(100vh,740px);padding-top:8vh;padding-bottom:96px}
   h1{font-size:clamp(34px,9.2vw,56px);letter-spacing:.14em}
   .hero-sub{font-size:14.5px;line-height:1.95;max-width:27em}
+  .hs-long{display:none}.hs-short{display:inline}
   .eyebrow{font-size:9.6px;letter-spacing:.18em;gap:9px}
   .eyebrow i{width:26px}
   .notice{font-size:10.4px;letter-spacing:.06em;padding:6px 13px}
@@ -372,7 +374,7 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
 <filter id="f48b22" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="22"/></filter>
 <filter id="f48b34" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="34"/></filter>
 </defs>
-<style>@media (max-width:1000px){#h48trolley{display:none}#h48clock{display:none}}@media (max-width:760px){#h48pan{transform:translate(0,0)}}</style>
+<style>@media (max-width:1000px){#h48trolley{display:none}}@media (max-width:1060px){#h48clock{display:none}}</style>
 <rect width="1440" height="900" fill="#030a09"/>
 <rect width="1440" height="760" fill="url(#g48wall)"/>
 <rect width="1440" height="760" fill="url(#tile48)"/>
@@ -526,8 +528,9 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
   <h1>白色巨塔</h1>
   <p class="latin">白い巨塔</p>
   <p class="latin">THE GREAT WHITE TOWER · 149 MIN · 1966</p>
-  <p class="hero-sub">大阪，浪速大学医学部附属医院。第一外科的东教授还有一年退休，下一任由三十一位教授投票决定。最被看好的接任者是他的副手财前五郎：刀开得最漂亮，也最不肯藏住野心。东宁可从校外请人来选，也不肯把位子交给他。就在两派开始数票的时候，一个胃癌病人从第一内科转进了第一外科。
-    <em>一把手术刀，一间手术室，三十一张票。它问的是：救人的手，能不能同时用来往上爬。</em></p>
+  <p class="hero-sub"><span class="hs-long">大阪，浪速大学医学部附属医院。第一外科的东教授还有一年退休，下一任由三十一位教授投票决定。最被看好的接任者是他的副手财前五郎：刀开得最漂亮，也最不肯藏住野心。东宁可从校外请人来选，也不肯把位子交给他。就在两派开始数票的时候，一个胃癌病人从第一内科转进了第一外科。
+    <em>一把手术刀，一间手术室，三十一张票。它问的是：救人的手，能不能同时用来往上爬。</em></span><span class="hs-short">大阪，浪速大学医学部附属医院。第一外科的东教授还有一年退休，三十一位教授投票选下一任；最被看好的接班人财前五郎，刀开得最漂亮，也最想坐那把椅子。
+    <em>一把手术刀，一间手术室，三十一张票。救人的手，能不能同时用来往上爬？</em></span></p>
   <div class="chips">
     <span class="chip"><b>1966</b> · 149 分钟</span>
     <span class="chip">山本萨夫</span>
@@ -1328,6 +1331,29 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
   }
   window.addEventListener('scroll',onScroll,{passive:true});
   onScroll();
+
+  // 窄屏首屏取景：按 chips 底边反算灯体下移量（不猜 vh）
+  var heroSvg=document.querySelector('.hero-svg');
+  function fitHero(){
+    if(!heroSvg) return;
+    if(window.innerWidth>760){ heroSvg.style.transform=''; heroSvg.setAttribute('viewBox','0 0 1440 900'); return; }
+    var chips=document.querySelector('.chips').getBoundingClientRect();
+    var lamp=document.getElementById('h48lamp');
+    if(!lamp) return;
+    // 窄屏横向取景：在 SVG 内把可视窗右移 90 单位，让灯体整体入画（不移动 svg 元素本身）
+    heroSvg.setAttribute('viewBox','90 0 1440 900');
+    heroSvg.style.transform='none';
+    var lr=lamp.getBoundingClientRect();
+    var target=chips.bottom+14;
+    var shift=Math.max(0,target-lr.top);
+    var maxShift=Math.max(0,window.innerHeight-10-lr.height-lr.top);
+    if(shift>maxShift) shift=maxShift;
+    heroSvg.style.transform='translateY('+Math.round(shift)+'px)';
+  }
+  window.addEventListener('resize',fitHero);
+  window.addEventListener('load',fitHero);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(fitHero);
+  fitHero();
 
 })();
 </script>

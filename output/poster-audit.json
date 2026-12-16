@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:44:04.430Z",
+  "generatedAt": "2026-12-16T05:50:22.863Z",
   "thresholds": {
     "minPortraitRatio": 1.2,
     "maxPortraitRatio": 2.2,
@@ -8,13 +8,13 @@
     "warnWidth": 500,
     "minBytes": 8192
   },
-  "total": 186,
+  "total": 187,
   "ok": 94,
-  "warn": 90,
+  "warn": 91,
   "error": 2,
   "ocr": {
     "available": true,
-    "checked": 169,
+    "checked": 170,
     "skippedVerified": 17,
     "error": null
   },
@@ -4284,6 +4284,56 @@
           "code": "untrusted_host",
           "severity": "warn",
           "detail": "图源不在可信白名单（pic.rmb.bdstatic.com）"
+        }
+      ]
+    },
+    {
+      "id": "20261216-shiroikyoto",
+      "zhTitle": "白色巨塔",
+      "sourceTitle": "あまりにひどい【白い巨塔】 【白色巨塔】中国産海賊版DVD",
+      "year": "1966",
+      "source": "本地",
+      "imageUrl": "posters/20261216-shiroikyoto.jpg",
+      "host": "shiroikyoto-kaizoku.up.seesaa.net",
+      "tier": "unknown",
+      "size": "1516KB",
+      "dims": "1536×2048",
+      "ratio": 1.33,
+      "identityKind": "name",
+      "identityHits": [
+        "片名中文"
+      ],
+      "evidence": {
+        "level": "strong",
+        "reasons": [
+          "片名命中「白色巨塔」",
+          "书名号片名命中「白い巨塔」"
+        ],
+        "conflicts": []
+      },
+      "imageEvidence": {
+        "available": true,
+        "titleHit": null,
+        "yearMatch": false,
+        "years": [],
+        "dominantText": "单碟时间高达7小时 HDVD",
+        "reasons": [
+          "图片最大文字为“单碟时间高达7小时 HDVD”，未能与片名直接对应"
+        ],
+        "conflicts": []
+      },
+      "verified": false,
+      "status": "warn",
+      "issues": [
+        {
+          "code": "untrusted_host",
+          "severity": "warn",
+          "detail": "图源不在可信白名单（shiroikyoto-kaizoku.up.seesaa.net）"
+        },
+        {
+          "code": "visual_title_unverified",
+          "severity": "warn",
+          "detail": "图片能读到文字，但最大文字“单碟时间高达7小时 HDVD”没有对上片名，建议核对"
         }
       ]
     },
