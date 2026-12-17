@@ -1,19 +1,45 @@
 {
-  "at": "2026-12-16T06:08:19.714Z",
+  "at": "2026-12-16T22:00:08.098Z",
   "dryRun": false,
   "targetCount": 2,
-  "fixedCount": 0,
-  "failureCount": 2,
-  "changes": [],
+  "fixedCount": 1,
+  "failureCount": 1,
+  "changes": [
+    {
+      "id": "20261208-ohayo",
+      "zhTitle": "早安",
+      "before": {
+        "imageUrl": "posters/20261208-ohayo.jpg",
+        "dims": "960×1440",
+        "status": "error",
+        "issues": [
+          "identity_unverified"
+        ]
+      },
+      "after": {
+        "imageUrl": "posters/20261208-ohayo.jpg",
+        "dims": "2000×3000",
+        "source": "ddg",
+        "url": "https://image.tmdb.org/t/p/original/2j8XKswxHwKVluOk3DIBNU3Vl38.jpg",
+        "title": "お早よう (1959) - Filmer - Film . nu"
+      }
+    }
+  ],
   "failures": [
     {
       "id": "20261207-radio",
       "reason": "没有可用的替代候选"
-    },
-    {
-      "id": "20261208-ohayo",
-      "reason": "没有可用的替代候选"
     }
   ],
-  "recheck": []
+  "recheck": [
+    {
+      "id": "20261208-ohayo",
+      "status": "error",
+      "dims": "2000×3000",
+      "issues": [
+        "identity_unverified",
+        "visual_title_unverified"
+      ]
+    }
+  ]
 }
