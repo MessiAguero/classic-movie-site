@@ -1475,16 +1475,17 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
     var k=H/900;
     if(W>760){
       heroSvg.style.transform='';
-      var minT=1230-W/k;
+      var minT=510-W/(2*k);
       heroSvg.setAttribute('viewBox',minT.toFixed(1)+' 0 1440 900');
       return;
     }
-    var minx=Math.max(690,1230-W/k);
+    var L=Math.max(690,1230-W/k);
+    var minx=L+W/(2*k)-720;
     heroSvg.setAttribute('viewBox',minx.toFixed(1)+' 0 1440 900');
     heroSvg.style.transform='none';
     var chips=document.querySelector('.chips').getBoundingClientRect();
     var top=heroEl.getBoundingClientRect().top;
-    var shift=(chips.bottom+12)-(top+262*k);
+    var shift=(chips.bottom+12)-(top+264*k);
     var maxShift=(top+H-4)-(top+452*k);
     if(shift<0) shift=0;
     if(shift>maxShift) shift=maxShift;
