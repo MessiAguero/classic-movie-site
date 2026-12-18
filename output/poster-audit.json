@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:39:07.130Z",
+  "generatedAt": "2026-12-18T05:54:36.447Z",
   "thresholds": {
     "minPortraitRatio": 1.2,
     "maxPortraitRatio": 2.2,
@@ -8,13 +8,13 @@
     "warnWidth": 500,
     "minBytes": 8192
   },
-  "total": 188,
+  "total": 189,
   "ok": 95,
-  "warn": 91,
+  "warn": 92,
   "error": 2,
   "ocr": {
     "available": true,
-    "checked": 171,
+    "checked": 172,
     "skippedVerified": 17,
     "error": null
   },
@@ -4384,6 +4384,57 @@
       "verified": false,
       "status": "ok",
       "issues": []
+    },
+    {
+      "id": "20261218-nakedisland",
+      "zhTitle": "裸岛",
+      "sourceTitle": "裸岛[1960/日本/剧情][2.59G/MKV/中字] - 久电影",
+      "year": "1960",
+      "source": "本地",
+      "imageUrl": "posters/20261218-nakedisland.jpg",
+      "host": "www.9dy.top",
+      "tier": "unknown",
+      "size": "320KB",
+      "dims": "564×752",
+      "ratio": 1.33,
+      "identityKind": "name",
+      "identityHits": [
+        "片名中文",
+        "年份"
+      ],
+      "evidence": {
+        "level": "strong",
+        "reasons": [
+          "片名命中「裸岛」",
+          "年份命中 1960"
+        ],
+        "conflicts": []
+      },
+      "imageEvidence": {
+        "available": true,
+        "titleHit": null,
+        "yearMatch": false,
+        "years": [],
+        "dominantText": "TODD-AO",
+        "reasons": [
+          "图片最大文字为“TODD-AO”，未能与片名直接对应"
+        ],
+        "conflicts": []
+      },
+      "verified": false,
+      "status": "warn",
+      "issues": [
+        {
+          "code": "untrusted_host",
+          "severity": "warn",
+          "detail": "图源不在可信白名单（www.9dy.top）"
+        },
+        {
+          "code": "visual_title_unverified",
+          "severity": "warn",
+          "detail": "图片能读到文字，但最大文字“TODD-AO”没有对上片名，建议核对"
+        }
+      ]
     },
     {
       "id": "20260427",
