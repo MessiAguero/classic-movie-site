@@ -1,19 +1,44 @@
 {
-  "at": "2026-12-19T03:38:51.486Z",
+  "at": "2026-12-19T04:42:28.260Z",
   "dryRun": false,
   "targetCount": 2,
-  "fixedCount": 0,
-  "failureCount": 2,
-  "changes": [],
-  "failures": [
+  "fixedCount": 1,
+  "failureCount": 1,
+  "changes": [
     {
       "id": "20261207-radio",
-      "reason": "没有可用的替代候选"
-    },
+      "zhTitle": "广播时间",
+      "before": {
+        "imageUrl": "posters/20261207-radio.jpg",
+        "dims": "667×1000",
+        "status": "error",
+        "issues": [
+          "identity_unverified"
+        ]
+      },
+      "after": {
+        "imageUrl": "posters/20261207-radio.jpg",
+        "dims": "2000×3000",
+        "source": "bing",
+        "url": "https://image.tmdb.org/t/p/original/utcEAsgH22k2qz7RXIcInLP2spW.jpg",
+        "title": "ラヂオの時間 (1997) - ポスター画像 — The Movie Database (TMDB)"
+      }
+    }
+  ],
+  "failures": [
     {
       "id": "20261208-ohayo",
       "reason": "没有可用的替代候选"
     }
   ],
-  "recheck": []
+  "recheck": [
+    {
+      "id": "20261207-radio",
+      "status": "error",
+      "dims": "2000×3000",
+      "issues": [
+        "identity_unverified"
+      ]
+    }
+  ]
 }
