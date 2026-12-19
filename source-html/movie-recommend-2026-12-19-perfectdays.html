@@ -2313,8 +2313,9 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
       return;
     }
     var k4=H/900, Wv4=W/k4;
-    if(W < 436*k4+12) heroEl.classList.add('notower');
-    var L4=834-6/k4;
+    var fitT=(W >= 436*k4+10);
+    if(!fitT) heroEl.classList.add('notower');
+    var L4=fitT?Math.min(834-6/k4, 1270-(W-8)/k4):(834-6/k4);
     vb(L4+Wv4/2-720,0,1440,900);
     dropShift(k4,H);
   }
