@@ -38,8 +38,8 @@ body::before{content:"";position:fixed;inset:0;z-index:2;pointer-events:none;opa
     linear-gradient(to bottom,rgba(4,8,16,.5) 0%,rgba(4,8,16,.26) 11%,rgba(4,8,16,.04) 25%,rgba(4,8,16,0) 42%,rgba(4,8,16,0) 70%,rgba(4,8,16,.14) 87%,rgba(4,8,16,.48) 100%)}
 .hero.flow .chips{margin-top:30px;padding-top:0}
 .hero.side .hero-scrim{background:
-    radial-gradient(ellipse 600px 640px at 0% 0%,rgba(4,8,16,.97) 0%,rgba(4,8,16,.94) 46%,rgba(4,8,16,.76) 70%,rgba(4,8,16,.4) 86%,rgba(4,8,16,0) 100%),
-    linear-gradient(to bottom,rgba(4,8,16,.5) 0%,rgba(4,8,16,.2) 14%,rgba(4,8,16,0) 34%,rgba(4,8,16,0) 80%,rgba(4,8,16,.34) 100%)}
+    linear-gradient(to bottom,rgba(4,8,16,.95) 0%,rgba(4,8,16,.93) var(--s1,46%),rgba(4,8,16,.82) var(--s2,58%),rgba(4,8,16,.52) var(--s3,65%),rgba(4,8,16,.18) var(--s4,70%),rgba(4,8,16,0) var(--s5,75%),rgba(4,8,16,0) 100%),
+    radial-gradient(ellipse 640px 560px at 0% 0%,rgba(4,8,16,.94) 0%,rgba(4,8,16,.66) 58%,rgba(4,8,16,0) 100%)}
 .hero.below .hero-scrim{background:
     linear-gradient(to bottom,rgba(4,8,16,.48) 0%,rgba(4,8,16,.28) 24%,rgba(4,8,16,0) 48%,rgba(4,8,16,0) 100%)}
 .notice{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;font-size:11px;
@@ -2244,13 +2244,30 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
   window.addEventListener('scroll',onScroll,{passive:true});
   onScroll();
 
-  // 首屏取景：>1000 用 viewBox 把树、长椅、晴空塔整组靠右排；761–1000 先试「场景缩到文字下方」，放不下再退回「场景靠右」；<=760 文字在上、长椅与塔在下
+  // 首屏取景：>1000 把树、长椅、晴空塔整组靠右排；761–1000 先试「场景缩进文字下方」，放不下退回「场景靠右」；<=760 文字在上、长椅与塔在下
   var heroSvg=document.querySelector('.hero-svg');
   var heroEl=document.querySelector('.hero');
-  var chipsEl=document.querySelector('.chips');
-  var subEl=document.querySelector('.hero-sub');
-  function rel(el){ var r=el.getBoundingClientRect(), h=heroEl.getBoundingClientRect(); return {top:r.top-h.top,bottom:r.bottom-h.top,left:r.left-h.left,right:r.right-h.left}; }
+  var chipEls=document.querySelectorAll('.chips .chip');
+  function rel(v){ var h=heroEl.getBoundingClientRect(); return {top:v.top-h.top,bottom:v.bottom-h.top,left:v.left-h.left,right:v.right-h.left}; }
+  function chipBox(){
+    var b=rel(chipEls[0].getBoundingClientRect());
+    chipEls.forEach(function(c){ var q=rel(c.getBoundingClientRect());
+      b.top=Math.min(b.top,q.top); b.bottom=Math.max(b.bottom,q.bottom); b.left=Math.min(b.left,q.left); b.right=Math.max(b.right,q.right); });
+    return b;
+  }
   function vb(x,y,w,h){ heroSvg.setAttribute('viewBox',x.toFixed(1)+' '+y.toFixed(1)+' '+w+' '+h); }
+  function dropShift(k,H){
+    var cb=chipBox(), bt=628*k, bb=814*k;
+    var sh=(cb.bottom+12)-bt, mx=(H-4)-bb;
+    if(sh<0) sh=0; if(sh>mx) sh=mx;
+    if(sh>0) heroSvg.style.transform='translateY('+Math.round(sh)+'px)';
+    var top=bt+sh;
+    heroEl.style.setProperty('--s1',Math.max(0,top-180)+'px');
+    heroEl.style.setProperty('--s2',Math.max(0,top-104)+'px');
+    heroEl.style.setProperty('--s3',Math.max(0,top-56)+'px');
+    heroEl.style.setProperty('--s4',Math.max(0,top-26)+'px');
+    heroEl.style.setProperty('--s5',Math.max(0,top-4)+'px');
+  }
   function fitHero(pass){
     if(!heroSvg||!heroEl) return;
     pass=pass||0;
@@ -2259,63 +2276,47 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
     heroEl.classList.remove('below','side','flow');
     heroSvg.style.transform='';
     if(W>1000){
-      var kH=H/900, kW=W/1440, R=1279;
-      if(kW<=kH){                       // 宽度是约束（方形/竖屏桌面）
-        var k=kH, Wv=W/k;
-        var minx=R-720-Wv/2;
-        vb(minx,0,1440,900);
-      } else {                          // 宽度有余：看高度裁多少
-        var k2=kW, visH=H/k2;
-        if(visH>=836){ vb(-161,0,1440,900); }
-        else if(visH>=770){ vb(-161,64+visH-900,1440,900); }
-        else { vb(0,0,1440,900); }      // 极宽扁屏：退回居中，两侧由延长背景兜底
+      var kH=H/900, kW=W/1440, R=1279, k, L;
+      if(kW<=kH){ k=kH; var Wv=W/k; vb(R-720-Wv/2,0,1440,900); L=R-Wv; }
+      else { k=kW; var visH=H/k;
+        if(visH>=836){ vb(-161,0,1440,900); L=-161; }
+        else if(visH>=770){ vb(-161,64+visH-900,1440,900); L=-161; }
+        else { k=kH; var Wv2=W/k; vb(0,0,1440,900); L=720-Wv2/2; }
       }
-      // 底部 chips 与长椅/塔相交时，把 chips 提到导语下方
-      if(chipsEl){
-        var cr=rel(chipsEl), hit=false;
-        ['h52bench','h52tower'].forEach(function(id){
-          var g=document.getElementById(id); if(!g) return;
-          var b=rel(g);
-          if(cr.right>b.left-10 && cr.left<b.right+10 && cr.bottom>b.top-10 && cr.top<b.bottom+10) hit=true;
-        });
-        if(hit && pass<1){ heroEl.classList.add('flow'); requestAnimationFrame(function(){ fitHero(1); }); }
+      var cb=chipBox();
+      var hit=(cb.bottom>628*k-10 && cb.right>(834-L)*k-10);
+      if(hit){
+        heroEl.classList.add('flow','side');
+        if(pass<1){ requestAnimationFrame(function(){ fitHero(1); }); return; }
+        if(pass===1){ dropShift(k,H); requestAnimationFrame(function(){ fitHero(2); }); return; }
+        dropShift(k,H);
       }
       return;
     }
     if(W>760){
-      // 先按「chips 在导语下方」量一次，判断场景能否整体缩到文字下面
       heroEl.classList.add('flow');
-      var flowBottom=rel(chipsEl).bottom;
-      var kReq=W/1440;
+      if(pass===0){ requestAnimationFrame(function(){ fitHero(1); }); return; }
+      var flowK=W/1440;
+      var flowBottom=chipBox().bottom;
       var kMax=(H-flowBottom-14)/792;
-      if(kMax>=kReq){
+      if(kMax>=flowK){
         heroEl.classList.add('below');
-        var kk=kReq, vbH=H/kk;
+        var vbH=H/flowK;
         vb(0,-(vbH-900),1440,vbH);
-        if(pass<1) requestAnimationFrame(function(){ fitHero(1); });
         return;
       }
-      // 放不下：场景靠右，chips 留在导语下方
       heroEl.classList.add('side');
       var k3=Math.max(W/1440,H/900), Wv3=W/k3, R3=1292;
-      if(Wv3>=1440){ vb(0,0,1440,900); }
-      else { vb(R3-720-Wv3/2,0,1440,900); }
-      if(pass<1) requestAnimationFrame(function(){ fitHero(1); });
+      if(Wv3>=1440){ vb(0,0,1440,900); } else { vb(R3-720-Wv3/2,0,1440,900); }
+      dropShift(k3,H);
       return;
     }
-    // 手机：文字在上、场景在下；横向取景把长椅与晴空塔框进画面
-    var k4=H/900;
-    var L=Math.min(838-10/k4, 1268-(W-10)/k4);
-    var Wv4=W/k4;
-    vb(L+Wv4/2-720,0,1440,900);
-    var cr4=rel(chipsEl);
-    var shift=(cr4.bottom+12)-(628*k4);
-    var maxShift=(H-4)-(812*k4);
-    if(shift<0) shift=0;
-    if(shift>maxShift) shift=maxShift;
-    if(shift>0) heroSvg.style.transform='translateY('+Math.round(shift)+'px)';
+    var k4=H/900, Wv4=W/k4;
+    var L4=Math.min(838-10/k4, 1268-(W-10)/k4);
+    vb(L4+Wv4/2-720,0,1440,900);
+    dropShift(k4,H);
   }
-  window.addEventListener('resize',fitHero);
+  window.addEventListener('resize',function(){ fitHero(0); });
   window.addEventListener('load',function(){ fitHero(0); });
   if(document.fonts&&document.fonts.ready) document.fonts.ready.then(function(){ fitHero(0); });
   fitHero(0);
