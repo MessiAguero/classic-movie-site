@@ -467,6 +467,215 @@ fs.writeFileSync(
   }).replace('</body>', `${contactScript}\n</body>`),
 );
 
+// 7.5) 线上后台页（管理员登录查看访问数据 / 留言）
+const moviesTitleMap = Object.fromEntries(movies.map((m) => [m.id, m.zhTitle || m.id]));
+const adminBody = `${pageTitle('管理<em>后台</em>', '访问数据 · 留言审核（仅管理员可见）')}
+<div id="adm-login" class="cmp-info cmp-card adm-box">
+  <h3>管理员登录</h3>
+  <form class="cmp-form" id="adm-form">
+    <label>邮箱<input name="email" type="email" autocomplete="username" placeholder="admin@classicmovie.local" required></label>
+    <label>密码<input name="pw" type="password" autocomplete="current-password" placeholder="管理员密码" required></label>
+    <div class="full"><button class="cmp-btn" type="submit">登 录</button><div class="cmp-flash" id="adm-msg"></div></div>
+  </form>
+</div>
+<div id="adm-dash" style="display:none">
+  <div class="adm-bar" id="adm-bar">
+    <span id="adm-user"></span>
+    <button class="cmp-btn adm-mini" id="adm-refresh" type="button">刷 新</button>
+    <button class="cmp-btn adm-mini" id="adm-logout" type="button">退 出</button>
+  </div>
+  <div class="cmp-grid p4" id="adm-cards"></div>
+  <div class="cmp-info cmp-card" style="margin-top:16px">
+    <h3>每日趋势（近 14 天）</h3>
+    <div id="adm-trend"></div>
+  </div>
+  <div class="cmp-grid p2" style="margin-top:16px">
+    <div class="cmp-info cmp-card"><h3>页面排行（近 30 天）</h3><div id="adm-pages"></div></div>
+    <div class="cmp-info cmp-card"><h3>来源排行（近 30 天）</h3><div id="adm-refs"></div></div>
+  </div>
+  <div class="cmp-info cmp-card" style="margin-top:16px">
+    <h3>最近访问</h3>
+    <div id="adm-recent"></div>
+  </div>
+  <div class="cmp-info cmp-card" style="margin-top:16px">
+    <h3>留言板</h3>
+    <div id="adm-msgs"></div>
+  </div>
+</div>
+<style>
+.adm-box{max-width:520px;margin:0 auto}
+.adm-bar{display:flex;align-items:center;gap:10px;margin-bottom:14px;font-size:13px;color:var(--ink-dim)}
+.adm-bar span{margin-right:auto}
+.adm-mini{padding:7px 16px;font-size:12.5px;letter-spacing:.1em}
+.adm-stat{padding:20px 22px}
+.adm-stat b{display:block;font-size:13px;color:var(--gold);letter-spacing:.12em;font-weight:400}
+.adm-stat strong{display:block;font-family:"Times New Roman",serif;font-size:30px;color:var(--ink);line-height:1.4}
+.adm-stat small{font-size:12px;color:var(--ink-dim)}
+.adm-trow{display:flex;align-items:center;gap:12px;padding:5px 0;font-size:13px}
+.adm-trow .d{width:96px;color:var(--ink-dim);font-family:"Times New Roman",serif}
+.adm-trow .bar{flex:1;height:12px;background:rgba(216,161,74,.1);border-radius:6px;overflow:hidden}
+.adm-trow .bar i{display:block;height:100%;background:linear-gradient(90deg,rgba(216,161,74,.55),var(--gold-bright));border-radius:6px}
+.adm-trow .v{width:88px;text-align:right;color:var(--ink-soft)}
+.adm-list div.r{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dashed rgba(216,161,74,.15);font-size:13.5px;color:var(--ink-soft)}
+.adm-list div.r:last-child{border-bottom:none}
+.adm-list .n{color:var(--ink)}
+.adm-tbl{width:100%;border-collapse:collapse;font-size:13px}
+.adm-tbl th,.adm-tbl td{text-align:left;padding:7px 6px;border-bottom:1px dashed rgba(216,161,74,.15);color:var(--ink-soft)}
+.adm-tbl th{color:var(--gold);font-weight:400;letter-spacing:.08em}
+.adm-msg{padding:10px 0;border-bottom:1px dashed rgba(216,161,74,.15)}
+.adm-msg:last-child{border-bottom:none}
+.adm-msg .top{display:flex;gap:10px;align-items:center;font-size:13px;color:var(--ink-dim)}
+.adm-msg .top b{color:var(--ink)}
+.adm-msg .txt{font-size:14px;color:var(--ink-soft);margin-top:4px}
+.adm-msg .ops{margin-top:6px;display:flex;gap:8px}
+.adm-tag{font-size:11px;padding:1px 8px;border-radius:10px;border:1px solid rgba(216,161,74,.4);color:var(--gold)}
+</style>`;
+
+const adminScript = `<script>
+(function(){
+  var SB='${SUPABASE_URL}', K='${SUPABASE_ANON}', LS='cm_admin_ses';
+  var MOVIES=${JSON.stringify(moviesTitleMap)};
+  var $=function(id){return document.getElementById(id)};
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]})}
+  function ses(){try{return JSON.parse(localStorage.getItem(LS)||'null')}catch(e){return null}}
+  function showLogin(){ $('adm-login').style.display=''; $('adm-dash').style.display='none'; }
+  function showDash(){ $('adm-login').style.display='none'; $('adm-dash').style.display=''; }
+
+  async function api(path, opt){
+    opt=opt||{};
+    var s=ses();
+    var h={'apikey':K,'Authorization':'Bearer '+(s?s.access_token:K)};
+    if(opt.body!==undefined)h['Content-Type']='application/json';
+    var r=await fetch(SB+path,{method:opt.method||'GET',headers:h,body:opt.body!==undefined?JSON.stringify(opt.body):undefined});
+    if(r.status===401){ localStorage.removeItem(LS); showLogin(); throw new Error('登录已过期，请重新登录'); }
+    var t=await r.text(); var d=null; try{d=t?JSON.parse(t):null}catch(e){d=t}
+    if(!r.ok) throw new Error((d&&(d.message||d.error_description||d.error))||('请求失败 '+r.status));
+    return d;
+  }
+
+  var fmtDay=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'});
+  function dayOf(iso){return fmtDay.format(new Date(iso))}
+  var fmtTime=new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false});
+  var PT={'/index.html':'今日推荐（首页）','/archive.html':'往期推荐','/gallery.html':'电影海报','/quotes.html':'经典台词','/analyses.html':'经典解析','/contact.html':'联系我们','/admin.html':'管理后台'};
+  function pathLabel(p){
+    if(PT[p])return PT[p];
+    var m=/^\\/daily\\/(.+)\\.html$/.exec(p);
+    if(m)return '《'+(MOVIES[m[1]]||m[1])+'》当日推荐页';
+    if(p.indexOf('/posters/')===0)return '海报图片';
+    return p;
+  }
+  function refLabel(ref){
+    if(!ref)return '直接访问';
+    if(ref==='internal')return '站内跳转';
+    try{return new URL(ref).host.replace(/^www\\./,'')}catch(e){return String(ref).slice(0,40)}
+  }
+  function uniq(list,key){var s={},n=0;for(var i=0;i<list.length;i++){var v=list[i][key];if(v&&!s[v]){s[v]=1;n++}}return n}
+  function sum(list){return {pv:list.length,uv:uniq(list,'visitor_id'),ses:uniq(list,'session_id')}}
+
+  async function fetchViews(){
+    var out=[],off=0;
+    while(off<20000){
+      var b=await api('/rest/v1/page_views?select=created_at,path,referrer,visitor_id,session_id&order=created_at.desc&limit=1000&offset='+off);
+      if(!b||!b.length)break;
+      out=out.concat(b);
+      if(b.length<1000)break;
+      off+=1000;
+    }
+    return out;
+  }
+
+  function statCard(label,s){return '<div class="adm-stat cmp-card"><b>'+label+'</b><strong>'+s.pv+'</strong><small>PV · UV '+s.uv+' · 会话 '+s.ses+'</small></div>'}
+
+  async function render(){
+    $('adm-bar').querySelector('span').textContent='当前登录：'+(ses()?ses().email:'');
+    var rows=await fetchViews();
+    var now=Date.now(), cut=function(n){return new Date(now-n*86400000).toISOString()};
+    var todayStr=dayOf(new Date(now).toISOString());
+    var today=rows.filter(function(r){return dayOf(r.created_at)===todayStr});
+    var d7=rows.filter(function(r){return r.created_at>=cut(7)});
+    var d30=rows.filter(function(r){return r.created_at>=cut(30)});
+    $('adm-cards').innerHTML=statCard('今日',sum(today))+statCard('近 7 天',sum(d7))+statCard('近 30 天',sum(d30))+statCard('累计',sum(rows));
+
+    var days=[];for(var i=13;i>=0;i--)days.push(dayOf(new Date(now-i*86400000).toISOString()));
+    var by={};days.forEach(function(d){by[d]=[]});
+    rows.forEach(function(r){var d=dayOf(r.created_at);if(by[d])by[d].push(r)});
+    var max=1;days.forEach(function(d){if(by[d].length>max)max=by[d].length});
+    $('adm-trend').innerHTML=days.map(function(d){
+      var l=by[d], w=Math.round(l.length/max*100);
+      return '<div class="adm-trow"><span class="d">'+d+'</span><span class="bar"><i style="width:'+w+'%"></i></span><span class="v">'+l.length+' PV · '+uniq(l,'visitor_id')+' UV</span></div>';
+    }).join('');
+
+    var pm={};d30.forEach(function(r){(pm[r.path]=pm[r.path]||[]).push(r)});
+    var pages=Object.keys(pm).map(function(p){return {p:p,pv:pm[p].length,uv:uniq(pm[p],'visitor_id')}}).sort(function(a,b){return b.pv-a.pv}).slice(0,15);
+    $('adm-pages').innerHTML=pages.length?'<div class="adm-list">'+pages.map(function(x){return '<div class="r"><span class="n">'+esc(pathLabel(x.p))+'</span><span>'+x.pv+' PV · '+x.uv+' UV</span></div>'}).join('')+'</div>':'<div class="cmp-empty">暂无数据</div>';
+
+    var rm={};d30.forEach(function(r){var k=refLabel(r.referrer);(rm[k]=rm[k]||[]).push(r)});
+    var refs=Object.keys(rm).map(function(k){return {k:k,pv:rm[k].length,uv:uniq(rm[k],'visitor_id')}}).sort(function(a,b){return b.pv-a.pv}).slice(0,10);
+    $('adm-refs').innerHTML=refs.length?'<div class="adm-list">'+refs.map(function(x){return '<div class="r"><span class="n">'+esc(x.k)+'</span><span>'+x.pv+' PV · '+x.uv+' UV</span></div>'}).join('')+'</div>':'<div class="cmp-empty">暂无数据</div>';
+
+    var recent=rows.slice(0,20);
+    $('adm-recent').innerHTML=recent.length?'<table class="adm-tbl"><tr><th>时间</th><th>页面</th><th>来源</th><th>访客</th></tr>'+recent.map(function(r){
+      return '<tr><td>'+esc(fmtTime.format(new Date(r.created_at)))+'</td><td>'+esc(pathLabel(r.path))+'</td><td>'+esc(refLabel(r.referrer))+'</td><td>'+esc((r.visitor_id||'—').slice(0,8))+'</td></tr>';
+    }).join('')+'</table>':'<div class="cmp-empty">暂无访问记录</div>';
+  }
+
+  async function loadMsgs(){
+    var rows=await api('/rest/v1/messages?select=*&order=created_at.desc');
+    $('adm-msgs').innerHTML=(rows&&rows.length)?rows.map(function(m){
+      return '<div class="adm-msg"><div class="top"><b>'+esc(m.name||'匿名')+'</b><span>'+esc(m.contact||'')+'</span><span>'+esc(fmtTime.format(new Date(m.created_at)))+'</span><span class="adm-tag">'+esc(m.status)+'</span></div><div class="txt">'+esc(m.content)+'</div><div class="ops"><button class="cmp-btn adm-mini" type="button" data-msg="'+m.id+'" data-st="approved">通过</button><button class="cmp-btn adm-mini" type="button" data-msg="'+m.id+'" data-st="archived">归档</button></div></div>';
+    }).join(''):'<div class="cmp-empty">暂无留言</div>';
+    Array.prototype.forEach.call($('adm-msgs').querySelectorAll('button[data-msg]'),function(b){
+      b.onclick=async function(){
+        b.disabled=true;
+        try{await api('/rest/v1/messages?id=eq.'+b.getAttribute('data-msg'),{method:'PATCH',body:{status:b.getAttribute('data-st')}});await loadMsgs();}
+        catch(e){alert(e.message);b.disabled=false}
+      };
+    });
+  }
+
+  async function refreshAll(){
+    try{ await render(); await loadMsgs(); }
+    catch(e){ if(ses()) alert(e.message); }
+  }
+
+  $('adm-form').addEventListener('submit', async function(e){
+    e.preventDefault();
+    var f=e.target, email=f.email.value.trim(), pw=f.pw.value, msg=$('adm-msg');
+    msg.textContent='登录中…';
+    try{
+      var r=await fetch(SB+'/auth/v1/token?grant_type=password',{method:'POST',headers:{'apikey':K,'Content-Type':'application/json'},body:JSON.stringify({email:email,password:pw})});
+      var d=await r.json();
+      if(!r.ok){ msg.textContent='账号或密码错误'; return; }
+      localStorage.setItem(LS,JSON.stringify({access_token:d.access_token,refresh_token:d.refresh_token,expires_at:Date.now()+d.expires_in*1000,email:email}));
+      var ok=await api('/rest/v1/rpc/is_admin',{method:'POST',body:{}});
+      if(ok!==true){ localStorage.removeItem(LS); msg.textContent='该账号不是管理员'; return; }
+      msg.textContent=''; f.reset(); showDash(); refreshAll();
+    }catch(err){ msg.textContent='登录失败：'+(err.message||err); }
+  });
+  $('adm-logout').addEventListener('click', function(){ localStorage.removeItem(LS); showLogin(); });
+  $('adm-refresh').addEventListener('click', refreshAll);
+
+  (async function(){
+    if(!ses()){ showLogin(); return; }
+    try{
+      var ok=await api('/rest/v1/rpc/is_admin',{method:'POST',body:{}});
+      if(ok!==true){ localStorage.removeItem(LS); showLogin(); return; }
+      showDash(); refreshAll();
+    }catch(e){ showLogin(); }
+  })();
+})();
+</script>`;
+
+fs.writeFileSync(
+  path.join(DIST, 'admin.html'),
+  shell({
+    title: '管理后台 · 经典电影推荐',
+    current: '',
+    prefix: '',
+    body: adminBody,
+  }).replace('</body>', `${adminScript}\n</body>`),
+);
+
 // 8) 404 兜底
 fs.writeFileSync(
   path.join(DIST, '404.html'),
