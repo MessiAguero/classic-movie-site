@@ -182,6 +182,34 @@ const TOP_BUTTON = `<button class="cmp-top" id="cmp-top" aria-label="回到顶�
   onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
 <script>addEventListener('scroll',function(){var b=document.getElementById('cmp-top');if(b){b.className='cmp-top'+(scrollY>400?' on':'')}},{passive:true});</script>`;
 
+/**
+ * 访问统计埋点：每次页面加载向 Supabase 写一条 page_views 记录。
+ * - 只在 http(s) 下运行；自动化浏览器（navigator.webdriver）不上报；
+ * - visitor_id 存 localStorage 用于统计 UV，session_id 存 sessionStorage；
+ * - 站内跳转的 referrer 记为 internal，避免污染来源统计。
+ */
+const TRACK_SCRIPT = `<script>
+(function(){
+  if(location.protocol!=='http:'&&location.protocol!=='https:')return;
+  if(navigator.webdriver)return;
+  try{
+    var SB='${SUPABASE_URL}',K='${SUPABASE_ANON}';
+    var vid=localStorage.getItem('cm_vid');
+    if(!vid){vid=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():(Date.now().toString(36)+Math.random().toString(36).slice(2,10));localStorage.setItem('cm_vid',vid);}
+    var sid=sessionStorage.getItem('cm_sid');
+    if(!sid){sid=Date.now().toString(36)+Math.random().toString(36).slice(2,10);sessionStorage.setItem('cm_sid',sid);}
+    var p=location.pathname.replace(/^\\/classic-movie-site/,'')||'/';
+    if(p==='/'||p==='')p='/index.html';
+    var ref=document.referrer||'';
+    if(ref&&ref.indexOf(location.host)>=0)ref='internal';
+    if(ref.length>300)ref=ref.slice(0,300);
+    fetch(SB+'/rest/v1/rpc/track_page_view',{method:'POST',keepalive:true,
+      headers:{apikey:K,Authorization:'Bearer '+K,'Content-Type':'application/json'},
+      body:JSON.stringify({p_path:p,p_ref:ref,p_vid:vid,p_sid:sid})}).catch(function(){});
+  }catch(e){}
+})();
+</script>`;
+
 function shell({ title, current, prefix, body, extraHead = '' }) {
   return `<!DOCTYPE html>
 <html lang="zh-CN">
@@ -199,6 +227,7 @@ ${body}
 </div>
 <footer class="cmp-foot"><div class="m">经典电影推荐</div>每日一部公认经典 · 评分高 · 口碑好 · 不剧透</footer>
 ${TOP_BUTTON}
+${TRACK_SCRIPT}
 <script>if('scrollRestoration' in history)history.scrollRestoration='manual';</script>
 </body>
 </html>`;
@@ -236,7 +265,7 @@ for (const p of pages) {
     ? html.replace(/<body([^>]*)>/i, `<body$1>\n${navHtml('../', '')}`)
     : `${navHtml('../', '')}\n${html}`;
   html = html.includes('</body>')
-    ? html.replace('</body>', `${TOP_BUTTON}\n${BACK_TO_TOP}\n</body>`)
+    ? html.replace('</body>', `${TOP_BUTTON}\n${BACK_TO_TOP}\n${TRACK_SCRIPT}\n</body>`)
     : html + TOP_BUTTON + BACK_TO_TOP;
   fs.writeFileSync(path.join(DIST, 'daily', `${p.id}.html`), html);
 }
@@ -251,7 +280,7 @@ if (latestId) {
     ? html.replace(/<body([^>]*)>/i, `<body$1>\n${navHtml('', 'index.html')}`)
     : `${navHtml('', 'index.html')}\n${html}`;
   html = html.includes('</body>')
-    ? html.replace('</body>', `${TOP_BUTTON}\n${BACK_TO_TOP}\n</body>`)
+    ? html.replace('</body>', `${TOP_BUTTON}\n${BACK_TO_TOP}\n${TRACK_SCRIPT}\n</body>`)
     : html + TOP_BUTTON + BACK_TO_TOP;
   fs.writeFileSync(path.join(DIST, 'index.html'), html);
   console.log(`首页 ← ${latestId}（${byId.get(latestId)?.zhTitle || ''}）`);
