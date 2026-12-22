@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T06:43:06.251Z",
+  "generatedAt": "2026-12-22T07:50:20.853Z",
   "thresholds": {
     "minPortraitRatio": 1.2,
     "maxPortraitRatio": 2.2,
@@ -3901,8 +3901,8 @@
       "imageUrl": "posters/20261208-ohayo.jpg",
       "host": "image.tmdb.org",
       "tier": "tmdb",
-      "size": "198KB",
-      "dims": "960×1440",
+      "size": "840KB",
+      "dims": "2000×3000",
       "ratio": 1.5,
       "identityKind": "year",
       "identityHits": [
@@ -3922,8 +3922,10 @@
         "titleHit": null,
         "yearMatch": false,
         "years": [],
-        "dominantText": "",
-        "reasons": [],
+        "dominantText": "good",
+        "reasons": [
+          "图片最大文字为“good”，未能与片名直接对应"
+        ],
         "conflicts": []
       },
       "verified": false,
@@ -3933,6 +3935,11 @@
           "code": "identity_unverified",
           "severity": "error",
           "detail": "只对得上年份，没有任何片名证据，疑似配错图（来源：お早よう (1959) - Filmer - Film . nu）"
+        },
+        {
+          "code": "visual_title_unverified",
+          "severity": "warn",
+          "detail": "图片能读到文字，但最大文字“good”没有对上片名，建议核对"
         }
       ]
     },
@@ -8626,7 +8633,7 @@
       "sourceTitle": "お早よう (1959) - Filmer - Film . nu",
       "imageUrl": "posters/20261208-ohayo.jpg",
       "host": "image.tmdb.org",
-      "dims": "960×1440",
+      "dims": "2000×3000",
       "evidence": {
         "level": "strong",
         "reasons": [
@@ -8639,7 +8646,8 @@
       "verified": false,
       "status": "error",
       "issues": [
-        "identity_unverified"
+        "identity_unverified",
+        "visual_title_unverified"
       ]
     },
     {
