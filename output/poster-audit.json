@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:17:11.446Z",
+  "generatedAt": "2026-12-23T05:28:51.570Z",
   "thresholds": {
     "minPortraitRatio": 1.2,
     "maxPortraitRatio": 2.2,
@@ -8,13 +8,13 @@
     "warnWidth": 500,
     "minBytes": 8192
   },
-  "total": 193,
+  "total": 194,
   "ok": 101,
-  "warn": 90,
+  "warn": 91,
   "error": 2,
   "ocr": {
     "available": true,
-    "checked": 176,
+    "checked": 177,
     "skippedVerified": 17,
     "error": null
   },
@@ -4571,6 +4571,53 @@
           "code": "untrusted_host",
           "severity": "warn",
           "detail": "图源不在可信白名单（pic3.zhimg.com）"
+        }
+      ]
+    },
+    {
+      "id": "20261223-laputa",
+      "zhTitle": "天空之城",
+      "sourceTitle": "天空之城 (1986) - 海报 — The Movie Database (TMDB)",
+      "year": "1986",
+      "source": "本地",
+      "imageUrl": "posters/20261223-laputa.jpg",
+      "host": "image.tmdb.org",
+      "tier": "tmdb",
+      "size": "934KB",
+      "dims": "2000×3000",
+      "ratio": 1.5,
+      "identityKind": "name",
+      "identityHits": [
+        "片名中文",
+        "年份"
+      ],
+      "evidence": {
+        "level": "strong",
+        "reasons": [
+          "片名命中「天空之城」",
+          "年份命中 1986",
+          "可信图源（tmdb）"
+        ],
+        "conflicts": []
+      },
+      "imageEvidence": {
+        "available": true,
+        "titleHit": null,
+        "yearMatch": false,
+        "years": [],
+        "dominantText": "LECHATEAUI",
+        "reasons": [
+          "图片最大文字为“LECHATEAUI”，未能与片名直接对应"
+        ],
+        "conflicts": []
+      },
+      "verified": false,
+      "status": "warn",
+      "issues": [
+        {
+          "code": "visual_title_unverified",
+          "severity": "warn",
+          "detail": "图片能读到文字，但最大文字“LECHATEAUI”没有对上片名，建议核对"
         }
       ]
     },
