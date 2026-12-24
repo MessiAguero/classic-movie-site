@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T09:17:21.915Z",
+  "generatedAt": "2026-12-24T09:31:15.540Z",
   "thresholds": {
     "minPortraitRatio": 1.2,
     "maxPortraitRatio": 2.2,
@@ -8,13 +8,13 @@
     "warnWidth": 500,
     "minBytes": 8192
   },
-  "total": 194,
+  "total": 195,
   "ok": 101,
-  "warn": 91,
+  "warn": 92,
   "error": 2,
   "ocr": {
     "available": true,
-    "checked": 177,
+    "checked": 178,
     "skippedVerified": 17,
     "error": null
   },
@@ -4618,6 +4618,56 @@
           "code": "visual_title_unverified",
           "severity": "warn",
           "detail": "图片能读到文字，但最大文字“LECHATEAUI”没有对上片名，建议核对"
+        }
+      ]
+    },
+    {
+      "id": "20261224-tokyosonata",
+      "zhTitle": "东京奏鸣曲",
+      "sourceTitle": "中年婚姻，如何重头开始—《东京奏鸣曲》 - 知乎",
+      "year": "2008",
+      "source": "本地",
+      "imageUrl": "posters/20261224-tokyosonata.jpg",
+      "host": "pic3.zhimg.com",
+      "tier": "unknown",
+      "size": "179KB",
+      "dims": "995×1323",
+      "ratio": 1.33,
+      "identityKind": "name",
+      "identityHits": [
+        "片名中文"
+      ],
+      "evidence": {
+        "level": "strong",
+        "reasons": [
+          "片名命中「东京奏鸣曲」",
+          "书名号片名命中「东京奏鸣曲」"
+        ],
+        "conflicts": []
+      },
+      "imageEvidence": {
+        "available": true,
+        "titleHit": null,
+        "yearMatch": false,
+        "years": [],
+        "dominantText": "TOKYO",
+        "reasons": [
+          "图片最大文字为“TOKYO”，未能与片名直接对应"
+        ],
+        "conflicts": []
+      },
+      "verified": false,
+      "status": "warn",
+      "issues": [
+        {
+          "code": "untrusted_host",
+          "severity": "warn",
+          "detail": "图源不在可信白名单（pic3.zhimg.com）"
+        },
+        {
+          "code": "visual_title_unverified",
+          "severity": "warn",
+          "detail": "图片能读到文字，但最大文字“TOKYO”没有对上片名，建议核对"
         }
       ]
     },
