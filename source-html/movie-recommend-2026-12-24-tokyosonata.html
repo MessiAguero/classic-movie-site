@@ -1802,6 +1802,17 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
     return b;
   }
   function vb(x,y,w,h){ heroSvg.setAttribute('viewBox',x.toFixed(1)+' '+y.toFixed(1)+' '+w.toFixed(1)+' '+h.toFixed(1)); }
+  function textRight(){
+    var r=0, hl=heroEl.getBoundingClientRect().left;
+    ['.notice','h1','.hero-sub','.latin'].forEach(function(sel){
+      document.querySelectorAll(sel).forEach(function(e){
+        if(getComputedStyle(e).display==='none') return;
+        var b=e.getBoundingClientRect();
+        if(b.width>0) r=Math.max(r, b.right-hl);
+      });
+    });
+    return r;
+  }
   function fitHero(){
     if(!heroSvg||!heroEl) return;
     var W=window.innerWidth;
@@ -1809,7 +1820,7 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
     heroEl.classList.remove('flow','narrow');
     if(W>1000){
       var kw=H/900;
-      var subR=heroSub.getBoundingClientRect().right - heroEl.getBoundingClientRect().left;
+      var subR=textRight();
       var lim=(W-subR-16)/(1440-SUBJ_L);
       if(kw>lim) kw=lim;
       var Wvw=W/kw, Hvw=H/kw;
