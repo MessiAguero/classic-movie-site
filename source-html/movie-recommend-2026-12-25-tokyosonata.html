@@ -1823,10 +1823,12 @@ footer p{margin:0;font-size:11.5px;color:var(--dim2);letter-spacing:.06em;line-h
     heroEl.classList.remove('flow','narrow');
     if(W>1000){
       var kw=H/900;
-      var subR=textRight();
-      var lim=(W-subR-16)/(1440-SUBJ_L);
-      if(kw>lim) kw=lim;
       var Wvw=W/kw, Hvw=H/kw;
+      if(Wvw<1440){
+        var subR=textRight();
+        var lim=(W-subR-16)/(1440-SUBJ_L);
+        if(kw>lim){ kw=lim; Wvw=W/kw; Hvw=H/kw; }
+      }
       vb(1440-Wvw, 900-Hvw, Wvw, Hvw);
       return;
     }
