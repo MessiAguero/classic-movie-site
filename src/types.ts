@@ -46,6 +46,7 @@ export interface Movie {
   reviewBy?: string;
   reviewStars?: number;
   posterSvg?: string;
+  posterArt?: string;
   posterCaption?: string;
   status?: 'published' | 'draft';
 }

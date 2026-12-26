@@ -15,8 +15,14 @@ interface GalleryItem {
 
 const gallery = rawGallery as GalleryItem[];
 
+function thumbUrl(imageUrl: string): string {
+  const m = /^posters\/([^/]+)\.(jpe?g|png|webp)$/i.exec(imageUrl);
+  return m ? `posters/thumb/${m[1]}.webp` : imageUrl;
+}
+
 export default function GalleryPage() {
   const movies = useMovies().filter((m) => m.status !== 'draft');
+  const [thumbFailed, setThumbFailed] = useState<Set<string>>(new Set());
   const [failed, setFailed] = useState<Set<string>>(new Set());
 
   const byId = new Map<string, Movie>(movies.map((m) => [m.id, m]));
@@ -24,8 +30,7 @@ export default function GalleryPage() {
     .filter((g) => byId.has(g.id))
     .map((g) => ({ gallery: g, movie: byId.get(g.id)! }));
 
-  const markFailed = (id: string) =>
-    setFailed((prev) => new Set(prev).add(id));
+  const markFailed = (id: string) => setFailed((prev) => new Set(prev).add(id));
 
   return (
     <div className="gallery">
@@ -40,11 +45,17 @@ export default function GalleryPage() {
             <div className="g-art">
               {!failed.has(movie.id) && g.imageUrl ? (
                 <img
-                  src={g.imageUrl}
+                  src={thumbFailed.has(movie.id) ? g.imageUrl : thumbUrl(g.imageUrl)}
                   alt={`${g.zhTitle} 海报`}
                   loading="lazy"
-                  onError={() => markFailed(movie.id)}
+                  decoding="async"
+                  onError={() => {
+                    if (!thumbFailed.has(movie.id)) setThumbFailed((prev) => new Set(prev).add(movie.id));
+                    else markFailed(movie.id);
+                  }}
                 />
+              ) : movie.posterArt ? (
+                <img src={movie.posterArt} alt={`${g.zhTitle} 概念海报`} loading="lazy" />
               ) : movie.posterSvg ? (
                 <div
                   style={{ width: '100%', height: '100%' }}

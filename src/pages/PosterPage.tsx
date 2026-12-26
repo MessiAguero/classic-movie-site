@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
 import rawGallery from '../data/gallery.json';
 import { cleanQuoteText } from '../lib/cleanQuote';
-import { formatDate, getMovieById, useMovies } from '../lib/store';
+import { formatDate, getMovieById, isStoreLoaded, useMovies } from '../lib/store';
 
 interface GalleryItem {
   id: string;
@@ -19,6 +19,7 @@ export default function PosterPage() {
   const { id } = useParams();
   const [imgFailed, setImgFailed] = useState(false);
   useMovies();
+  if (!isStoreLoaded()) return <div style={{ padding: '100px 20px', textAlign: 'center', color: 'var(--ink-dim)' }}>正在加载海报详情…</div>;
   if (!id) return <Navigate to="/gallery" replace />;
 
   const item = gallery.find((g) => g.id === id);
@@ -37,6 +38,8 @@ export default function PosterPage() {
               alt={`${movie.zhTitle} 海报`}
               onError={() => setImgFailed(true)}
             />
+          ) : movie.posterArt ? (
+            <img src={movie.posterArt} alt={`${movie.zhTitle} 概念海报`} />
           ) : movie.posterSvg ? (
             <div dangerouslySetInnerHTML={{ __html: movie.posterSvg }} />
           ) : (

@@ -203,7 +203,6 @@ if (JSON_ONLY) {
 }
 
 /* ---------- 输出 Markdown ---------- */
-const pad = (s, n) => String(s).padEnd(n, ' ');
 const lines = [];
 lines.push('# 经典电影推荐 · 访问数据报表');
 lines.push('');

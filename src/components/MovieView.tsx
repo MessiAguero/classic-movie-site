@@ -31,9 +31,13 @@ export default function MovieView({ movie }: { movie: Movie }) {
       {/* ===== HERO 横幅 ===== */}
       <section className="hero">
         <div className="hero-card">
-          {movie.posterSvg && (
+          {(movie.posterArt || movie.posterSvg) && (
             <div className="hero-poster">
-              <div dangerouslySetInnerHTML={{ __html: movie.posterSvg }} />
+              {movie.posterArt ? (
+                <img className="movie-poster-art" src={movie.posterArt} alt={`${movie.zhTitle} 概念海报`} />
+              ) : (
+                <div dangerouslySetInnerHTML={{ __html: movie.posterSvg || '' }} />
+              )}
             </div>
           )}
           <div className="hero-info">

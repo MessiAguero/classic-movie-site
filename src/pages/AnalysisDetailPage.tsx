@@ -1,8 +1,10 @@
 import { Link, Navigate, useParams } from 'react-router-dom';
-import { formatDate, getMovieById } from '../lib/store';
+import { formatDate, getMovieById, isStoreLoaded, useMovies } from '../lib/store';
 
 export default function AnalysisDetailPage() {
   const { id } = useParams();
+  useMovies();
+  if (!isStoreLoaded()) return <div style={{ padding: '100px 20px', textAlign: 'center', color: 'var(--ink-dim)' }}>正在加载解析内容…</div>;
   if (!id) return <Navigate to="/analyses" replace />;
   const movie = getMovieById(id);
   if (!movie) return <Navigate to="/analyses" replace />;

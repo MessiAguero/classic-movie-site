@@ -12,6 +12,7 @@ dist
 dist-ssr
 *.local
 .playwright-cli
+output/playwright/
 .env
 .env.local
 
@@ -21,8 +22,14 @@ backend/db.sqlite3
 backend/__pycache__/
 backend/*/__pycache__/
 
-# 原版页面（构建时从 source-html 自动生成）
+# 原版页面与性能资产（构建/开发前自动生成）
 public/daily/
+public/data/
+public/art/
+public/assets/
+public/posters/thumb/
+.cache/
+.workbuddy/
 
 # 自检报告（每次巡检都会重写，留在本地查看即可，不进仓库）
 output/self-check.json
@@ -42,3 +49,8 @@ output/poster-review.html
 *.njsproj
 *.sln
 *.sw?
+
+# design-taste-frontend local gate state and screenshots
+.taste-skill/
+shots/
+*.miora

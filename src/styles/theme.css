@@ -1,19 +1,26 @@
 :root {
-  /* B 站风格：白底 + 粉色主色 + 蓝色点缀 */
-  --bg: #ffffff;
-  --bg2: #f7f8fa;
-  --ink: #18191c;
-  --ink-soft: #4e5969;
-  --ink-dim: #9499a0;
-  --pink: #fb7299;
-  --pink-deep: #f25d8e;
-  --pink-light: #ffe3ec;
-  --blue: #00aeec;
-  --blue-light: #e6f7fd;
-  --line: #e3e5e7;
-  --card: #ffffff;
-  --shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
-  --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.12);
+  /* 暖米白档案纸 + 朱砂红（与静态站 flour-terracotta 发牌色板一致） */
+  --bg: #f6f1e7;
+  --bg2: #f6f1e7;
+  --surface: #ebe3d4;
+  --ink: #2b241e;
+  --ink-soft: #6a5f54;
+  --ink-dim: #8a7d70;
+  --accent: #a3472b;
+  --accent-ink: #ffffff;
+  /* 旧变量名保留为语义别名，组件无需逐一改写 */
+  --pink: #a3472b;
+  --pink-deep: #8a3a22;
+  --pink-light: rgba(163, 71, 43, 0.12);
+  --blue: #2b241e;
+  --blue-light: #ebe3d4;
+  --line: rgba(43, 36, 30, 0.14);
+  --line-strong: rgba(43, 36, 30, 0.22);
+  --card: #fbf8f1;
+  --shadow: 0 10px 28px -18px rgba(43, 36, 30, 0.28);
+  --shadow-hover: 0 22px 44px -24px rgba(43, 36, 30, 0.42);
+  --font-display: "Newsreader", "Songti SC", "STSong", "Noto Serif SC", Georgia, serif;
+  --font-text: "Hanken Grotesk", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
 }
 
 * {
@@ -29,8 +36,7 @@ html {
 body {
   background: var(--bg2);
   color: var(--ink);
-  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC",
-    "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-family: var(--font-text);
   line-height: 1.75;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
@@ -66,7 +72,7 @@ section {
   align-items: center;
   gap: 14px;
   padding: 0 24px;
-  background: #fff;
+  background: var(--card);
   border-bottom: 1px solid var(--line);
 }
 
@@ -198,7 +204,7 @@ section {
   position: relative;
   width: 100%;
   max-width: 420px;
-  background: #fff;
+  background: var(--card);
   border-radius: 8px;
   padding: 30px 30px 24px;
   box-shadow: 0 16px 48px rgba(0, 0, 0, 0.18);
@@ -295,7 +301,7 @@ section {
 .auth-form textarea:focus,
 .auth-form select:focus {
   border-color: var(--pink);
-  background: #fff;
+  background: var(--card);
 }
 
 .auth-form textarea {
@@ -410,7 +416,7 @@ section {
 .admin-table {
   width: 100%;
   border-collapse: collapse;
-  background: #fff;
+  background: var(--card);
   border: 1px solid var(--line);
   border-radius: 8px;
   overflow: hidden;
@@ -485,7 +491,7 @@ section {
   max-width: 1120px;
   margin: 0 auto;
   padding: 28px;
-  background: #fff;
+  background: var(--card);
   border: 1px solid var(--line);
   border-radius: 8px;
   box-shadow: var(--shadow);
@@ -500,7 +506,8 @@ section {
   background: var(--bg2);
 }
 
-.hero-poster svg {
+.hero-poster svg,
+.hero-poster img.movie-poster-art {
   display: block;
   width: 100%;
   height: auto;
@@ -530,9 +537,10 @@ section {
 }
 
 .hero-info h1 {
-  font-size: clamp(26px, 4vw, 40px);
-  font-weight: 700;
-  letter-spacing: 0.02em;
+  font-family: var(--font-display);
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 500;
+  letter-spacing: -0.018em;
   color: var(--ink);
   margin-bottom: 10px;
 }
@@ -566,7 +574,7 @@ section {
   gap: 6px;
   font-size: 14px;
   color: var(--ink);
-  background: #fff;
+  background: var(--card);
   border: 1px solid var(--line);
   border-radius: 6px;
   padding: 6px 12px;
@@ -586,7 +594,7 @@ section {
 /* 通用次要按钮（站内 / 原版页面跳转） */
 .btn-ghost {
   display: inline-block;
-  background: #fff;
+  background: var(--card);
   border: 1px solid var(--line);
   color: var(--ink-soft);
   font-family: inherit;
@@ -617,7 +625,7 @@ section {
 }
 
 .sec-card {
-  background: #fff;
+  background: var(--card);
   border: 1px solid var(--line);
   border-radius: 8px;
   padding: 24px;
@@ -640,9 +648,10 @@ section {
 }
 
 .sec-head h2 {
-  font-size: 18px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: -0.012em;
   color: var(--ink);
 }
 
@@ -751,7 +760,7 @@ section {
   padding: 20px;
   border: 1px solid var(--line);
   border-radius: 8px;
-  background: #fff;
+  background: var(--card);
   transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
   position: relative;
 }
@@ -789,7 +798,7 @@ section {
 }
 
 .quote-inner {
-  background: #fff;
+  background: var(--card);
   border: 1px solid var(--line);
   border-radius: 8px;
   padding: 30px 28px;
@@ -964,7 +973,7 @@ section {
 
 .daynav button,
 .daynav .btn-ghost {
-  background: #fff;
+  background: var(--card);
   border: 1px solid var(--line);
   color: var(--ink-soft);
   font-family: inherit;
@@ -1002,7 +1011,7 @@ section {
   padding: 10px 16px;
   border-radius: 6px;
   border: 1px solid var(--line);
-  background: #fff;
+  background: var(--card);
   color: var(--ink);
   font-family: inherit;
   font-size: 14px;
@@ -1023,7 +1032,7 @@ section {
 .history table {
   width: 100%;
   border-collapse: collapse;
-  background: #fff;
+  background: var(--card);
   border: 1px solid var(--line);
   border-radius: 8px;
   overflow: hidden;
@@ -1078,7 +1087,7 @@ section {
 
 .g-card {
   display: block;
-  background: #fff;
+  background: var(--card);
   border: 1px solid var(--line);
   border-radius: 8px;
   overflow: hidden;
@@ -1156,7 +1165,7 @@ section {
 .poster-card {
   display: flex;
   gap: 36px;
-  background: #fff;
+  background: var(--card);
   border: 1px solid var(--line);
   border-radius: 8px;
   padding: 32px;
@@ -1213,8 +1222,10 @@ section {
 }
 
 .poster-info h1 {
-  font-size: clamp(28px, 4vw, 40px);
-  font-weight: 700;
+  font-family: var(--font-display);
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 500;
+  letter-spacing: -0.018em;
   color: var(--ink);
   margin-bottom: 6px;
 }
@@ -1338,7 +1349,7 @@ section {
 }
 
 .quotes-tools button {
-  background: #fff;
+  background: var(--card);
   border: 1px solid var(--line);
   color: var(--ink-soft);
   font-family: inherit;
@@ -1364,7 +1375,7 @@ section {
   padding: 22px 22px 18px;
   border: 1px solid var(--line);
   border-radius: 8px;
-  background: #fff;
+  background: var(--card);
   position: relative;
   border-left: 3px solid var(--pink);
 }
@@ -1418,7 +1429,7 @@ section {
   padding: 22px 24px;
   border: 1px solid var(--line);
   border-radius: 8px;
-  background: #fff;
+  background: var(--card);
   margin-bottom: 14px;
   transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
 }
@@ -1496,7 +1507,7 @@ section {
   padding: 24px;
   border: 1px solid var(--line);
   border-radius: 8px;
-  background: #fff;
+  background: var(--card);
 }
 
 .contact-card h3 {
@@ -1554,7 +1565,7 @@ section {
 .msg-board {
   border: 1px solid var(--line);
   border-radius: 8px;
-  background: #fff;
+  background: var(--card);
   padding: 24px;
 }
 
@@ -1610,7 +1621,7 @@ section {
 .msg-form input:focus,
 .msg-form textarea:focus {
   border-color: var(--pink);
-  background: #fff;
+  background: var(--card);
 }
 
 .msg-form textarea {
@@ -1686,9 +1697,11 @@ section {
 }
 
 .page-title h1 {
-  font-size: clamp(26px, 4vw, 34px);
+  font-family: var(--font-display);
+  font-size: clamp(28px, 4vw, 38px);
   color: var(--ink);
-  font-weight: 700;
+  font-weight: 500;
+  letter-spacing: -0.018em;
 }
 
 .page-title p {

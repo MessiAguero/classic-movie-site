@@ -1,10 +1,11 @@
 import { Link, Navigate, useParams } from 'react-router-dom';
 import MovieView from '../components/MovieView';
-import { formatDate, getMovieById, getNeighbors, useMovies } from '../lib/store';
+import { formatDate, getMovieById, getNeighbors, isStoreLoaded, useMovies } from '../lib/store';
 
 export default function MoviePage() {
   const { id } = useParams();
   useMovies();
+  if (!isStoreLoaded()) return <div style={{ padding: '100px 20px', textAlign: 'center', color: 'var(--ink-dim)' }}>正在加载影片资料…</div>;
   if (!id) return <Navigate to="/" replace />;
   const movie = getMovieById(id);
   if (!movie) return <Navigate to="/" replace />;

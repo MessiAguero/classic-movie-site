@@ -124,6 +124,11 @@ if [ "${DAILY_POSTER_QA:-0}" = "1" ]; then
   fi
 fi
 
+# 增量生成新片 WebP 缩略图与概念海报 WebP（本地缓存，构建与 dev 也会自动补齐）
+if ! node tools/prepare-assets.mjs; then
+  echo "!! 部分性能缩略图暂未生成，构建时会自动重试，本轮照常发布" >&2
+fi
+
 COUNT_HTML=$(find source-html -maxdepth 1 -type f -name '*.html' | wc -l | tr -d ' ')
 COUNT_JSON=$(node -e "console.log(require('./src/data/movies.json').length)")
 echo "== HTML $COUNT_HTML 份 / 解析 $COUNT_JSON 条"
