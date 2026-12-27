@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T06:51:33.977Z",
+  "generatedAt": "2026-12-27T07:56:42.997Z",
   "thresholds": {
     "minPortraitRatio": 1.2,
     "maxPortraitRatio": 2.2,
@@ -8,13 +8,13 @@
     "warnWidth": 500,
     "minBytes": 8192
   },
-  "total": 196,
+  "total": 197,
   "ok": 101,
-  "warn": 93,
+  "warn": 94,
   "error": 2,
   "ocr": {
     "available": true,
-    "checked": 179,
+    "checked": 180,
     "skippedVerified": 17,
     "error": null
   },
@@ -4718,6 +4718,56 @@
           "code": "visual_title_unverified",
           "severity": "warn",
           "detail": "图片能读到文字，但最大文字“TOKYO”没有对上片名，建议核对"
+        }
+      ]
+    },
+    {
+      "id": "20261227-aonohono",
+      "zhTitle": "青之炎",
+      "sourceTitle": "《青之炎》📖豆瓣9.4 悬疑小说也可以那么浪漫 - 知乎",
+      "year": "2003",
+      "source": "本地",
+      "imageUrl": "posters/20261227-aonohono.jpg",
+      "host": "pic4.zhimg.com",
+      "tier": "unknown",
+      "size": "216KB",
+      "dims": "1080×1532",
+      "ratio": 1.42,
+      "identityKind": "name",
+      "identityHits": [
+        "片名中文"
+      ],
+      "evidence": {
+        "level": "strong",
+        "reasons": [
+          "片名命中「青之炎」",
+          "书名号片名命中「青之炎」"
+        ],
+        "conflicts": []
+      },
+      "imageEvidence": {
+        "available": true,
+        "titleHit": null,
+        "yearMatch": false,
+        "years": [],
+        "dominantText": "知乎 ＠爱悬疑的韩小豆",
+        "reasons": [
+          "图片最大文字为“知乎 ＠爱悬疑的韩小豆”，未能与片名直接对应"
+        ],
+        "conflicts": []
+      },
+      "verified": false,
+      "status": "warn",
+      "issues": [
+        {
+          "code": "untrusted_host",
+          "severity": "warn",
+          "detail": "图源不在可信白名单（pic4.zhimg.com）"
+        },
+        {
+          "code": "visual_title_unverified",
+          "severity": "warn",
+          "detail": "图片能读到文字，但最大文字“知乎 ＠爱悬疑的韩小豆”没有对上片名，建议核对"
         }
       ]
     },
