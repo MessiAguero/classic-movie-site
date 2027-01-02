@@ -12,8 +12,10 @@
 
 set -euo pipefail
 
-# launchd 环境 PATH 很精简，手动补全 node/npm/git 路径
-export PATH="/Users/admin/.local/bin:/Users/admin/.hermes/node/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
+# launchd 环境 PATH 很精简，动态定位 node/npm（避免硬编码路径失效后 exit 127）
+# shellcheck source=tools/lib/node-env.sh
+source "$(cd "$(dirname "$0")" && pwd)/lib/node-env.sh"
+classicmovie_export_node_path || exit 127
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 SRC="${DAILY_SRC:-/Users/admin/WorkBuddy/automation-20260423112820}"
@@ -192,7 +194,7 @@ CLOUD_RC=0
 if [ -n "${SUPABASE_URL:-}" ] && [ -n "${SUPABASE_SERVICE_ROLE_KEY:-}" ]; then
   echo "== 本地发布完成，开始可选云端同步"
   set +e
-  node tools/run-with-timeout.mjs "${SUPABASE_SYNC_TIMEOUT_MS:-30000}" node supabase/schema-sync.mjs
+  node tools/run-with-timeout.mjs "${SUPABASE_SYNC_TIMEOUT_MS:-120000}" node supabase/schema-sync.mjs
   CLOUD_RC=$?
   set -e
   if [ "$CLOUD_RC" -ne 0 ]; then
