@@ -103,7 +103,7 @@ acquire_lock() {
     fi
 
     if [ -z "$pid" ] || ! lock_owner_alive "$pid" || ! lock_owner_matches "$lock_dir" "$pid"; then
-      echo "!! 清理失效锁：$lock_dir（pid=${pid:-unknown}）"
+      echo "!! 清理失效锁：${lock_dir}（pid=${pid:-unknown}）"
       discard_stale_lock "$lock_dir" || true
       continue
     fi
