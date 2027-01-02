@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T08:06:53.263Z",
+  "generatedAt": "2027-01-02T08:18:54.453Z",
   "thresholds": {
     "minPortraitRatio": 1.2,
     "maxPortraitRatio": 2.2,
@@ -9,9 +9,9 @@
     "minBytes": 8192
   },
   "total": 198,
-  "ok": 101,
+  "ok": 103,
   "warn": 95,
-  "error": 2,
+  "error": 0,
   "ocr": {
     "available": true,
     "checked": 181,
@@ -545,6 +545,7 @@
       "identityKind": "name",
       "identityHits": [
         "片名英文",
+        "别名:The Man from Nowhere",
         "年份"
       ],
       "evidence": {
@@ -1301,7 +1302,8 @@
       "ratio": 1.33,
       "identityKind": "name",
       "identityHits": [
-        "片名中文"
+        "片名中文",
+        "别名:Witness"
       ],
       "evidence": {
         "level": "medium",
@@ -1813,8 +1815,9 @@
       "size": "215KB",
       "dims": "631×900",
       "ratio": 1.43,
-      "identityKind": "year",
+      "identityKind": "name",
       "identityHits": [
+        "别名:Marathon",
         "年份"
       ],
       "evidence": {
@@ -1981,7 +1984,8 @@
       "ratio": 1.38,
       "identityKind": "name",
       "identityHits": [
-        "片名中文"
+        "片名中文",
+        "别名:Departures"
       ],
       "evidence": {
         "level": "medium",
@@ -3442,8 +3446,10 @@
       "size": "158KB",
       "dims": "1024×1536",
       "ratio": 1.5,
-      "identityKind": "none",
-      "identityHits": [],
+      "identityKind": "name",
+      "identityHits": [
+        "别名:Suspect X"
+      ],
       "evidence": {
         "level": "medium",
         "reasons": [
@@ -3775,12 +3781,12 @@
       },
       "imageEvidence": {
         "available": true,
-        "titleHit": null,
+        "titleHit": "Swallowtail Butterfly",
         "yearMatch": false,
         "years": [],
         "dominantText": "YENTOWN",
         "reasons": [
-          "图片最大文字为“YENTOWN”，未能与片名直接对应"
+          "图片文字命中片名「Swallowtail Butterfly」"
         ],
         "conflicts": []
       },
@@ -3791,11 +3797,6 @@
           "code": "untrusted_host",
           "severity": "warn",
           "detail": "图源不在可信白名单（mir-s3-cdn-cf.behance.net）"
-        },
-        {
-          "code": "visual_title_unverified",
-          "severity": "warn",
-          "detail": "图片能读到文字，但最大文字“YENTOWN”没有对上片名，建议核对"
         }
       ]
     },
@@ -3811,8 +3812,9 @@
       "size": "691KB",
       "dims": "2000×3000",
       "ratio": 1.5,
-      "identityKind": "year",
+      "identityKind": "name",
       "identityHits": [
+        "别名:ラヂオの時間",
         "年份"
       ],
       "evidence": {
@@ -3836,14 +3838,8 @@
         "conflicts": []
       },
       "verified": false,
-      "status": "error",
-      "issues": [
-        {
-          "code": "identity_unverified",
-          "severity": "error",
-          "detail": "只对得上年份，没有任何片名证据，疑似配错图（来源：ラヂオの時間 (1997) - ポスター画像 — The Movie Database (TMDB)）"
-        }
-      ]
+      "status": "ok",
+      "issues": []
     },
     {
       "id": "20261207-slamdunk",
@@ -3904,8 +3900,9 @@
       "size": "198KB",
       "dims": "960×1440",
       "ratio": 1.5,
-      "identityKind": "year",
+      "identityKind": "name",
       "identityHits": [
+        "别名:お早よう",
         "年份"
       ],
       "evidence": {
@@ -3927,14 +3924,8 @@
         "conflicts": []
       },
       "verified": false,
-      "status": "error",
-      "issues": [
-        {
-          "code": "identity_unverified",
-          "severity": "error",
-          "detail": "只对得上年份，没有任何片名证据，疑似配错图（来源：お早よう (1959) - Filmer - Film . nu）"
-        }
-      ]
+      "status": "ok",
+      "issues": []
     },
     {
       "id": "20261209-wangxiang",
@@ -4004,12 +3995,12 @@
       },
       "imageEvidence": {
         "available": true,
-        "titleHit": null,
+        "titleHit": "5 Centimeters per Second",
         "yearMatch": false,
         "years": [],
         "dominantText": "5 CENTIMETERS PER SECOND",
         "reasons": [
-          "图片最大文字为“5 CENTIMETERS PER SECOND”，未能与片名直接对应"
+          "图片文字命中片名「5 Centimeters per Second」"
         ],
         "conflicts": []
       },
@@ -4025,11 +4016,6 @@
           "code": "identity_weak_evidence",
           "severity": "warn",
           "detail": "只有片名线索、缺年份与主创佐证，无法排除同名不同片，建议人工核对（来源：秒速五厘米海报高清-千图网）"
-        },
-        {
-          "code": "visual_title_unverified",
-          "severity": "warn",
-          "detail": "图片能读到文字，但最大文字“5 CENTIMETERS PER SECOND”没有对上片名，建议核对"
         }
       ]
     },
@@ -4199,12 +4185,12 @@
       },
       "imageEvidence": {
         "available": true,
-        "titleHit": null,
+        "titleHit": "The Rickshaw Man",
         "yearMatch": false,
         "years": [],
         "dominantText": "RICKSHAW MAN",
         "reasons": [
-          "图片最大文字为“RICKSHAW MAN”，未能与片名直接对应"
+          "图片文字命中片名「The Rickshaw Man」"
         ],
         "conflicts": []
       },
@@ -4215,11 +4201,6 @@
           "code": "untrusted_host",
           "severity": "warn",
           "detail": "图源不在可信白名单（images.plex.tv）"
-        },
-        {
-          "code": "visual_title_unverified",
-          "severity": "warn",
-          "detail": "图片能读到文字，但最大文字“RICKSHAW MAN”没有对上片名，建议核对"
         }
       ]
     },
@@ -4237,7 +4218,8 @@
       "ratio": 1.33,
       "identityKind": "name",
       "identityHits": [
-        "片名中文"
+        "片名中文",
+        "别名:Manhunt"
       ],
       "evidence": {
         "level": "strong",
@@ -4285,7 +4267,8 @@
       "ratio": 1.33,
       "identityKind": "name",
       "identityHits": [
-        "片名中文"
+        "片名中文",
+        "别名:白い巨塔"
       ],
       "evidence": {
         "level": "strong",
@@ -4428,6 +4411,7 @@
       "identityKind": "name",
       "identityHits": [
         "片名中文",
+        "别名:Perfect Days",
         "年份"
       ],
       "evidence": {
@@ -4469,6 +4453,7 @@
       "identityKind": "name",
       "identityHits": [
         "片名中文",
+        "别名:Muddy River",
         "年份"
       ],
       "evidence": {
@@ -4545,7 +4530,8 @@
       "ratio": 1.33,
       "identityKind": "name",
       "identityHits": [
-        "片名中文"
+        "片名中文",
+        "别名:Sweet Bean"
       ],
       "evidence": {
         "level": "strong",
@@ -4635,7 +4621,8 @@
       "ratio": 1.33,
       "identityKind": "name",
       "identityHits": [
-        "片名中文"
+        "片名中文",
+        "别名:Tokyo Sonata"
       ],
       "evidence": {
         "level": "strong",
@@ -4685,7 +4672,8 @@
       "ratio": 1.33,
       "identityKind": "name",
       "identityHits": [
-        "片名中文"
+        "片名中文",
+        "别名:Tokyo Sonata"
       ],
       "evidence": {
         "level": "strong",
@@ -8841,52 +8829,6 @@
       ]
     },
     {
-      "id": "20261207-radio",
-      "zhTitle": "广播时间",
-      "year": "1997",
-      "sourceTitle": "ラヂオの時間 (1997) - ポスター画像 — The Movie Database (TMDB)",
-      "imageUrl": "posters/20261207-radio.jpg",
-      "host": "image.tmdb.org",
-      "dims": "2000×3000",
-      "evidence": {
-        "level": "strong",
-        "reasons": [
-          "片名命中「ラヂオの時間」",
-          "年份命中 1997",
-          "可信图源（tmdb）"
-        ],
-        "conflicts": []
-      },
-      "verified": false,
-      "status": "error",
-      "issues": [
-        "identity_unverified"
-      ]
-    },
-    {
-      "id": "20261208-ohayo",
-      "zhTitle": "早安",
-      "year": "1959",
-      "sourceTitle": "お早よう (1959) - Filmer - Film . nu",
-      "imageUrl": "posters/20261208-ohayo.jpg",
-      "host": "image.tmdb.org",
-      "dims": "960×1440",
-      "evidence": {
-        "level": "strong",
-        "reasons": [
-          "片名命中「お早よう」",
-          "年份命中 1959",
-          "可信图源（tmdb）"
-        ],
-        "conflicts": []
-      },
-      "verified": false,
-      "status": "error",
-      "issues": [
-        "identity_unverified"
-      ]
-    },
-    {
       "id": "20261210-5cm",
       "zhTitle": "秒速五厘米",
       "year": "1995",
@@ -8905,8 +8847,7 @@
       "status": "warn",
       "issues": [
         "untrusted_host",
-        "identity_weak_evidence",
-        "visual_title_unverified"
+        "identity_weak_evidence"
       ]
     },
     {
