@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T11:19:43.616Z",
+  "generatedAt": "2027-01-02T08:06:53.263Z",
   "thresholds": {
     "minPortraitRatio": 1.2,
     "maxPortraitRatio": 2.2,
@@ -8,13 +8,13 @@
     "warnWidth": 500,
     "minBytes": 8192
   },
-  "total": 197,
+  "total": 198,
   "ok": 101,
-  "warn": 94,
+  "warn": 95,
   "error": 2,
   "ocr": {
     "available": true,
-    "checked": 180,
+    "checked": 181,
     "skippedVerified": 17,
     "error": null
   },
@@ -8683,6 +8683,53 @@
           "code": "visual_title_unverified",
           "severity": "warn",
           "detail": "图片能读到文字，但最大文字“A Chinese Odysscy”没有对上片名，建议核对"
+        }
+      ]
+    },
+    {
+      "id": "20270102-tokyotower",
+      "zhTitle": "东京塔",
+      "sourceTitle": "不是我关注的重点,所以在看完了小田切让的家庭温情版《东京塔·2007",
+      "year": "2007",
+      "source": "本地",
+      "imageUrl": "posters/20270102-tokyotower.jpg",
+      "host": "p0.itc.cn",
+      "tier": "unknown",
+      "size": "414KB",
+      "dims": "1058×1422",
+      "ratio": 1.34,
+      "identityKind": "name",
+      "identityHits": [
+        "片名中文",
+        "年份"
+      ],
+      "evidence": {
+        "level": "strong",
+        "reasons": [
+          "片名命中「东京塔」",
+          "年份命中 2007",
+          "主创命中「小田切让」"
+        ],
+        "conflicts": []
+      },
+      "imageEvidence": {
+        "available": true,
+        "titleHit": "東京タワー",
+        "yearMatch": false,
+        "years": [],
+        "dominantText": "F・・・・・・詩史さん、",
+        "reasons": [
+          "图片文字命中片名「東京タワー」"
+        ],
+        "conflicts": []
+      },
+      "verified": false,
+      "status": "warn",
+      "issues": [
+        {
+          "code": "untrusted_host",
+          "severity": "warn",
+          "detail": "图源不在可信白名单（p0.itc.cn）"
         }
       ]
     }
